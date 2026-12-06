@@ -4,7 +4,7 @@
     "description": "Prix médians des carburants (France, régions, départements) calculés par Quel Carbu à partir des données officielles prix-carburants.gouv.fr. Mis à jour chaque jour.",
     "homepage": "https://quelcarbu.fr/",
     "version": "2026-12-05",
-    "created": "2026-12-06T21:02:03+01:00",
+    "created": "2026-12-06T21:19:22+01:00",
     "licenses": [
         {
             "name": "etalab-2.0",
