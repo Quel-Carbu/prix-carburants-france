@@ -1,0 +1,449 @@
+{
+    "name": "prix-carburants-france",
+    "title": "Prix des carburants en France : médianes quotidiennes et mensuelles",
+    "description": "Prix médians des carburants (France, régions, départements) calculés par Quel Carbu à partir des données officielles prix-carburants.gouv.fr. Mis à jour chaque jour.",
+    "homepage": "https://quelcarbu.fr/",
+    "version": "2026-12-05",
+    "created": "2026-12-06T21:02:03+01:00",
+    "licenses": [
+        {
+            "name": "etalab-2.0",
+            "title": "Licence Ouverte / Open Licence 2.0",
+            "path": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+    ],
+    "sources": [
+        {
+            "title": "Prix des carburants en France (flux instantané et archives annuelles), ministère de l'Économie",
+            "path": "https://donnees.roulez-eco.fr/opendata/instantane"
+        },
+        {
+            "title": "Prix des carburants en France, flux instantané v2 (ruptures)",
+            "path": "https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/"
+        }
+    ],
+    "contributors": [
+        {
+            "title": "Quel Carbu",
+            "path": "https://quelcarbu.fr/",
+            "role": "author"
+        }
+    ],
+    "resources": [
+        {
+            "name": "quotidien-france",
+            "title": "Prix médian quotidien, France",
+            "path": "data/quotidien/france.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 92251,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "prix_median",
+                        "type": "number",
+                        "description": "Prix médian, euros par litre"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "quotidien-regions",
+            "title": "Prix médian quotidien par région",
+            "path": "data/quotidien/regions.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 2037639,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "region",
+                        "type": "string",
+                        "description": "Région"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "prix_median",
+                        "type": "number",
+                        "description": "Prix médian, euros par litre"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "quotidien-departements-2025",
+            "title": "Prix médian quotidien par département, 2025",
+            "path": "data/quotidien/departements-2025.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 4996340,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "prix_median",
+                        "type": "number",
+                        "description": "Prix médian, euros par litre"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "quotidien-departements-2026",
+            "title": "Prix médian quotidien par département, 2026",
+            "path": "data/quotidien/departements-2026.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 4690611,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "prix_median",
+                        "type": "number",
+                        "description": "Prix médian, euros par litre"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "mensuel-france",
+            "title": "Prix médian mensuel, France, depuis 2007",
+            "path": "data/mensuel/france.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 24833,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "mois",
+                        "type": "yearmonth",
+                        "description": "Mois (AAAA-MM)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "prix_median",
+                        "type": "number",
+                        "description": "Prix médian, euros par litre"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "mensuel-departements",
+            "title": "Prix médian mensuel par département, depuis 2007",
+            "path": "data/mensuel/departements.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 2484747,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "mois",
+                        "type": "yearmonth",
+                        "description": "Mois (AAAA-MM)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "prix_median",
+                        "type": "number",
+                        "description": "Prix médian, euros par litre"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "instantane-prix",
+            "title": "Distribution des prix actuels, France et départements",
+            "path": "data/instantane/prix.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 23531,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "zone",
+                        "type": "string",
+                        "description": "\"FR\" pour la France entière, sinon code département"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations",
+                        "type": "integer",
+                        "description": "Stations avec un prix"
+                    },
+                    {
+                        "name": "prix_min",
+                        "type": "number",
+                        "description": "Prix minimum, €/L"
+                    },
+                    {
+                        "name": "p10",
+                        "type": "number",
+                        "description": "10e percentile, €/L"
+                    },
+                    {
+                        "name": "prix_median",
+                        "type": "number",
+                        "description": "Prix médian, euros par litre"
+                    },
+                    {
+                        "name": "p90",
+                        "type": "number",
+                        "description": "90e percentile, €/L"
+                    },
+                    {
+                        "name": "prix_max",
+                        "type": "number",
+                        "description": "Prix maximum, €/L"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-quotidien",
+            "title": "Ruptures de carburant, relevé quotidien",
+            "path": "data/ruptures/quotidien.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 13936,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "zone",
+                        "type": "string",
+                        "description": "\"FR\" pour la France entière, sinon code département"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire au moment du relevé"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations distribuant ce carburant (avec prix ou en rupture)"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "referentiel-carburants",
+            "title": "Carburants",
+            "path": "data/referentiel/carburants.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 138,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code"
+                    },
+                    {
+                        "name": "nom",
+                        "type": "string",
+                        "description": "Nom court"
+                    },
+                    {
+                        "name": "libelle",
+                        "type": "string",
+                        "description": "Libellé"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "referentiel-departements",
+            "title": "Départements",
+            "path": "data/referentiel/departements.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 3070,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "nom",
+                        "type": "string",
+                        "description": "Nom"
+                    },
+                    {
+                        "name": "region",
+                        "type": "string",
+                        "description": "Région"
+                    }
+                ]
+            }
+        }
+    ]
+}
