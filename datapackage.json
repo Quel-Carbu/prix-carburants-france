@@ -4,7 +4,7 @@
     "description": "Prix médians des carburants (France, régions, départements) calculés par Quel Carbu à partir des données officielles prix-carburants.gouv.fr. Mis à jour chaque jour.",
     "homepage": "https://quelcarbu.fr/",
     "version": "2026-12-05",
-    "created": "2026-12-06T21:19:22+01:00",
+    "created": "2026-12-06T21:51:50+01:00",
     "licenses": [
         {
             "name": "etalab-2.0",
@@ -342,24 +342,19 @@
             }
         },
         {
-            "name": "ruptures-quotidien",
-            "title": "Ruptures de carburant, relevé quotidien",
-            "path": "data/ruptures/quotidien.csv",
+            "name": "ruptures-france",
+            "title": "Ruptures de carburant par jour, France, depuis 2010",
+            "path": "data/ruptures/france.csv",
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 13936,
+            "bytes": 883861,
             "schema": {
                 "fields": [
                     {
                         "name": "date",
                         "type": "date",
                         "description": "Jour (Europe/Paris)"
-                    },
-                    {
-                        "name": "zone",
-                        "type": "string",
-                        "description": "\"FR\" pour la France entière, sinon code département"
                     },
                     {
                         "name": "carburant",
@@ -379,12 +374,828 @@
                     {
                         "name": "stations_en_rupture",
                         "type": "integer",
-                        "description": "Stations en rupture temporaire au moment du relevé"
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
                     },
                     {
                         "name": "stations_total",
                         "type": "integer",
-                        "description": "Stations distribuant ce carburant (avec prix ou en rupture)"
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2010",
+            "title": "Ruptures de carburant par jour et par département, 2010",
+            "path": "data/ruptures/departements-2010.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 4205135,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2011",
+            "title": "Ruptures de carburant par jour et par département, 2011",
+            "path": "data/ruptures/departements-2011.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 4216488,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2012",
+            "title": "Ruptures de carburant par jour et par département, 2012",
+            "path": "data/ruptures/departements-2012.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 4283493,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2013",
+            "title": "Ruptures de carburant par jour et par département, 2013",
+            "path": "data/ruptures/departements-2013.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5007252,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2014",
+            "title": "Ruptures de carburant par jour et par département, 2014",
+            "path": "data/ruptures/departements-2014.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5018819,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2015",
+            "title": "Ruptures de carburant par jour et par département, 2015",
+            "path": "data/ruptures/departements-2015.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5044740,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2016",
+            "title": "Ruptures de carburant par jour et par département, 2016",
+            "path": "data/ruptures/departements-2016.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5050903,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2017",
+            "title": "Ruptures de carburant par jour et par département, 2017",
+            "path": "data/ruptures/departements-2017.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5086539,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2018",
+            "title": "Ruptures de carburant par jour et par département, 2018",
+            "path": "data/ruptures/departements-2018.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5044808,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2019",
+            "title": "Ruptures de carburant par jour et par département, 2019",
+            "path": "data/ruptures/departements-2019.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5031687,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2020",
+            "title": "Ruptures de carburant par jour et par département, 2020",
+            "path": "data/ruptures/departements-2020.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5052200,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2021",
+            "title": "Ruptures de carburant par jour et par département, 2021",
+            "path": "data/ruptures/departements-2021.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5038166,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2022",
+            "title": "Ruptures de carburant par jour et par département, 2022",
+            "path": "data/ruptures/departements-2022.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5062781,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2023",
+            "title": "Ruptures de carburant par jour et par département, 2023",
+            "path": "data/ruptures/departements-2023.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5045008,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2024",
+            "title": "Ruptures de carburant par jour et par département, 2024",
+            "path": "data/ruptures/departements-2024.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5056003,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2025",
+            "title": "Ruptures de carburant par jour et par département, 2025",
+            "path": "data/ruptures/departements-2025.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 5039652,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2026",
+            "title": "Ruptures de carburant par jour et par département, 2026",
+            "path": "data/ruptures/departements-2026.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 4703168,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
                     }
                 ]
             }

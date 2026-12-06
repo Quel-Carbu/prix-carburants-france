@@ -19,7 +19,8 @@ prêtes à l'emploi : un CSV, une ligne par jour (ou mois), un prix en euros par
 | `data/mensuel/france.csv` | Prix médian mensuel, France | depuis janvier 2007 |
 | `data/mensuel/departements.csv` | Prix médian mensuel par département | depuis janvier 2007 |
 | `data/instantane/prix.csv` | Distribution des prix au moment de la mise à jour : nombre de stations, min, p10, médiane, p90, max | dernier relevé |
-| `data/ruptures/quotidien.csv` | Stations en rupture temporaire de carburant, relevé quotidien | depuis le 6 décembre 2026 |
+| `data/ruptures/france.csv` | Stations en rupture de carburant chaque jour à midi, France | depuis le 1er janvier 2010 |
+| `data/ruptures/departements-AAAA.csv` | Idem par département, un fichier par année | depuis le 1er janvier 2010 |
 | `data/referentiel/` | Codes des carburants et des départements | — |
 | `datapackage.json` | Description de tous les fichiers ([Frictionless Data](https://specs.frictionlessdata.io/data-package/)) | — |
 
@@ -43,9 +44,12 @@ date,departement,carburant,prix_median
   si l'échantillon compte au moins 100 stations (France) ou 30 (département).
   Seuls les mois terminés sont publiés.
 - **Instantané** : prix relevés depuis moins de 7 jours au moment de la mise à jour.
-- **Ruptures** : stations signalées en rupture temporaire dans le flux officiel au moment du
-  relevé quotidien ; `stations_total` compte les stations qui ont un prix ou une rupture pour ce carburant.
-  Zone `FR` = France entière.
+- **Ruptures** : nombre de stations en rupture temporaire d'un carburant chaque jour à **midi**
+  (heure de Paris), reconstitué à partir des ruptures (début, fin) des archives officielles.
+  Une rupture signalée depuis plus de 30 jours est considérée comme un carburant que la station
+  ne vend plus, pas comme une pénurie. `stations_total` : stations ayant affiché un prix de ce
+  carburant dans l'année ou signalé une rupture. Avant 2016 environ, les stations signalaient
+  beaucoup moins leurs ruptures : les niveaux anciens sont sous-estimés.
 - Le jour en cours n'est pas publié : la dernière date est celle de la veille.
 - Les départements et régions d'outre-mer, où les prix sont réglementés, ne figurent
   pas dans les séries quotidiennes.
