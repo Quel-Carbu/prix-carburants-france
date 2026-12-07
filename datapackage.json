@@ -3,8 +3,8 @@
     "title": "Prix des carburants en France : médianes quotidiennes et mensuelles",
     "description": "Prix médians des carburants (France, régions, départements) calculés par Quel Carbu à partir des données officielles prix-carburants.gouv.fr. Mis à jour chaque jour.",
     "homepage": "https://quelcarbu.fr/",
-    "version": "2026-12-05",
-    "created": "2026-12-06T21:51:50+01:00",
+    "version": "2026-12-06",
+    "created": "2026-12-07T06:15:04+01:00",
     "licenses": [
         {
             "name": "etalab-2.0",
@@ -37,7 +37,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 92251,
+            "bytes": 92382,
             "schema": {
                 "fields": [
                     {
@@ -75,7 +75,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 2037639,
+            "bytes": 2040550,
             "schema": {
                 "fields": [
                     {
@@ -161,7 +161,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 4690611,
+            "bytes": 4704745,
             "schema": {
                 "fields": [
                     {
