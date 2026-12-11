@@ -92,7 +92,7 @@ date,region,carburant,prix_median
 2025-01-02,"Centre-Val de Loire",sp95,1.755
 2025-01-02,"Centre-Val de Loire",e85,0.771
 2025-01-02,"Centre-Val de Loire",gpl,1.009
-2025-01-02,"Centre-Val de Loire",e10,1.715
+2025-01-02,"Centre-Val de Loire",e10,1.709
 2025-01-02,"Centre-Val de Loire",sp98,1.819
 2025-01-02,Corse,gazole,1.783
 2025-01-02,Corse,sp95,1.876
@@ -166,7 +166,7 @@ date,region,carburant,prix_median
 2025-01-03,"Centre-Val de Loire",sp95,1.769
 2025-01-03,"Centre-Val de Loire",e85,0.771
 2025-01-03,"Centre-Val de Loire",gpl,1.009
-2025-01-03,"Centre-Val de Loire",e10,1.716
+2025-01-03,"Centre-Val de Loire",e10,1.715
 2025-01-03,"Centre-Val de Loire",sp98,1.819
 2025-01-03,Corse,gazole,1.800
 2025-01-03,Corse,sp95,1.890
@@ -310,7 +310,7 @@ date,region,carburant,prix_median
 2025-01-05,Bretagne,gpl,0.963
 2025-01-05,Bretagne,e10,1.699
 2025-01-05,Bretagne,sp98,1.789
-2025-01-05,"Centre-Val de Loire",gazole,1.659
+2025-01-05,"Centre-Val de Loire",gazole,1.656
 2025-01-05,"Centre-Val de Loire",sp95,1.769
 2025-01-05,"Centre-Val de Loire",e85,0.772
 2025-01-05,"Centre-Val de Loire",gpl,1.009
@@ -388,7 +388,7 @@ date,region,carburant,prix_median
 2025-01-06,"Centre-Val de Loire",sp95,1.779
 2025-01-06,"Centre-Val de Loire",e85,0.772
 2025-01-06,"Centre-Val de Loire",gpl,1.009
-2025-01-06,"Centre-Val de Loire",e10,1.721
+2025-01-06,"Centre-Val de Loire",e10,1.720
 2025-01-06,"Centre-Val de Loire",sp98,1.822
 2025-01-06,Corse,gazole,1.800
 2025-01-06,Corse,sp95,1.890
@@ -537,7 +537,7 @@ date,region,carburant,prix_median
 2025-01-08,"Centre-Val de Loire",e85,0.769
 2025-01-08,"Centre-Val de Loire",gpl,1.009
 2025-01-08,"Centre-Val de Loire",e10,1.729
-2025-01-08,"Centre-Val de Loire",sp98,1.829
+2025-01-08,"Centre-Val de Loire",sp98,1.828
 2025-01-08,Corse,gazole,1.800
 2025-01-08,Corse,sp95,1.890
 2025-01-08,"Grand Est",gazole,1.673
@@ -906,11 +906,11 @@ date,region,carburant,prix_median
 2025-01-13,Bretagne,gpl,0.969
 2025-01-13,Bretagne,e10,1.713
 2025-01-13,Bretagne,sp98,1.799
-2025-01-13,"Centre-Val de Loire",gazole,1.676
+2025-01-13,"Centre-Val de Loire",gazole,1.675
 2025-01-13,"Centre-Val de Loire",sp95,1.787
 2025-01-13,"Centre-Val de Loire",e85,0.771
 2025-01-13,"Centre-Val de Loire",gpl,1.009
-2025-01-13,"Centre-Val de Loire",e10,1.733
+2025-01-13,"Centre-Val de Loire",e10,1.732
 2025-01-13,"Centre-Val de Loire",sp98,1.835
 2025-01-13,Corse,gazole,1.790
 2025-01-13,Corse,sp95,1.884
@@ -980,7 +980,7 @@ date,region,carburant,prix_median
 2025-01-14,Bretagne,gpl,0.960
 2025-01-14,Bretagne,e10,1.716
 2025-01-14,Bretagne,sp98,1.805
-2025-01-14,"Centre-Val de Loire",gazole,1.691
+2025-01-14,"Centre-Val de Loire",gazole,1.690
 2025-01-14,"Centre-Val de Loire",sp95,1.799
 2025-01-14,"Centre-Val de Loire",e85,0.769
 2025-01-14,"Centre-Val de Loire",gpl,1.009
@@ -1134,7 +1134,7 @@ date,region,carburant,prix_median
 2025-01-16,"Centre-Val de Loire",sp95,1.799
 2025-01-16,"Centre-Val de Loire",e85,0.771
 2025-01-16,"Centre-Val de Loire",gpl,1.008
-2025-01-16,"Centre-Val de Loire",e10,1.748
+2025-01-16,"Centre-Val de Loire",e10,1.747
 2025-01-16,"Centre-Val de Loire",sp98,1.845
 2025-01-16,Corse,gazole,1.820
 2025-01-16,Corse,sp95,1.910
@@ -1209,7 +1209,7 @@ date,region,carburant,prix_median
 2025-01-17,"Centre-Val de Loire",sp95,1.809
 2025-01-17,"Centre-Val de Loire",e85,0.771
 2025-01-17,"Centre-Val de Loire",gpl,1.008
-2025-01-17,"Centre-Val de Loire",e10,1.752
+2025-01-17,"Centre-Val de Loire",e10,1.751
 2025-01-17,"Centre-Val de Loire",sp98,1.849
 2025-01-17,Corse,gazole,1.829
 2025-01-17,Corse,sp95,1.910
@@ -1655,11 +1655,11 @@ date,region,carburant,prix_median
 2025-01-23,Bretagne,gpl,0.960
 2025-01-23,Bretagne,e10,1.732
 2025-01-23,Bretagne,sp98,1.826
-2025-01-23,"Centre-Val de Loire",gazole,1.722
+2025-01-23,"Centre-Val de Loire",gazole,1.720
 2025-01-23,"Centre-Val de Loire",sp95,1.809
 2025-01-23,"Centre-Val de Loire",e85,0.775
 2025-01-23,"Centre-Val de Loire",gpl,1.009
-2025-01-23,"Centre-Val de Loire",e10,1.758
+2025-01-23,"Centre-Val de Loire",e10,1.756
 2025-01-23,"Centre-Val de Loire",sp98,1.857
 2025-01-23,Corse,gazole,1.840
 2025-01-23,Corse,sp95,1.929
@@ -2030,7 +2030,7 @@ date,region,carburant,prix_median
 2025-01-28,"Centre-Val de Loire",sp95,1.805
 2025-01-28,"Centre-Val de Loire",e85,0.775
 2025-01-28,"Centre-Val de Loire",gpl,0.999
-2025-01-28,"Centre-Val de Loire",e10,1.748
+2025-01-28,"Centre-Val de Loire",e10,1.747
 2025-01-28,"Centre-Val de Loire",sp98,1.850
 2025-01-28,Corse,gazole,1.819
 2025-01-28,Corse,sp95,1.899
@@ -2179,7 +2179,7 @@ date,region,carburant,prix_median
 2025-01-30,"Centre-Val de Loire",e85,0.773
 2025-01-30,"Centre-Val de Loire",gpl,0.999
 2025-01-30,"Centre-Val de Loire",e10,1.739
-2025-01-30,"Centre-Val de Loire",sp98,1.846
+2025-01-30,"Centre-Val de Loire",sp98,1.845
 2025-01-30,Corse,gazole,1.799
 2025-01-30,Corse,sp95,1.899
 2025-01-30,"Grand Est",gazole,1.699
@@ -2248,7 +2248,7 @@ date,region,carburant,prix_median
 2025-01-31,Bretagne,gpl,0.959
 2025-01-31,Bretagne,e10,1.715
 2025-01-31,Bretagne,sp98,1.813
-2025-01-31,"Centre-Val de Loire",gazole,1.686
+2025-01-31,"Centre-Val de Loire",gazole,1.685
 2025-01-31,"Centre-Val de Loire",sp95,1.789
 2025-01-31,"Centre-Val de Loire",e85,0.773
 2025-01-31,"Centre-Val de Loire",gpl,0.999
@@ -2775,7 +2775,7 @@ date,region,carburant,prix_median
 2025-02-07,"Centre-Val de Loire",sp95,1.795
 2025-02-07,"Centre-Val de Loire",e85,0.775
 2025-02-07,"Centre-Val de Loire",gpl,0.999
-2025-02-07,"Centre-Val de Loire",e10,1.744
+2025-02-07,"Centre-Val de Loire",e10,1.742
 2025-02-07,"Centre-Val de Loire",sp98,1.845
 2025-02-07,Corse,gazole,1.800
 2025-02-07,Corse,sp95,1.899
@@ -3071,7 +3071,7 @@ date,region,carburant,prix_median
 2025-02-11,"Centre-Val de Loire",sp95,1.799
 2025-02-11,"Centre-Val de Loire",e85,0.779
 2025-02-11,"Centre-Val de Loire",gpl,0.999
-2025-02-11,"Centre-Val de Loire",e10,1.743
+2025-02-11,"Centre-Val de Loire",e10,1.742
 2025-02-11,"Centre-Val de Loire",sp98,1.842
 2025-02-11,Corse,gazole,1.830
 2025-02-11,Corse,sp95,1.900
@@ -3511,7 +3511,7 @@ date,region,carburant,prix_median
 2025-02-17,Bretagne,gpl,0.959
 2025-02-17,Bretagne,e10,1.718
 2025-02-17,Bretagne,sp98,1.809
-2025-02-17,"Centre-Val de Loire",gazole,1.688
+2025-02-17,"Centre-Val de Loire",gazole,1.687
 2025-02-17,"Centre-Val de Loire",sp95,1.790
 2025-02-17,"Centre-Val de Loire",e85,0.772
 2025-02-17,"Centre-Val de Loire",gpl,0.995
@@ -4473,7 +4473,7 @@ date,region,carburant,prix_median
 2025-03-02,Bretagne,gpl,0.959
 2025-03-02,Bretagne,e10,1.679
 2025-03-02,Bretagne,sp98,1.779
-2025-03-02,"Centre-Val de Loire",gazole,1.674
+2025-03-02,"Centre-Val de Loire",gazole,1.672
 2025-03-02,"Centre-Val de Loire",sp95,1.759
 2025-03-02,"Centre-Val de Loire",e85,0.751
 2025-03-02,"Centre-Val de Loire",gpl,0.999
@@ -4849,7 +4849,7 @@ date,region,carburant,prix_median
 2025-03-07,"Centre-Val de Loire",sp95,1.748
 2025-03-07,"Centre-Val de Loire",e85,0.753
 2025-03-07,"Centre-Val de Loire",gpl,0.999
-2025-03-07,"Centre-Val de Loire",e10,1.681
+2025-03-07,"Centre-Val de Loire",e10,1.679
 2025-03-07,"Centre-Val de Loire",sp98,1.789
 2025-03-07,Corse,gazole,1.779
 2025-03-07,Corse,sp95,1.860
@@ -5144,7 +5144,7 @@ date,region,carburant,prix_median
 2025-03-11,Bretagne,gpl,0.959
 2025-03-11,Bretagne,e10,1.635
 2025-03-11,Bretagne,sp98,1.745
-2025-03-11,"Centre-Val de Loire",gazole,1.630
+2025-03-11,"Centre-Val de Loire",gazole,1.629
 2025-03-11,"Centre-Val de Loire",sp95,1.729
 2025-03-11,"Centre-Val de Loire",e85,0.745
 2025-03-11,"Centre-Val de Loire",gpl,0.999
@@ -5590,7 +5590,7 @@ date,region,carburant,prix_median
 2025-03-17,Bretagne,gpl,0.958
 2025-03-17,Bretagne,e10,1.629
 2025-03-17,Bretagne,sp98,1.729
-2025-03-17,"Centre-Val de Loire",gazole,1.616
+2025-03-17,"Centre-Val de Loire",gazole,1.615
 2025-03-17,"Centre-Val de Loire",sp95,1.710
 2025-03-17,"Centre-Val de Loire",e85,0.729
 2025-03-17,"Centre-Val de Loire",gpl,0.989
@@ -5819,7 +5819,7 @@ date,region,carburant,prix_median
 2025-03-20,"Centre-Val de Loire",sp95,1.711
 2025-03-20,"Centre-Val de Loire",e85,0.729
 2025-03-20,"Centre-Val de Loire",gpl,0.989
-2025-03-20,"Centre-Val de Loire",e10,1.660
+2025-03-20,"Centre-Val de Loire",e10,1.659
 2025-03-20,"Centre-Val de Loire",sp98,1.759
 2025-03-20,Corse,gazole,1.745
 2025-03-20,Corse,sp95,1.830
@@ -6189,8 +6189,8 @@ date,region,carburant,prix_median
 2025-03-25,"Centre-Val de Loire",sp95,1.725
 2025-03-25,"Centre-Val de Loire",e85,0.731
 2025-03-25,"Centre-Val de Loire",gpl,0.989
-2025-03-25,"Centre-Val de Loire",e10,1.674
-2025-03-25,"Centre-Val de Loire",sp98,1.765
+2025-03-25,"Centre-Val de Loire",e10,1.675
+2025-03-25,"Centre-Val de Loire",sp98,1.766
 2025-03-25,Corse,gazole,1.750
 2025-03-25,Corse,sp95,1.849
 2025-03-25,"Grand Est",gazole,1.619
@@ -6337,7 +6337,7 @@ date,region,carburant,prix_median
 2025-03-27,"Centre-Val de Loire",sp95,1.729
 2025-03-27,"Centre-Val de Loire",e85,0.729
 2025-03-27,"Centre-Val de Loire",gpl,0.989
-2025-03-27,"Centre-Val de Loire",e10,1.683
+2025-03-27,"Centre-Val de Loire",e10,1.684
 2025-03-27,"Centre-Val de Loire",sp98,1.775
 2025-03-27,Corse,gazole,1.749
 2025-03-27,Corse,sp95,1.829
@@ -6712,7 +6712,7 @@ date,region,carburant,prix_median
 2025-04-01,"Centre-Val de Loire",e85,0.732
 2025-04-01,"Centre-Val de Loire",gpl,0.989
 2025-04-01,"Centre-Val de Loire",e10,1.705
-2025-04-01,"Centre-Val de Loire",sp98,1.797
+2025-04-01,"Centre-Val de Loire",sp98,1.798
 2025-04-01,Corse,gazole,1.760
 2025-04-01,Corse,sp95,1.849
 2025-04-01,Corse,gpl,1.250
@@ -6856,12 +6856,12 @@ date,region,carburant,prix_median
 2025-04-03,Bretagne,gpl,0.949
 2025-04-03,Bretagne,e10,1.689
 2025-04-03,Bretagne,sp98,1.779
-2025-04-03,"Centre-Val de Loire",gazole,1.621
+2025-04-03,"Centre-Val de Loire",gazole,1.620
 2025-04-03,"Centre-Val de Loire",sp95,1.763
 2025-04-03,"Centre-Val de Loire",e85,0.734
 2025-04-03,"Centre-Val de Loire",gpl,0.989
 2025-04-03,"Centre-Val de Loire",e10,1.715
-2025-04-03,"Centre-Val de Loire",sp98,1.804
+2025-04-03,"Centre-Val de Loire",sp98,1.805
 2025-04-03,Corse,gazole,1.760
 2025-04-03,Corse,sp95,1.850
 2025-04-03,"Grand Est",gazole,1.634
@@ -6935,7 +6935,7 @@ date,region,carburant,prix_median
 2025-04-04,"Centre-Val de Loire",e85,0.733
 2025-04-04,"Centre-Val de Loire",gpl,0.979
 2025-04-04,"Centre-Val de Loire",e10,1.715
-2025-04-04,"Centre-Val de Loire",sp98,1.801
+2025-04-04,"Centre-Val de Loire",sp98,1.802
 2025-04-04,Corse,gazole,1.760
 2025-04-04,Corse,sp95,1.869
 2025-04-04,"Grand Est",gazole,1.629
@@ -7082,7 +7082,7 @@ date,region,carburant,prix_median
 2025-04-06,"Centre-Val de Loire",sp95,1.759
 2025-04-06,"Centre-Val de Loire",e85,0.729
 2025-04-06,"Centre-Val de Loire",gpl,0.979
-2025-04-06,"Centre-Val de Loire",e10,1.715
+2025-04-06,"Centre-Val de Loire",e10,1.714
 2025-04-06,"Centre-Val de Loire",sp98,1.799
 2025-04-06,Corse,gazole,1.760
 2025-04-06,Corse,sp95,1.850
@@ -7527,7 +7527,7 @@ date,region,carburant,prix_median
 2025-04-12,"Centre-Val de Loire",e85,0.716
 2025-04-12,"Centre-Val de Loire",gpl,0.979
 2025-04-12,"Centre-Val de Loire",e10,1.659
-2025-04-12,"Centre-Val de Loire",sp98,1.756
+2025-04-12,"Centre-Val de Loire",sp98,1.759
 2025-04-12,Corse,gazole,1.693
 2025-04-12,Corse,sp95,1.819
 2025-04-12,"Grand Est",gazole,1.588
@@ -7673,7 +7673,7 @@ date,region,carburant,prix_median
 2025-04-14,"Centre-Val de Loire",gazole,1.549
 2025-04-14,"Centre-Val de Loire",sp95,1.709
 2025-04-14,"Centre-Val de Loire",e85,0.709
-2025-04-14,"Centre-Val de Loire",gpl,0.979
+2025-04-14,"Centre-Val de Loire",gpl,0.989
 2025-04-14,"Centre-Val de Loire",e10,1.653
 2025-04-14,"Centre-Val de Loire",sp98,1.749
 2025-04-14,Corse,gazole,1.690
@@ -7748,7 +7748,7 @@ date,region,carburant,prix_median
 2025-04-15,"Centre-Val de Loire",gazole,1.548
 2025-04-15,"Centre-Val de Loire",sp95,1.699
 2025-04-15,"Centre-Val de Loire",e85,0.709
-2025-04-15,"Centre-Val de Loire",gpl,0.979
+2025-04-15,"Centre-Val de Loire",gpl,0.989
 2025-04-15,"Centre-Val de Loire",e10,1.649
 2025-04-15,"Centre-Val de Loire",sp98,1.749
 2025-04-15,Corse,gazole,1.685
@@ -7823,7 +7823,7 @@ date,region,carburant,prix_median
 2025-04-16,"Centre-Val de Loire",gazole,1.540
 2025-04-16,"Centre-Val de Loire",sp95,1.699
 2025-04-16,"Centre-Val de Loire",e85,0.709
-2025-04-16,"Centre-Val de Loire",gpl,0.994
+2025-04-16,"Centre-Val de Loire",gpl,0.989
 2025-04-16,"Centre-Val de Loire",e10,1.639
 2025-04-16,"Centre-Val de Loire",sp98,1.739
 2025-04-16,Corse,gazole,1.690
@@ -7973,7 +7973,7 @@ date,region,carburant,prix_median
 2025-04-18,"Centre-Val de Loire",sp95,1.669
 2025-04-18,"Centre-Val de Loire",e85,0.698
 2025-04-18,"Centre-Val de Loire",gpl,0.979
-2025-04-18,"Centre-Val de Loire",e10,1.611
+2025-04-18,"Centre-Val de Loire",e10,1.613
 2025-04-18,"Centre-Val de Loire",sp98,1.707
 2025-04-18,Corse,gazole,1.690
 2025-04-18,Corse,sp95,1.809
@@ -8119,7 +8119,7 @@ date,region,carburant,prix_median
 2025-04-20,Bretagne,gpl,0.939
 2025-04-20,Bretagne,e10,1.599
 2025-04-20,Bretagne,sp98,1.699
-2025-04-20,"Centre-Val de Loire",gazole,1.528
+2025-04-20,"Centre-Val de Loire",gazole,1.527
 2025-04-20,"Centre-Val de Loire",sp95,1.685
 2025-04-20,"Centre-Val de Loire",e85,0.699
 2025-04-20,"Centre-Val de Loire",gpl,0.979
@@ -8274,7 +8274,7 @@ date,region,carburant,prix_median
 2025-04-22,"Centre-Val de Loire",e85,0.709
 2025-04-22,"Centre-Val de Loire",gpl,0.979
 2025-04-22,"Centre-Val de Loire",e10,1.633
-2025-04-22,"Centre-Val de Loire",sp98,1.731
+2025-04-22,"Centre-Val de Loire",sp98,1.732
 2025-04-22,Corse,gazole,1.690
 2025-04-22,Corse,sp95,1.802
 2025-04-22,Corse,gpl,1.300
@@ -9019,7 +9019,7 @@ date,region,carburant,prix_median
 2025-05-02,"Centre-Val de Loire",e85,0.719
 2025-05-02,"Centre-Val de Loire",gpl,0.977
 2025-05-02,"Centre-Val de Loire",e10,1.639
-2025-05-02,"Centre-Val de Loire",sp98,1.738
+2025-05-02,"Centre-Val de Loire",sp98,1.736
 2025-05-02,Corse,gazole,1.690
 2025-05-02,Corse,sp95,1.809
 2025-05-02,"Grand Est",gazole,1.564
@@ -9166,7 +9166,7 @@ date,region,carburant,prix_median
 2025-05-04,"Centre-Val de Loire",sp95,1.689
 2025-05-04,"Centre-Val de Loire",e85,0.719
 2025-05-04,"Centre-Val de Loire",gpl,0.977
-2025-05-04,"Centre-Val de Loire",e10,1.635
+2025-05-04,"Centre-Val de Loire",e10,1.634
 2025-05-04,"Centre-Val de Loire",sp98,1.731
 2025-05-04,Corse,gazole,1.690
 2025-05-04,Corse,sp95,1.807
@@ -9463,7 +9463,7 @@ date,region,carburant,prix_median
 2025-05-08,"Centre-Val de Loire",e85,0.719
 2025-05-08,"Centre-Val de Loire",gpl,0.979
 2025-05-08,"Centre-Val de Loire",e10,1.621
-2025-05-08,"Centre-Val de Loire",sp98,1.718
+2025-05-08,"Centre-Val de Loire",sp98,1.717
 2025-05-08,Corse,gazole,1.649
 2025-05-08,Corse,sp95,1.774
 2025-05-08,"Grand Est",gazole,1.549
@@ -9758,7 +9758,7 @@ date,region,carburant,prix_median
 2025-05-12,"Centre-Val de Loire",sp95,1.679
 2025-05-12,"Centre-Val de Loire",e85,0.719
 2025-05-12,"Centre-Val de Loire",gpl,0.977
-2025-05-12,"Centre-Val de Loire",e10,1.626
+2025-05-12,"Centre-Val de Loire",e10,1.625
 2025-05-12,"Centre-Val de Loire",sp98,1.719
 2025-05-12,Corse,gazole,1.649
 2025-05-12,Corse,sp95,1.770
@@ -10203,7 +10203,7 @@ date,region,carburant,prix_median
 2025-05-18,"Centre-Val de Loire",e85,0.721
 2025-05-18,"Centre-Val de Loire",gpl,0.969
 2025-05-18,"Centre-Val de Loire",e10,1.649
-2025-05-18,"Centre-Val de Loire",sp98,1.743
+2025-05-18,"Centre-Val de Loire",sp98,1.742
 2025-05-18,Corse,gazole,1.689
 2025-05-18,Corse,sp95,1.820
 2025-05-18,"Grand Est",gazole,1.559
@@ -10277,7 +10277,7 @@ date,region,carburant,prix_median
 2025-05-19,"Centre-Val de Loire",e85,0.722
 2025-05-19,"Centre-Val de Loire",gpl,0.969
 2025-05-19,"Centre-Val de Loire",e10,1.649
-2025-05-19,"Centre-Val de Loire",sp98,1.743
+2025-05-19,"Centre-Val de Loire",sp98,1.742
 2025-05-19,Corse,gazole,1.690
 2025-05-19,Corse,sp95,1.820
 2025-05-19,"Grand Est",gazole,1.559
@@ -12197,7 +12197,7 @@ date,region,carburant,prix_median
 2025-06-14,Bretagne,gpl,0.939
 2025-06-14,Bretagne,e10,1.630
 2025-06-14,Bretagne,sp98,1.719
-2025-06-14,"Centre-Val de Loire",gazole,1.551
+2025-06-14,"Centre-Val de Loire",gazole,1.549
 2025-06-14,"Centre-Val de Loire",sp95,1.695
 2025-06-14,"Centre-Val de Loire",e85,0.721
 2025-06-14,"Centre-Val de Loire",gpl,0.969
@@ -12941,8 +12941,8 @@ date,region,carburant,prix_median
 2025-06-24,"Centre-Val de Loire",sp95,1.740
 2025-06-24,"Centre-Val de Loire",e85,0.725
 2025-06-24,"Centre-Val de Loire",gpl,0.988
-2025-06-24,"Centre-Val de Loire",e10,1.691
-2025-06-24,"Centre-Val de Loire",sp98,1.784
+2025-06-24,"Centre-Val de Loire",e10,1.690
+2025-06-24,"Centre-Val de Loire",sp98,1.783
 2025-06-24,Corse,gazole,1.779
 2025-06-24,Corse,sp95,1.840
 2025-06-24,Corse,gpl,1.300
@@ -13087,7 +13087,7 @@ date,region,carburant,prix_median
 2025-06-26,Bretagne,gpl,0.939
 2025-06-26,Bretagne,e10,1.669
 2025-06-26,Bretagne,sp98,1.759
-2025-06-26,"Centre-Val de Loire",gazole,1.648
+2025-06-26,"Centre-Val de Loire",gazole,1.647
 2025-06-26,"Centre-Val de Loire",sp95,1.739
 2025-06-26,"Centre-Val de Loire",e85,0.721
 2025-06-26,"Centre-Val de Loire",gpl,0.979
@@ -13167,7 +13167,7 @@ date,region,carburant,prix_median
 2025-06-27,"Centre-Val de Loire",e85,0.722
 2025-06-27,"Centre-Val de Loire",gpl,0.977
 2025-06-27,"Centre-Val de Loire",e10,1.679
-2025-06-27,"Centre-Val de Loire",sp98,1.775
+2025-06-27,"Centre-Val de Loire",sp98,1.774
 2025-06-27,Corse,gazole,1.779
 2025-06-27,Corse,sp95,1.850
 2025-06-27,Corse,gpl,1.300
@@ -13237,7 +13237,7 @@ date,region,carburant,prix_median
 2025-06-28,Bretagne,gpl,0.939
 2025-06-28,Bretagne,e10,1.649
 2025-06-28,Bretagne,sp98,1.749
-2025-06-28,"Centre-Val de Loire",gazole,1.625
+2025-06-28,"Centre-Val de Loire",gazole,1.624
 2025-06-28,"Centre-Val de Loire",sp95,1.725
 2025-06-28,"Centre-Val de Loire",e85,0.719
 2025-06-28,"Centre-Val de Loire",gpl,0.977
@@ -13311,7 +13311,7 @@ date,region,carburant,prix_median
 2025-06-29,Bretagne,gpl,0.939
 2025-06-29,Bretagne,e10,1.649
 2025-06-29,Bretagne,sp98,1.749
-2025-06-29,"Centre-Val de Loire",gazole,1.625
+2025-06-29,"Centre-Val de Loire",gazole,1.624
 2025-06-29,"Centre-Val de Loire",sp95,1.725
 2025-06-29,"Centre-Val de Loire",e85,0.719
 2025-06-29,"Centre-Val de Loire",gpl,0.977
@@ -13389,7 +13389,7 @@ date,region,carburant,prix_median
 2025-06-30,"Centre-Val de Loire",sp95,1.709
 2025-06-30,"Centre-Val de Loire",e85,0.719
 2025-06-30,"Centre-Val de Loire",gpl,0.977
-2025-06-30,"Centre-Val de Loire",e10,1.666
+2025-06-30,"Centre-Val de Loire",e10,1.667
 2025-06-30,"Centre-Val de Loire",sp98,1.765
 2025-06-30,Corse,gazole,1.759
 2025-06-30,Corse,sp95,1.839
@@ -13607,7 +13607,7 @@ date,region,carburant,prix_median
 2025-07-03,Bretagne,gpl,0.939
 2025-07-03,Bretagne,e10,1.619
 2025-07-03,Bretagne,sp98,1.715
-2025-07-03,"Centre-Val de Loire",gazole,1.597
+2025-07-03,"Centre-Val de Loire",gazole,1.596
 2025-07-03,"Centre-Val de Loire",sp95,1.699
 2025-07-03,"Centre-Val de Loire",e85,0.719
 2025-07-03,"Centre-Val de Loire",gpl,0.969
@@ -13681,12 +13681,12 @@ date,region,carburant,prix_median
 2025-07-04,Bretagne,gpl,0.919
 2025-07-04,Bretagne,e10,1.569
 2025-07-04,Bretagne,sp98,1.672
-2025-07-04,"Centre-Val de Loire",gazole,1.581
+2025-07-04,"Centre-Val de Loire",gazole,1.583
 2025-07-04,"Centre-Val de Loire",sp95,1.679
 2025-07-04,"Centre-Val de Loire",e85,0.703
 2025-07-04,"Centre-Val de Loire",gpl,0.969
 2025-07-04,"Centre-Val de Loire",e10,1.629
-2025-07-04,"Centre-Val de Loire",sp98,1.726
+2025-07-04,"Centre-Val de Loire",sp98,1.727
 2025-07-04,Corse,gazole,1.730
 2025-07-04,Corse,sp95,1.809
 2025-07-04,"Grand Est",gazole,1.599
@@ -14056,7 +14056,7 @@ date,region,carburant,prix_median
 2025-07-09,"Centre-Val de Loire",e85,0.709
 2025-07-09,"Centre-Val de Loire",gpl,0.969
 2025-07-09,"Centre-Val de Loire",e10,1.639
-2025-07-09,"Centre-Val de Loire",sp98,1.737
+2025-07-09,"Centre-Val de Loire",sp98,1.738
 2025-07-09,Corse,gazole,1.750
 2025-07-09,Corse,sp95,1.809
 2025-07-09,"Grand Est",gazole,1.630
@@ -14125,7 +14125,7 @@ date,region,carburant,prix_median
 2025-07-10,Bretagne,gpl,0.939
 2025-07-10,Bretagne,e10,1.625
 2025-07-10,Bretagne,sp98,1.709
-2025-07-10,"Centre-Val de Loire",gazole,1.629
+2025-07-10,"Centre-Val de Loire",gazole,1.628
 2025-07-10,"Centre-Val de Loire",sp95,1.699
 2025-07-10,"Centre-Val de Loire",e85,0.719
 2025-07-10,"Centre-Val de Loire",gpl,0.969
@@ -14199,11 +14199,11 @@ date,region,carburant,prix_median
 2025-07-11,Bretagne,gpl,0.939
 2025-07-11,Bretagne,e10,1.629
 2025-07-11,Bretagne,sp98,1.719
-2025-07-11,"Centre-Val de Loire",gazole,1.632
+2025-07-11,"Centre-Val de Loire",gazole,1.633
 2025-07-11,"Centre-Val de Loire",sp95,1.699
 2025-07-11,"Centre-Val de Loire",e85,0.719
 2025-07-11,"Centre-Val de Loire",gpl,0.969
-2025-07-11,"Centre-Val de Loire",e10,1.651
+2025-07-11,"Centre-Val de Loire",e10,1.650
 2025-07-11,"Centre-Val de Loire",sp98,1.741
 2025-07-11,Corse,gazole,1.756
 2025-07-11,Corse,sp95,1.819
@@ -14347,7 +14347,7 @@ date,region,carburant,prix_median
 2025-07-13,Bretagne,gpl,0.939
 2025-07-13,Bretagne,e10,1.629
 2025-07-13,Bretagne,sp98,1.719
-2025-07-13,"Centre-Val de Loire",gazole,1.636
+2025-07-13,"Centre-Val de Loire",gazole,1.637
 2025-07-13,"Centre-Val de Loire",sp95,1.699
 2025-07-13,"Centre-Val de Loire",e85,0.721
 2025-07-13,"Centre-Val de Loire",gpl,0.977
@@ -15755,12 +15755,12 @@ date,region,carburant,prix_median
 2025-08-01,Bretagne,gpl,0.929
 2025-08-01,Bretagne,e10,1.619
 2025-08-01,Bretagne,sp98,1.699
-2025-08-01,"Centre-Val de Loire",gazole,1.612
+2025-08-01,"Centre-Val de Loire",gazole,1.611
 2025-08-01,"Centre-Val de Loire",sp95,1.677
 2025-08-01,"Centre-Val de Loire",e85,0.688
-2025-08-01,"Centre-Val de Loire",gpl,0.965
+2025-08-01,"Centre-Val de Loire",gpl,0.969
 2025-08-01,"Centre-Val de Loire",e10,1.649
-2025-08-01,"Centre-Val de Loire",sp98,1.744
+2025-08-01,"Centre-Val de Loire",sp98,1.745
 2025-08-01,Corse,gazole,1.759
 2025-08-01,Corse,sp95,1.819
 2025-08-01,"Grand Est",gazole,1.626
@@ -15832,7 +15832,7 @@ date,region,carburant,prix_median
 2025-08-02,"Centre-Val de Loire",gazole,1.615
 2025-08-02,"Centre-Val de Loire",sp95,1.699
 2025-08-02,"Centre-Val de Loire",e85,0.698
-2025-08-02,"Centre-Val de Loire",gpl,0.965
+2025-08-02,"Centre-Val de Loire",gpl,0.969
 2025-08-02,"Centre-Val de Loire",e10,1.651
 2025-08-02,"Centre-Val de Loire",sp98,1.749
 2025-08-02,Corse,gazole,1.759
@@ -15906,7 +15906,7 @@ date,region,carburant,prix_median
 2025-08-03,"Centre-Val de Loire",gazole,1.615
 2025-08-03,"Centre-Val de Loire",sp95,1.699
 2025-08-03,"Centre-Val de Loire",e85,0.699
-2025-08-03,"Centre-Val de Loire",gpl,0.965
+2025-08-03,"Centre-Val de Loire",gpl,0.969
 2025-08-03,"Centre-Val de Loire",e10,1.652
 2025-08-03,"Centre-Val de Loire",sp98,1.749
 2025-08-03,Corse,gazole,1.759
@@ -16500,7 +16500,7 @@ date,region,carburant,prix_median
 2025-08-11,"Centre-Val de Loire",e85,0.709
 2025-08-11,"Centre-Val de Loire",gpl,0.969
 2025-08-11,"Centre-Val de Loire",e10,1.652
-2025-08-11,"Centre-Val de Loire",sp98,1.749
+2025-08-11,"Centre-Val de Loire",sp98,1.748
 2025-08-11,Corse,gazole,1.719
 2025-08-11,Corse,sp95,1.808
 2025-08-11,"Grand Est",gazole,1.599
@@ -16574,7 +16574,7 @@ date,region,carburant,prix_median
 2025-08-12,"Centre-Val de Loire",e85,0.711
 2025-08-12,"Centre-Val de Loire",gpl,0.965
 2025-08-12,"Centre-Val de Loire",e10,1.652
-2025-08-12,"Centre-Val de Loire",sp98,1.749
+2025-08-12,"Centre-Val de Loire",sp98,1.748
 2025-08-12,Corse,gazole,1.719
 2025-08-12,Corse,sp95,1.799
 2025-08-12,"Grand Est",gazole,1.599
@@ -17165,8 +17165,8 @@ date,region,carburant,prix_median
 2025-08-20,"Centre-Val de Loire",sp95,1.689
 2025-08-20,"Centre-Val de Loire",e85,0.714
 2025-08-20,"Centre-Val de Loire",gpl,0.965
-2025-08-20,"Centre-Val de Loire",e10,1.648
-2025-08-20,"Centre-Val de Loire",sp98,1.736
+2025-08-20,"Centre-Val de Loire",e10,1.647
+2025-08-20,"Centre-Val de Loire",sp98,1.735
 2025-08-20,Corse,gazole,1.730
 2025-08-20,Corse,sp95,1.809
 2025-08-20,Corse,gpl,1.283
@@ -17986,7 +17986,7 @@ date,region,carburant,prix_median
 2025-08-31,"Centre-Val de Loire",e85,0.709
 2025-08-31,"Centre-Val de Loire",gpl,0.965
 2025-08-31,"Centre-Val de Loire",e10,1.649
-2025-08-31,"Centre-Val de Loire",sp98,1.739
+2025-08-31,"Centre-Val de Loire",sp98,1.738
 2025-08-31,Corse,gazole,1.710
 2025-08-31,Corse,sp95,1.795
 2025-08-31,"Grand Est",gazole,1.581
@@ -18504,7 +18504,7 @@ date,region,carburant,prix_median
 2025-09-07,"Centre-Val de Loire",e85,0.710
 2025-09-07,"Centre-Val de Loire",gpl,0.977
 2025-09-07,"Centre-Val de Loire",e10,1.655
-2025-09-07,"Centre-Val de Loire",sp98,1.742
+2025-09-07,"Centre-Val de Loire",sp98,1.741
 2025-09-07,Corse,gazole,1.739
 2025-09-07,Corse,sp95,1.830
 2025-09-07,"Grand Est",gazole,1.590
@@ -19687,7 +19687,7 @@ date,region,carburant,prix_median
 2025-09-23,"Centre-Val de Loire",sp95,1.719
 2025-09-23,"Centre-Val de Loire",e85,0.719
 2025-09-23,"Centre-Val de Loire",gpl,0.977
-2025-09-23,"Centre-Val de Loire",e10,1.675
+2025-09-23,"Centre-Val de Loire",e10,1.674
 2025-09-23,"Centre-Val de Loire",sp98,1.759
 2025-09-23,Corse,gazole,1.733
 2025-09-23,Corse,sp95,1.817
@@ -20127,7 +20127,7 @@ date,region,carburant,prix_median
 2025-09-29,Bretagne,gpl,0.939
 2025-09-29,Bretagne,e10,1.655
 2025-09-29,Bretagne,sp98,1.742
-2025-09-29,"Centre-Val de Loire",gazole,1.614
+2025-09-29,"Centre-Val de Loire",gazole,1.613
 2025-09-29,"Centre-Val de Loire",sp95,1.715
 2025-09-29,"Centre-Val de Loire",e85,0.719
 2025-09-29,"Centre-Val de Loire",gpl,0.989
@@ -20427,7 +20427,7 @@ date,region,carburant,prix_median
 2025-10-03,"Centre-Val de Loire",sp95,1.726
 2025-10-03,"Centre-Val de Loire",e85,0.709
 2025-10-03,"Centre-Val de Loire",gpl,0.977
-2025-10-03,"Centre-Val de Loire",e10,1.672
+2025-10-03,"Centre-Val de Loire",e10,1.671
 2025-10-03,"Centre-Val de Loire",sp98,1.762
 2025-10-03,Corse,gazole,1.760
 2025-10-03,Corse,sp95,1.850
@@ -21024,7 +21024,7 @@ date,region,carburant,prix_median
 2025-10-11,"Centre-Val de Loire",sp95,1.705
 2025-10-11,"Centre-Val de Loire",e85,0.709
 2025-10-11,"Centre-Val de Loire",gpl,0.977
-2025-10-11,"Centre-Val de Loire",e10,1.660
+2025-10-11,"Centre-Val de Loire",e10,1.659
 2025-10-11,"Centre-Val de Loire",sp98,1.754
 2025-10-11,Corse,gazole,1.750
 2025-10-11,Corse,sp95,1.820
@@ -21099,7 +21099,7 @@ date,region,carburant,prix_median
 2025-10-12,"Centre-Val de Loire",sp95,1.705
 2025-10-12,"Centre-Val de Loire",e85,0.709
 2025-10-12,"Centre-Val de Loire",gpl,0.977
-2025-10-12,"Centre-Val de Loire",e10,1.660
+2025-10-12,"Centre-Val de Loire",e10,1.659
 2025-10-12,"Centre-Val de Loire",sp98,1.754
 2025-10-12,Corse,gazole,1.750
 2025-10-12,Corse,sp95,1.827
@@ -21400,7 +21400,7 @@ date,region,carburant,prix_median
 2025-10-16,"Centre-Val de Loire",e85,0.721
 2025-10-16,"Centre-Val de Loire",gpl,0.989
 2025-10-16,"Centre-Val de Loire",e10,1.660
-2025-10-16,"Centre-Val de Loire",sp98,1.751
+2025-10-16,"Centre-Val de Loire",sp98,1.749
 2025-10-16,Corse,gazole,1.759
 2025-10-16,Corse,sp95,1.828
 2025-10-16,Corse,gpl,1.283
@@ -21475,7 +21475,7 @@ date,region,carburant,prix_median
 2025-10-17,"Centre-Val de Loire",e85,0.688
 2025-10-17,"Centre-Val de Loire",gpl,0.977
 2025-10-17,"Centre-Val de Loire",e10,1.642
-2025-10-17,"Centre-Val de Loire",sp98,1.737
+2025-10-17,"Centre-Val de Loire",sp98,1.739
 2025-10-17,Corse,gazole,1.750
 2025-10-17,Corse,sp95,1.820
 2025-10-17,"Grand Est",gazole,1.574
@@ -21696,8 +21696,8 @@ date,region,carburant,prix_median
 2025-10-20,"Centre-Val de Loire",sp95,1.695
 2025-10-20,"Centre-Val de Loire",e85,0.699
 2025-10-20,"Centre-Val de Loire",gpl,0.974
-2025-10-20,"Centre-Val de Loire",e10,1.653
-2025-10-20,"Centre-Val de Loire",sp98,1.743
+2025-10-20,"Centre-Val de Loire",e10,1.652
+2025-10-20,"Centre-Val de Loire",sp98,1.742
 2025-10-20,Corse,gazole,1.720
 2025-10-20,Corse,sp95,1.790
 2025-10-20,"Grand Est",gazole,1.573
@@ -21844,7 +21844,7 @@ date,region,carburant,prix_median
 2025-10-22,"Centre-Val de Loire",sp95,1.698
 2025-10-22,"Centre-Val de Loire",e85,0.699
 2025-10-22,"Centre-Val de Loire",gpl,0.977
-2025-10-22,"Centre-Val de Loire",e10,1.640
+2025-10-22,"Centre-Val de Loire",e10,1.641
 2025-10-22,"Centre-Val de Loire",sp98,1.735
 2025-10-22,Corse,gazole,1.720
 2025-10-22,Corse,sp95,1.790
@@ -22215,7 +22215,7 @@ date,region,carburant,prix_median
 2025-10-27,"Centre-Val de Loire",e85,0.719
 2025-10-27,"Centre-Val de Loire",gpl,0.977
 2025-10-27,"Centre-Val de Loire",e10,1.649
-2025-10-27,"Centre-Val de Loire",sp98,1.740
+2025-10-27,"Centre-Val de Loire",sp98,1.741
 2025-10-27,Corse,gazole,1.719
 2025-10-27,Corse,sp95,1.793
 2025-10-27,"Grand Est",gazole,1.605
@@ -22584,7 +22584,7 @@ date,region,carburant,prix_median
 2025-11-01,"Centre-Val de Loire",sp95,1.705
 2025-11-01,"Centre-Val de Loire",e85,0.719
 2025-11-01,"Centre-Val de Loire",gpl,0.965
-2025-11-01,"Centre-Val de Loire",e10,1.659
+2025-11-01,"Centre-Val de Loire",e10,1.658
 2025-11-01,"Centre-Val de Loire",sp98,1.748
 2025-11-01,Corse,gazole,1.759
 2025-11-01,Corse,sp95,1.819
@@ -22658,7 +22658,7 @@ date,region,carburant,prix_median
 2025-11-02,"Centre-Val de Loire",sp95,1.706
 2025-11-02,"Centre-Val de Loire",e85,0.719
 2025-11-02,"Centre-Val de Loire",gpl,0.965
-2025-11-02,"Centre-Val de Loire",e10,1.659
+2025-11-02,"Centre-Val de Loire",e10,1.658
 2025-11-02,"Centre-Val de Loire",sp98,1.749
 2025-11-02,Corse,gazole,1.759
 2025-11-02,Corse,sp95,1.819
@@ -23323,7 +23323,7 @@ date,region,carburant,prix_median
 2025-11-11,Bretagne,gpl,0.929
 2025-11-11,Bretagne,e10,1.645
 2025-11-11,Bretagne,sp98,1.726
-2025-11-11,"Centre-Val de Loire",gazole,1.659
+2025-11-11,"Centre-Val de Loire",gazole,1.658
 2025-11-11,"Centre-Val de Loire",sp95,1.715
 2025-11-11,"Centre-Val de Loire",e85,0.745
 2025-11-11,"Centre-Val de Loire",gpl,0.959
@@ -23928,7 +23928,7 @@ date,region,carburant,prix_median
 2025-11-19,"Centre-Val de Loire",e85,0.749
 2025-11-19,"Centre-Val de Loire",gpl,0.959
 2025-11-19,"Centre-Val de Loire",e10,1.693
-2025-11-19,"Centre-Val de Loire",sp98,1.785
+2025-11-19,"Centre-Val de Loire",sp98,1.784
 2025-11-19,Corse,gazole,1.809
 2025-11-19,Corse,sp95,1.846
 2025-11-19,Corse,gpl,1.300
@@ -24003,7 +24003,7 @@ date,region,carburant,prix_median
 2025-11-20,"Centre-Val de Loire",e85,0.749
 2025-11-20,"Centre-Val de Loire",gpl,0.959
 2025-11-20,"Centre-Val de Loire",e10,1.689
-2025-11-20,"Centre-Val de Loire",sp98,1.783
+2025-11-20,"Centre-Val de Loire",sp98,1.782
 2025-11-20,Corse,gazole,1.809
 2025-11-20,Corse,sp95,1.844
 2025-11-20,"Grand Est",gazole,1.690
@@ -24368,7 +24368,7 @@ date,region,carburant,prix_median
 2025-11-25,Bretagne,gpl,0.919
 2025-11-25,Bretagne,e10,1.659
 2025-11-25,Bretagne,sp98,1.744
-2025-11-25,"Centre-Val de Loire",gazole,1.678
+2025-11-25,"Centre-Val de Loire",gazole,1.679
 2025-11-25,"Centre-Val de Loire",sp95,1.729
 2025-11-25,"Centre-Val de Loire",e85,0.739
 2025-11-25,"Centre-Val de Loire",gpl,0.959
@@ -24594,8 +24594,8 @@ date,region,carburant,prix_median
 2025-11-28,"Centre-Val de Loire",sp95,1.718
 2025-11-28,"Centre-Val de Loire",e85,0.739
 2025-11-28,"Centre-Val de Loire",gpl,0.965
-2025-11-28,"Centre-Val de Loire",e10,1.663
-2025-11-28,"Centre-Val de Loire",sp98,1.755
+2025-11-28,"Centre-Val de Loire",e10,1.662
+2025-11-28,"Centre-Val de Loire",sp98,1.756
 2025-11-28,Corse,gazole,1.790
 2025-11-28,Corse,sp95,1.839
 2025-11-28,"Grand Est",gazole,1.668
@@ -24739,7 +24739,7 @@ date,region,carburant,prix_median
 2025-11-30,Bretagne,gpl,0.939
 2025-11-30,Bretagne,e10,1.633
 2025-11-30,Bretagne,sp98,1.729
-2025-11-30,"Centre-Val de Loire",gazole,1.645
+2025-11-30,"Centre-Val de Loire",gazole,1.643
 2025-11-30,"Centre-Val de Loire",sp95,1.711
 2025-11-30,"Centre-Val de Loire",e85,0.741
 2025-11-30,"Centre-Val de Loire",gpl,0.965
@@ -24818,7 +24818,7 @@ date,region,carburant,prix_median
 2025-12-01,"Centre-Val de Loire",sp95,1.710
 2025-12-01,"Centre-Val de Loire",e85,0.739
 2025-12-01,"Centre-Val de Loire",gpl,0.974
-2025-12-01,"Centre-Val de Loire",e10,1.661
+2025-12-01,"Centre-Val de Loire",e10,1.659
 2025-12-01,"Centre-Val de Loire",sp98,1.751
 2025-12-01,Corse,gazole,1.788
 2025-12-01,Corse,sp95,1.834
@@ -24894,7 +24894,7 @@ date,region,carburant,prix_median
 2025-12-02,"Centre-Val de Loire",e85,0.739
 2025-12-02,"Centre-Val de Loire",gpl,0.974
 2025-12-02,"Centre-Val de Loire",e10,1.663
-2025-12-02,"Centre-Val de Loire",sp98,1.754
+2025-12-02,"Centre-Val de Loire",sp98,1.755
 2025-12-02,Corse,gazole,1.779
 2025-12-02,Corse,sp95,1.834
 2025-12-02,Corse,gpl,1.300
@@ -24964,7 +24964,7 @@ date,region,carburant,prix_median
 2025-12-03,Bretagne,gpl,0.929
 2025-12-03,Bretagne,e10,1.634
 2025-12-03,Bretagne,sp98,1.729
-2025-12-03,"Centre-Val de Loire",gazole,1.624
+2025-12-03,"Centre-Val de Loire",gazole,1.623
 2025-12-03,"Centre-Val de Loire",sp95,1.709
 2025-12-03,"Centre-Val de Loire",e85,0.741
 2025-12-03,"Centre-Val de Loire",gpl,0.977
@@ -25117,7 +25117,7 @@ date,region,carburant,prix_median
 2025-12-05,"Centre-Val de Loire",sp95,1.704
 2025-12-05,"Centre-Val de Loire",e85,0.734
 2025-12-05,"Centre-Val de Loire",gpl,0.977
-2025-12-05,"Centre-Val de Loire",e10,1.658
+2025-12-05,"Centre-Val de Loire",e10,1.656
 2025-12-05,"Centre-Val de Loire",sp98,1.753
 2025-12-05,Corse,gazole,1.780
 2025-12-05,Corse,sp95,1.846
@@ -25192,7 +25192,7 @@ date,region,carburant,prix_median
 2025-12-06,"Centre-Val de Loire",sp95,1.701
 2025-12-06,"Centre-Val de Loire",e85,0.735
 2025-12-06,"Centre-Val de Loire",gpl,0.977
-2025-12-06,"Centre-Val de Loire",e10,1.653
+2025-12-06,"Centre-Val de Loire",e10,1.652
 2025-12-06,"Centre-Val de Loire",sp98,1.749
 2025-12-06,Corse,gazole,1.779
 2025-12-06,Corse,sp95,1.834
@@ -25263,7 +25263,7 @@ date,region,carburant,prix_median
 2025-12-07,Bretagne,gpl,0.929
 2025-12-07,Bretagne,e10,1.629
 2025-12-07,Bretagne,sp98,1.724
-2025-12-07,"Centre-Val de Loire",gazole,1.609
+2025-12-07,"Centre-Val de Loire",gazole,1.607
 2025-12-07,"Centre-Val de Loire",sp95,1.701
 2025-12-07,"Centre-Val de Loire",e85,0.735
 2025-12-07,"Centre-Val de Loire",gpl,0.977
@@ -25342,7 +25342,7 @@ date,region,carburant,prix_median
 2025-12-08,"Centre-Val de Loire",sp95,1.704
 2025-12-08,"Centre-Val de Loire",e85,0.739
 2025-12-08,"Centre-Val de Loire",gpl,0.977
-2025-12-08,"Centre-Val de Loire",e10,1.653
+2025-12-08,"Centre-Val de Loire",e10,1.652
 2025-12-08,"Centre-Val de Loire",sp98,1.749
 2025-12-08,Corse,gazole,1.770
 2025-12-08,Corse,sp95,1.829
@@ -25941,7 +25941,7 @@ date,region,carburant,prix_median
 2025-12-16,"Centre-Val de Loire",gazole,1.569
 2025-12-16,"Centre-Val de Loire",sp95,1.688
 2025-12-16,"Centre-Val de Loire",e85,0.719
-2025-12-16,"Centre-Val de Loire",gpl,0.974
+2025-12-16,"Centre-Val de Loire",gpl,0.959
 2025-12-16,"Centre-Val de Loire",e10,1.629
 2025-12-16,"Centre-Val de Loire",sp98,1.725
 2025-12-16,Corse,gazole,1.729
@@ -26013,10 +26013,10 @@ date,region,carburant,prix_median
 2025-12-17,Bretagne,gpl,0.924
 2025-12-17,Bretagne,e10,1.599
 2025-12-17,Bretagne,sp98,1.694
-2025-12-17,"Centre-Val de Loire",gazole,1.567
+2025-12-17,"Centre-Val de Loire",gazole,1.566
 2025-12-17,"Centre-Val de Loire",sp95,1.684
 2025-12-17,"Centre-Val de Loire",e85,0.711
-2025-12-17,"Centre-Val de Loire",gpl,0.974
+2025-12-17,"Centre-Val de Loire",gpl,0.973
 2025-12-17,"Centre-Val de Loire",e10,1.624
 2025-12-17,"Centre-Val de Loire",sp98,1.719
 2025-12-17,Corse,gazole,1.729
@@ -26091,7 +26091,7 @@ date,region,carburant,prix_median
 2025-12-18,"Centre-Val de Loire",gazole,1.559
 2025-12-18,"Centre-Val de Loire",sp95,1.679
 2025-12-18,"Centre-Val de Loire",e85,0.721
-2025-12-18,"Centre-Val de Loire",gpl,0.973
+2025-12-18,"Centre-Val de Loire",gpl,0.959
 2025-12-18,"Centre-Val de Loire",e10,1.619
 2025-12-18,"Centre-Val de Loire",sp98,1.716
 2025-12-18,Corse,gazole,1.729
@@ -26238,7 +26238,7 @@ date,region,carburant,prix_median
 2025-12-20,Bretagne,gpl,0.902
 2025-12-20,Bretagne,e10,1.569
 2025-12-20,Bretagne,sp98,1.659
-2025-12-20,"Centre-Val de Loire",gazole,1.548
+2025-12-20,"Centre-Val de Loire",gazole,1.546
 2025-12-20,"Centre-Val de Loire",sp95,1.655
 2025-12-20,"Centre-Val de Loire",e85,0.699
 2025-12-20,"Centre-Val de Loire",gpl,0.959
@@ -26389,8 +26389,8 @@ date,region,carburant,prix_median
 2025-12-22,"Centre-Val de Loire",gazole,1.546
 2025-12-22,"Centre-Val de Loire",sp95,1.659
 2025-12-22,"Centre-Val de Loire",e85,0.709
-2025-12-22,"Centre-Val de Loire",gpl,0.973
-2025-12-22,"Centre-Val de Loire",e10,1.605
+2025-12-22,"Centre-Val de Loire",gpl,0.959
+2025-12-22,"Centre-Val de Loire",e10,1.606
 2025-12-22,"Centre-Val de Loire",sp98,1.699
 2025-12-22,Corse,gazole,1.710
 2025-12-22,Corse,sp95,1.809
@@ -26612,7 +26612,7 @@ date,region,carburant,prix_median
 2025-12-25,"Centre-Val de Loire",sp95,1.659
 2025-12-25,"Centre-Val de Loire",e85,0.705
 2025-12-25,"Centre-Val de Loire",gpl,0.974
-2025-12-25,"Centre-Val de Loire",e10,1.603
+2025-12-25,"Centre-Val de Loire",e10,1.604
 2025-12-25,"Centre-Val de Loire",sp98,1.699
 2025-12-25,Corse,gazole,1.700
 2025-12-25,Corse,sp95,1.800
@@ -27280,7 +27280,7 @@ date,region,carburant,prix_median
 2026-01-03,"Centre-Val de Loire",sp95,1.689
 2026-01-03,"Centre-Val de Loire",e85,0.754
 2026-01-03,"Centre-Val de Loire",gpl,0.974
-2026-01-03,"Centre-Val de Loire",e10,1.636
+2026-01-03,"Centre-Val de Loire",e10,1.635
 2026-01-03,"Centre-Val de Loire",sp98,1.719
 2026-01-03,Corse,gazole,1.700
 2026-01-03,Corse,sp95,1.787
@@ -27428,7 +27428,7 @@ date,region,carburant,prix_median
 2026-01-05,"Centre-Val de Loire",sp95,1.690
 2026-01-05,"Centre-Val de Loire",e85,0.754
 2026-01-05,"Centre-Val de Loire",gpl,0.977
-2026-01-05,"Centre-Val de Loire",e10,1.644
+2026-01-05,"Centre-Val de Loire",e10,1.643
 2026-01-05,"Centre-Val de Loire",sp98,1.729
 2026-01-05,Corse,gazole,1.710
 2026-01-05,Corse,sp95,1.792
@@ -52590,7 +52590,7 @@ date,region,carburant,prix_median
 2026-12-08,"Provence-Alpes-Côte d'Azur",gpl,1.085
 2026-12-08,"Provence-Alpes-Côte d'Azur",e10,1.899
 2026-12-08,"Provence-Alpes-Côte d'Azur",sp98,1.996
-2026-12-09,Auvergne-Rhône-Alpes,gazole,2.011
+2026-12-09,Auvergne-Rhône-Alpes,gazole,2.009
 2026-12-09,Auvergne-Rhône-Alpes,sp95,1.989
 2026-12-09,Auvergne-Rhône-Alpes,e85,0.876
 2026-12-09,Auvergne-Rhône-Alpes,gpl,1.091
@@ -52617,7 +52617,7 @@ date,region,carburant,prix_median
 2026-12-09,Corse,gazole,2.120
 2026-12-09,Corse,sp95,1.990
 2026-12-09,Corse,gpl,1.380
-2026-12-09,"Grand Est",gazole,2.022
+2026-12-09,"Grand Est",gazole,2.020
 2026-12-09,"Grand Est",sp95,1.989
 2026-12-09,"Grand Est",e85,0.880
 2026-12-09,"Grand Est",gpl,1.039
@@ -52633,7 +52633,7 @@ date,region,carburant,prix_median
 2026-12-09,Île-de-France,sp95,1.959
 2026-12-09,Île-de-France,e85,0.912
 2026-12-09,Île-de-France,gpl,1.100
-2026-12-09,Île-de-France,e10,1.904
+2026-12-09,Île-de-France,e10,1.905
 2026-12-09,Île-de-France,sp98,1.990
 2026-12-09,Normandie,gazole,1.989
 2026-12-09,Normandie,sp95,1.960
@@ -52665,3 +52665,78 @@ date,region,carburant,prix_median
 2026-12-09,"Provence-Alpes-Côte d'Azur",gpl,1.085
 2026-12-09,"Provence-Alpes-Côte d'Azur",e10,1.899
 2026-12-09,"Provence-Alpes-Côte d'Azur",sp98,1.994
+2026-12-10,Auvergne-Rhône-Alpes,gazole,1.999
+2026-12-10,Auvergne-Rhône-Alpes,sp95,1.989
+2026-12-10,Auvergne-Rhône-Alpes,e85,0.869
+2026-12-10,Auvergne-Rhône-Alpes,gpl,1.098
+2026-12-10,Auvergne-Rhône-Alpes,e10,1.905
+2026-12-10,Auvergne-Rhône-Alpes,sp98,1.999
+2026-12-10,Bourgogne-Franche-Comté,gazole,2.032
+2026-12-10,Bourgogne-Franche-Comté,sp95,1.998
+2026-12-10,Bourgogne-Franche-Comté,e85,0.869
+2026-12-10,Bourgogne-Franche-Comté,gpl,1.098
+2026-12-10,Bourgogne-Franche-Comté,e10,1.909
+2026-12-10,Bourgogne-Franche-Comté,sp98,2.019
+2026-12-10,Bretagne,gazole,1.955
+2026-12-10,Bretagne,sp95,1.930
+2026-12-10,Bretagne,e85,0.858
+2026-12-10,Bretagne,gpl,1.028
+2026-12-10,Bretagne,e10,1.865
+2026-12-10,Bretagne,sp98,1.969
+2026-12-10,"Centre-Val de Loire",gazole,1.984
+2026-12-10,"Centre-Val de Loire",sp95,1.969
+2026-12-10,"Centre-Val de Loire",e85,0.868
+2026-12-10,"Centre-Val de Loire",gpl,1.049
+2026-12-10,"Centre-Val de Loire",e10,1.899
+2026-12-10,"Centre-Val de Loire",sp98,1.990
+2026-12-10,Corse,gazole,2.080
+2026-12-10,Corse,sp95,1.990
+2026-12-10,Corse,gpl,1.380
+2026-12-10,"Grand Est",gazole,2.011
+2026-12-10,"Grand Est",sp95,1.989
+2026-12-10,"Grand Est",e85,0.880
+2026-12-10,"Grand Est",gpl,1.039
+2026-12-10,"Grand Est",e10,1.918
+2026-12-10,"Grand Est",sp98,1.999
+2026-12-10,Hauts-de-France,gazole,1.979
+2026-12-10,Hauts-de-France,sp95,1.949
+2026-12-10,Hauts-de-France,e85,0.859
+2026-12-10,Hauts-de-France,gpl,1.064
+2026-12-10,Hauts-de-France,e10,1.881
+2026-12-10,Hauts-de-France,sp98,1.980
+2026-12-10,Île-de-France,gazole,2.027
+2026-12-10,Île-de-France,sp95,1.949
+2026-12-10,Île-de-France,e85,0.911
+2026-12-10,Île-de-France,gpl,1.099
+2026-12-10,Île-de-France,e10,1.900
+2026-12-10,Île-de-France,sp98,1.990
+2026-12-10,Normandie,gazole,1.979
+2026-12-10,Normandie,sp95,1.959
+2026-12-10,Normandie,e85,0.859
+2026-12-10,Normandie,gpl,1.049
+2026-12-10,Normandie,e10,1.893
+2026-12-10,Normandie,sp98,1.989
+2026-12-10,Nouvelle-Aquitaine,gazole,1.984
+2026-12-10,Nouvelle-Aquitaine,sp95,1.959
+2026-12-10,Nouvelle-Aquitaine,e85,0.849
+2026-12-10,Nouvelle-Aquitaine,gpl,1.079
+2026-12-10,Nouvelle-Aquitaine,e10,1.885
+2026-12-10,Nouvelle-Aquitaine,sp98,1.989
+2026-12-10,Occitanie,gazole,1.999
+2026-12-10,Occitanie,sp95,1.969
+2026-12-10,Occitanie,e85,0.864
+2026-12-10,Occitanie,gpl,1.097
+2026-12-10,Occitanie,e10,1.899
+2026-12-10,Occitanie,sp98,1.995
+2026-12-10,"Pays de la Loire",gazole,1.967
+2026-12-10,"Pays de la Loire",sp95,1.959
+2026-12-10,"Pays de la Loire",e85,0.858
+2026-12-10,"Pays de la Loire",gpl,1.049
+2026-12-10,"Pays de la Loire",e10,1.879
+2026-12-10,"Pays de la Loire",sp98,1.979
+2026-12-10,"Provence-Alpes-Côte d'Azur",gazole,1.999
+2026-12-10,"Provence-Alpes-Côte d'Azur",sp95,1.980
+2026-12-10,"Provence-Alpes-Côte d'Azur",e85,0.896
+2026-12-10,"Provence-Alpes-Côte d'Azur",gpl,1.085
+2026-12-10,"Provence-Alpes-Côte d'Azur",e10,1.901
+2026-12-10,"Provence-Alpes-Côte d'Azur",sp98,1.992
