@@ -82,7 +82,7 @@ date,region,carburant,prix_median
 2025-01-02,Bourgogne-Franche-Comté,e85,0.789
 2025-01-02,Bourgogne-Franche-Comté,gpl,0.999
 2025-01-02,Bourgogne-Franche-Comté,e10,1.733
-2025-01-02,Bourgogne-Franche-Comté,sp98,1.830
+2025-01-02,Bourgogne-Franche-Comté,sp98,1.831
 2025-01-02,Bretagne,gazole,1.629
 2025-01-02,Bretagne,sp95,1.739
 2025-01-02,Bretagne,e85,0.769
@@ -451,7 +451,7 @@ date,region,carburant,prix_median
 2025-01-07,Bourgogne-Franche-Comté,sp95,1.789
 2025-01-07,Bourgogne-Franche-Comté,e85,0.785
 2025-01-07,Bourgogne-Franche-Comté,gpl,0.997
-2025-01-07,Bourgogne-Franche-Comté,e10,1.742
+2025-01-07,Bourgogne-Franche-Comté,e10,1.744
 2025-01-07,Bourgogne-Franche-Comté,sp98,1.849
 2025-01-07,Bretagne,gazole,1.643
 2025-01-07,Bretagne,sp95,1.758
@@ -599,7 +599,7 @@ date,region,carburant,prix_median
 2025-01-09,Bourgogne-Franche-Comté,sp95,1.790
 2025-01-09,Bourgogne-Franche-Comté,e85,0.789
 2025-01-09,Bourgogne-Franche-Comté,gpl,0.997
-2025-01-09,Bourgogne-Franche-Comté,e10,1.744
+2025-01-09,Bourgogne-Franche-Comté,e10,1.745
 2025-01-09,Bourgogne-Franche-Comté,sp98,1.849
 2025-01-09,Bretagne,gazole,1.645
 2025-01-09,Bretagne,sp95,1.759
@@ -1349,7 +1349,7 @@ date,region,carburant,prix_median
 2025-01-19,Bourgogne-Franche-Comté,e85,0.799
 2025-01-19,Bourgogne-Franche-Comté,gpl,0.999
 2025-01-19,Bourgogne-Franche-Comté,e10,1.775
-2025-01-19,Bourgogne-Franche-Comté,sp98,1.883
+2025-01-19,Bourgogne-Franche-Comté,sp98,1.885
 2025-01-19,Bretagne,gazole,1.699
 2025-01-19,Bretagne,sp95,1.779
 2025-01-19,Bretagne,e85,0.770
@@ -1723,7 +1723,7 @@ date,region,carburant,prix_median
 2025-01-24,Bourgogne-Franche-Comté,sp95,1.845
 2025-01-24,Bourgogne-Franche-Comté,e85,0.799
 2025-01-24,Bourgogne-Franche-Comté,gpl,0.999
-2025-01-24,Bourgogne-Franche-Comté,e10,1.776
+2025-01-24,Bourgogne-Franche-Comté,e10,1.778
 2025-01-24,Bourgogne-Franche-Comté,sp98,1.889
 2025-01-24,Bretagne,gazole,1.699
 2025-01-24,Bretagne,sp95,1.780
@@ -1872,7 +1872,7 @@ date,region,carburant,prix_median
 2025-01-26,Bourgogne-Franche-Comté,e85,0.799
 2025-01-26,Bourgogne-Franche-Comté,gpl,0.999
 2025-01-26,Bourgogne-Franche-Comté,e10,1.769
-2025-01-26,Bourgogne-Franche-Comté,sp98,1.877
+2025-01-26,Bourgogne-Franche-Comté,sp98,1.878
 2025-01-26,Bretagne,gazole,1.691
 2025-01-26,Bretagne,sp95,1.779
 2025-01-26,Bretagne,e85,0.772
@@ -1946,7 +1946,7 @@ date,region,carburant,prix_median
 2025-01-27,Bourgogne-Franche-Comté,e85,0.796
 2025-01-27,Bourgogne-Franche-Comté,gpl,0.999
 2025-01-27,Bourgogne-Franche-Comté,e10,1.769
-2025-01-27,Bourgogne-Franche-Comté,sp98,1.875
+2025-01-27,Bourgogne-Franche-Comté,sp98,1.876
 2025-01-27,Bretagne,gazole,1.688
 2025-01-27,Bretagne,sp95,1.776
 2025-01-27,Bretagne,e85,0.772
@@ -2019,7 +2019,7 @@ date,region,carburant,prix_median
 2025-01-28,Bourgogne-Franche-Comté,sp95,1.819
 2025-01-28,Bourgogne-Franche-Comté,e85,0.789
 2025-01-28,Bourgogne-Franche-Comté,gpl,0.999
-2025-01-28,Bourgogne-Franche-Comté,e10,1.764
+2025-01-28,Bourgogne-Franche-Comté,e10,1.765
 2025-01-28,Bourgogne-Franche-Comté,sp98,1.874
 2025-01-28,Bretagne,gazole,1.679
 2025-01-28,Bretagne,sp95,1.772
@@ -2089,7 +2089,7 @@ date,region,carburant,prix_median
 2025-01-29,Auvergne-Rhône-Alpes,gpl,0.999
 2025-01-29,Auvergne-Rhône-Alpes,e10,1.777
 2025-01-29,Auvergne-Rhône-Alpes,sp98,1.879
-2025-01-29,Bourgogne-Franche-Comté,gazole,1.703
+2025-01-29,Bourgogne-Franche-Comté,gazole,1.704
 2025-01-29,Bourgogne-Franche-Comté,sp95,1.814
 2025-01-29,Bourgogne-Franche-Comté,e85,0.789
 2025-01-29,Bourgogne-Franche-Comté,gpl,0.999
@@ -2541,7 +2541,7 @@ date,region,carburant,prix_median
 2025-02-04,Bourgogne-Franche-Comté,e85,0.786
 2025-02-04,Bourgogne-Franche-Comté,gpl,0.997
 2025-02-04,Bourgogne-Franche-Comté,e10,1.755
-2025-02-04,Bourgogne-Franche-Comté,sp98,1.863
+2025-02-04,Bourgogne-Franche-Comté,sp98,1.865
 2025-02-04,Bretagne,gazole,1.661
 2025-02-04,Bretagne,sp95,1.769
 2025-02-04,Bretagne,e85,0.773
@@ -2834,7 +2834,7 @@ date,region,carburant,prix_median
 2025-02-08,Auvergne-Rhône-Alpes,gpl,0.999
 2025-02-08,Auvergne-Rhône-Alpes,e10,1.769
 2025-02-08,Auvergne-Rhône-Alpes,sp98,1.878
-2025-02-08,Bourgogne-Franche-Comté,gazole,1.691
+2025-02-08,Bourgogne-Franche-Comté,gazole,1.693
 2025-02-08,Bourgogne-Franche-Comté,sp95,1.809
 2025-02-08,Bourgogne-Franche-Comté,e85,0.789
 2025-02-08,Bourgogne-Franche-Comté,gpl,0.999
@@ -2908,7 +2908,7 @@ date,region,carburant,prix_median
 2025-02-09,Auvergne-Rhône-Alpes,gpl,0.999
 2025-02-09,Auvergne-Rhône-Alpes,e10,1.769
 2025-02-09,Auvergne-Rhône-Alpes,sp98,1.878
-2025-02-09,Bourgogne-Franche-Comté,gazole,1.691
+2025-02-09,Bourgogne-Franche-Comté,gazole,1.693
 2025-02-09,Bourgogne-Franche-Comté,sp95,1.809
 2025-02-09,Bourgogne-Franche-Comté,e85,0.789
 2025-02-09,Bourgogne-Franche-Comté,gpl,0.999
@@ -3500,7 +3500,7 @@ date,region,carburant,prix_median
 2025-02-17,Auvergne-Rhône-Alpes,gpl,0.999
 2025-02-17,Auvergne-Rhône-Alpes,e10,1.770
 2025-02-17,Auvergne-Rhône-Alpes,sp98,1.879
-2025-02-17,Bourgogne-Franche-Comté,gazole,1.696
+2025-02-17,Bourgogne-Franche-Comté,gazole,1.697
 2025-02-17,Bourgogne-Franche-Comté,sp95,1.805
 2025-02-17,Bourgogne-Franche-Comté,e85,0.782
 2025-02-17,Bourgogne-Franche-Comté,gpl,0.999
@@ -4092,7 +4092,7 @@ date,region,carburant,prix_median
 2025-02-25,Auvergne-Rhône-Alpes,gpl,0.999
 2025-02-25,Auvergne-Rhône-Alpes,e10,1.759
 2025-02-25,Auvergne-Rhône-Alpes,sp98,1.868
-2025-02-25,Bourgogne-Franche-Comté,gazole,1.689
+2025-02-25,Bourgogne-Franche-Comté,gazole,1.690
 2025-02-25,Bourgogne-Franche-Comté,sp95,1.793
 2025-02-25,Bourgogne-Franche-Comté,e85,0.759
 2025-02-25,Bourgogne-Franche-Comté,gpl,0.990
@@ -4240,7 +4240,7 @@ date,region,carburant,prix_median
 2025-02-27,Auvergne-Rhône-Alpes,gpl,0.999
 2025-02-27,Auvergne-Rhône-Alpes,e10,1.754
 2025-02-27,Auvergne-Rhône-Alpes,sp98,1.859
-2025-02-27,Bourgogne-Franche-Comté,gazole,1.688
+2025-02-27,Bourgogne-Franche-Comté,gazole,1.689
 2025-02-27,Bourgogne-Franche-Comté,sp95,1.789
 2025-02-27,Bourgogne-Franche-Comté,e85,0.765
 2025-02-27,Bourgogne-Franche-Comté,gpl,0.990
@@ -4319,7 +4319,7 @@ date,region,carburant,prix_median
 2025-02-28,Bourgogne-Franche-Comté,e85,0.769
 2025-02-28,Bourgogne-Franche-Comté,gpl,0.999
 2025-02-28,Bourgogne-Franche-Comté,e10,1.729
-2025-02-28,Bourgogne-Franche-Comté,sp98,1.842
+2025-02-28,Bourgogne-Franche-Comté,sp98,1.845
 2025-02-28,Bretagne,gazole,1.649
 2025-02-28,Bretagne,sp95,1.739
 2025-02-28,Bretagne,e85,0.753
@@ -4392,8 +4392,8 @@ date,region,carburant,prix_median
 2025-03-01,Bourgogne-Franche-Comté,sp95,1.785
 2025-03-01,Bourgogne-Franche-Comté,e85,0.772
 2025-03-01,Bourgogne-Franche-Comté,gpl,0.999
-2025-03-01,Bourgogne-Franche-Comté,e10,1.723
-2025-03-01,Bourgogne-Franche-Comté,sp98,1.839
+2025-03-01,Bourgogne-Franche-Comté,e10,1.725
+2025-03-01,Bourgogne-Franche-Comté,sp98,1.840
 2025-03-01,Bretagne,gazole,1.649
 2025-03-01,Bretagne,sp95,1.739
 2025-03-01,Bretagne,e85,0.755
@@ -4536,11 +4536,11 @@ date,region,carburant,prix_median
 2025-03-03,Auvergne-Rhône-Alpes,gpl,0.999
 2025-03-03,Auvergne-Rhône-Alpes,e10,1.742
 2025-03-03,Auvergne-Rhône-Alpes,sp98,1.849
-2025-03-03,Bourgogne-Franche-Comté,gazole,1.680
+2025-03-03,Bourgogne-Franche-Comté,gazole,1.681
 2025-03-03,Bourgogne-Franche-Comté,sp95,1.787
 2025-03-03,Bourgogne-Franche-Comté,e85,0.782
 2025-03-03,Bourgogne-Franche-Comté,gpl,0.999
-2025-03-03,Bourgogne-Franche-Comté,e10,1.719
+2025-03-03,Bourgogne-Franche-Comté,e10,1.723
 2025-03-03,Bourgogne-Franche-Comté,sp98,1.840
 2025-03-03,Bretagne,gazole,1.646
 2025-03-03,Bretagne,sp95,1.730
@@ -4684,7 +4684,7 @@ date,region,carburant,prix_median
 2025-03-05,Auvergne-Rhône-Alpes,gpl,0.999
 2025-03-05,Auvergne-Rhône-Alpes,e10,1.739
 2025-03-05,Auvergne-Rhône-Alpes,sp98,1.841
-2025-03-05,Bourgogne-Franche-Comté,gazole,1.675
+2025-03-05,Bourgogne-Franche-Comté,gazole,1.678
 2025-03-05,Bourgogne-Franche-Comté,sp95,1.783
 2025-03-05,Bourgogne-Franche-Comté,e85,0.786
 2025-03-05,Bourgogne-Franche-Comté,gpl,0.999
@@ -4989,7 +4989,7 @@ date,region,carburant,prix_median
 2025-03-09,Bourgogne-Franche-Comté,e85,0.769
 2025-03-09,Bourgogne-Franche-Comté,gpl,0.999
 2025-03-09,Bourgogne-Franche-Comté,e10,1.699
-2025-03-09,Bourgogne-Franche-Comté,sp98,1.812
+2025-03-09,Bourgogne-Franche-Comté,sp98,1.813
 2025-03-09,Bretagne,gazole,1.619
 2025-03-09,Bretagne,sp95,1.709
 2025-03-09,Bretagne,e85,0.749
@@ -5207,7 +5207,7 @@ date,region,carburant,prix_median
 2025-03-12,Auvergne-Rhône-Alpes,gpl,0.999
 2025-03-12,Auvergne-Rhône-Alpes,e10,1.699
 2025-03-12,Auvergne-Rhône-Alpes,sp98,1.799
-2025-03-12,Bourgogne-Franche-Comté,gazole,1.645
+2025-03-12,Bourgogne-Franche-Comté,gazole,1.647
 2025-03-12,Bourgogne-Franche-Comté,sp95,1.769
 2025-03-12,Bourgogne-Franche-Comté,e85,0.771
 2025-03-12,Bourgogne-Franche-Comté,gpl,0.997
@@ -5281,7 +5281,7 @@ date,region,carburant,prix_median
 2025-03-13,Auvergne-Rhône-Alpes,gpl,0.999
 2025-03-13,Auvergne-Rhône-Alpes,e10,1.693
 2025-03-13,Auvergne-Rhône-Alpes,sp98,1.799
-2025-03-13,Bourgogne-Franche-Comté,gazole,1.640
+2025-03-13,Bourgogne-Franche-Comté,gazole,1.642
 2025-03-13,Bourgogne-Franche-Comté,sp95,1.765
 2025-03-13,Bourgogne-Franche-Comté,e85,0.769
 2025-03-13,Bourgogne-Franche-Comté,gpl,0.999
@@ -5584,7 +5584,7 @@ date,region,carburant,prix_median
 2025-03-17,Bourgogne-Franche-Comté,e85,0.748
 2025-03-17,Bourgogne-Franche-Comté,gpl,0.997
 2025-03-17,Bourgogne-Franche-Comté,e10,1.688
-2025-03-17,Bourgogne-Franche-Comté,sp98,1.799
+2025-03-17,Bourgogne-Franche-Comté,sp98,1.800
 2025-03-17,Bretagne,gazole,1.590
 2025-03-17,Bretagne,sp95,1.679
 2025-03-17,Bretagne,e85,0.729
@@ -5659,7 +5659,7 @@ date,region,carburant,prix_median
 2025-03-18,Bourgogne-Franche-Comté,e85,0.739
 2025-03-18,Bourgogne-Franche-Comté,gpl,0.997
 2025-03-18,Bourgogne-Franche-Comté,e10,1.679
-2025-03-18,Bourgogne-Franche-Comté,sp98,1.797
+2025-03-18,Bourgogne-Franche-Comté,sp98,1.798
 2025-03-18,Bretagne,gazole,1.589
 2025-03-18,Bretagne,sp95,1.679
 2025-03-18,Bretagne,e85,0.728
@@ -5733,7 +5733,7 @@ date,region,carburant,prix_median
 2025-03-19,Bourgogne-Franche-Comté,sp95,1.739
 2025-03-19,Bourgogne-Franche-Comté,e85,0.741
 2025-03-19,Bourgogne-Franche-Comté,gpl,0.999
-2025-03-19,Bourgogne-Franche-Comté,e10,1.684
+2025-03-19,Bourgogne-Franche-Comté,e10,1.685
 2025-03-19,Bourgogne-Franche-Comté,sp98,1.799
 2025-03-19,Bretagne,gazole,1.589
 2025-03-19,Bretagne,sp95,1.681
@@ -5878,7 +5878,7 @@ date,region,carburant,prix_median
 2025-03-21,Auvergne-Rhône-Alpes,gpl,0.999
 2025-03-21,Auvergne-Rhône-Alpes,e10,1.699
 2025-03-21,Auvergne-Rhône-Alpes,sp98,1.804
-2025-03-21,Bourgogne-Franche-Comté,gazole,1.620
+2025-03-21,Bourgogne-Franche-Comté,gazole,1.621
 2025-03-21,Bourgogne-Franche-Comté,sp95,1.739
 2025-03-21,Bourgogne-Franche-Comté,e85,0.740
 2025-03-21,Bourgogne-Franche-Comté,gpl,0.999
@@ -6775,7 +6775,7 @@ date,region,carburant,prix_median
 2025-04-02,Bourgogne-Franche-Comté,sp95,1.759
 2025-04-02,Bourgogne-Franche-Comté,e85,0.766
 2025-04-02,Bourgogne-Franche-Comté,gpl,0.999
-2025-04-02,Bourgogne-Franche-Comté,e10,1.715
+2025-04-02,Bourgogne-Franche-Comté,e10,1.716
 2025-04-02,Bourgogne-Franche-Comté,sp98,1.819
 2025-04-02,Bretagne,gazole,1.599
 2025-04-02,Bretagne,sp95,1.729
@@ -7368,7 +7368,7 @@ date,region,carburant,prix_median
 2025-04-10,Bourgogne-Franche-Comté,e85,0.745
 2025-04-10,Bourgogne-Franche-Comté,gpl,0.999
 2025-04-10,Bourgogne-Franche-Comté,e10,1.682
-2025-04-10,Bourgogne-Franche-Comté,sp98,1.795
+2025-04-10,Bourgogne-Franche-Comté,sp98,1.796
 2025-04-10,Bretagne,gazole,1.548
 2025-04-10,Bretagne,sp95,1.708
 2025-04-10,Bretagne,e85,0.729
@@ -7589,7 +7589,7 @@ date,region,carburant,prix_median
 2025-04-13,Bourgogne-Franche-Comté,sp95,1.729
 2025-04-13,Bourgogne-Franche-Comté,e85,0.729
 2025-04-13,Bourgogne-Franche-Comté,gpl,0.999
-2025-04-13,Bourgogne-Franche-Comté,e10,1.671
+2025-04-13,Bourgogne-Franche-Comté,e10,1.672
 2025-04-13,Bourgogne-Franche-Comté,sp98,1.789
 2025-04-13,Bretagne,gazole,1.526
 2025-04-13,Bretagne,sp95,1.689
@@ -7659,7 +7659,7 @@ date,region,carburant,prix_median
 2025-04-14,Auvergne-Rhône-Alpes,gpl,0.999
 2025-04-14,Auvergne-Rhône-Alpes,e10,1.659
 2025-04-14,Auvergne-Rhône-Alpes,sp98,1.769
-2025-04-14,Bourgogne-Franche-Comté,gazole,1.589
+2025-04-14,Bourgogne-Franche-Comté,gazole,1.590
 2025-04-14,Bourgogne-Franche-Comté,sp95,1.725
 2025-04-14,Bourgogne-Franche-Comté,e85,0.729
 2025-04-14,Bourgogne-Franche-Comté,gpl,0.999
@@ -7963,7 +7963,7 @@ date,region,carburant,prix_median
 2025-04-18,Bourgogne-Franche-Comté,e85,0.715
 2025-04-18,Bourgogne-Franche-Comté,gpl,0.999
 2025-04-18,Bourgogne-Franche-Comté,e10,1.639
-2025-04-18,Bourgogne-Franche-Comté,sp98,1.759
+2025-04-18,Bourgogne-Franche-Comté,sp98,1.761
 2025-04-18,Bretagne,gazole,1.481
 2025-04-18,Bretagne,sp95,1.615
 2025-04-18,Bretagne,e85,0.698
@@ -8038,7 +8038,7 @@ date,region,carburant,prix_median
 2025-04-19,Bourgogne-Franche-Comté,e85,0.716
 2025-04-19,Bourgogne-Franche-Comté,gpl,0.999
 2025-04-19,Bourgogne-Franche-Comté,e10,1.649
-2025-04-19,Bourgogne-Franche-Comté,sp98,1.756
+2025-04-19,Bourgogne-Franche-Comté,sp98,1.758
 2025-04-19,Bretagne,gazole,1.499
 2025-04-19,Bretagne,sp95,1.639
 2025-04-19,Bretagne,e85,0.699
@@ -8338,7 +8338,7 @@ date,region,carburant,prix_median
 2025-04-23,Bourgogne-Franche-Comté,e85,0.719
 2025-04-23,Bourgogne-Franche-Comté,gpl,0.995
 2025-04-23,Bourgogne-Franche-Comté,e10,1.650
-2025-04-23,Bourgogne-Franche-Comté,sp98,1.753
+2025-04-23,Bourgogne-Franche-Comté,sp98,1.754
 2025-04-23,Bretagne,gazole,1.509
 2025-04-23,Bretagne,sp95,1.650
 2025-04-23,Bretagne,e85,0.708
@@ -9007,7 +9007,7 @@ date,region,carburant,prix_median
 2025-05-02,Bourgogne-Franche-Comté,sp95,1.699
 2025-05-02,Bourgogne-Franche-Comté,e85,0.754
 2025-05-02,Bourgogne-Franche-Comté,gpl,0.999
-2025-05-02,Bourgogne-Franche-Comté,e10,1.655
+2025-05-02,Bourgogne-Franche-Comté,e10,1.656
 2025-05-02,Bourgogne-Franche-Comté,sp98,1.758
 2025-05-02,Bretagne,gazole,1.510
 2025-05-02,Bretagne,sp95,1.665
@@ -9156,7 +9156,7 @@ date,region,carburant,prix_median
 2025-05-04,Bourgogne-Franche-Comté,e85,0.753
 2025-05-04,Bourgogne-Franche-Comté,gpl,0.999
 2025-05-04,Bourgogne-Franche-Comté,e10,1.654
-2025-05-04,Bourgogne-Franche-Comté,sp98,1.757
+2025-05-04,Bourgogne-Franche-Comté,sp98,1.758
 2025-05-04,Bretagne,gazole,1.509
 2025-05-04,Bretagne,sp95,1.659
 2025-05-04,Bretagne,e85,0.722
@@ -9229,7 +9229,7 @@ date,region,carburant,prix_median
 2025-05-05,Bourgogne-Franche-Comté,sp95,1.699
 2025-05-05,Bourgogne-Franche-Comté,e85,0.753
 2025-05-05,Bourgogne-Franche-Comté,gpl,0.999
-2025-05-05,Bourgogne-Franche-Comté,e10,1.649
+2025-05-05,Bourgogne-Franche-Comté,e10,1.650
 2025-05-05,Bourgogne-Franche-Comté,sp98,1.754
 2025-05-05,Bretagne,gazole,1.507
 2025-05-05,Bretagne,sp95,1.659
@@ -9303,7 +9303,7 @@ date,region,carburant,prix_median
 2025-05-06,Bourgogne-Franche-Comté,sp95,1.699
 2025-05-06,Bourgogne-Franche-Comté,e85,0.749
 2025-05-06,Bourgogne-Franche-Comté,gpl,1.043
-2025-05-06,Bourgogne-Franche-Comté,e10,1.645
+2025-05-06,Bourgogne-Franche-Comté,e10,1.646
 2025-05-06,Bourgogne-Franche-Comté,sp98,1.749
 2025-05-06,Bretagne,gazole,1.499
 2025-05-06,Bretagne,sp95,1.649
@@ -9378,7 +9378,7 @@ date,region,carburant,prix_median
 2025-05-07,Bourgogne-Franche-Comté,e85,0.742
 2025-05-07,Bourgogne-Franche-Comté,gpl,1.043
 2025-05-07,Bourgogne-Franche-Comté,e10,1.639
-2025-05-07,Bourgogne-Franche-Comté,sp98,1.741
+2025-05-07,Bourgogne-Franche-Comté,sp98,1.742
 2025-05-07,Bretagne,gazole,1.495
 2025-05-07,Bretagne,sp95,1.649
 2025-05-07,Bretagne,e85,0.719
@@ -9526,7 +9526,7 @@ date,region,carburant,prix_median
 2025-05-09,Bourgogne-Franche-Comté,e85,0.739
 2025-05-09,Bourgogne-Franche-Comté,gpl,1.043
 2025-05-09,Bourgogne-Franche-Comté,e10,1.639
-2025-05-09,Bourgogne-Franche-Comté,sp98,1.745
+2025-05-09,Bourgogne-Franche-Comté,sp98,1.749
 2025-05-09,Bretagne,gazole,1.493
 2025-05-09,Bretagne,sp95,1.649
 2025-05-09,Bretagne,e85,0.719
@@ -9669,7 +9669,7 @@ date,region,carburant,prix_median
 2025-05-11,Auvergne-Rhône-Alpes,gpl,0.999
 2025-05-11,Auvergne-Rhône-Alpes,e10,1.639
 2025-05-11,Auvergne-Rhône-Alpes,sp98,1.743
-2025-05-11,Bourgogne-Franche-Comté,gazole,1.544
+2025-05-11,Bourgogne-Franche-Comté,gazole,1.545
 2025-05-11,Bourgogne-Franche-Comté,sp95,1.689
 2025-05-11,Bourgogne-Franche-Comté,e85,0.742
 2025-05-11,Bourgogne-Franche-Comté,gpl,1.043
@@ -9743,7 +9743,7 @@ date,region,carburant,prix_median
 2025-05-12,Auvergne-Rhône-Alpes,gpl,0.999
 2025-05-12,Auvergne-Rhône-Alpes,e10,1.644
 2025-05-12,Auvergne-Rhône-Alpes,sp98,1.744
-2025-05-12,Bourgogne-Franche-Comté,gazole,1.545
+2025-05-12,Bourgogne-Franche-Comté,gazole,1.548
 2025-05-12,Bourgogne-Franche-Comté,sp95,1.699
 2025-05-12,Bourgogne-Franche-Comté,e85,0.729
 2025-05-12,Bourgogne-Franche-Comté,gpl,1.039
@@ -9821,7 +9821,7 @@ date,region,carburant,prix_median
 2025-05-13,Bourgogne-Franche-Comté,sp95,1.709
 2025-05-13,Bourgogne-Franche-Comté,e85,0.753
 2025-05-13,Bourgogne-Franche-Comté,gpl,0.999
-2025-05-13,Bourgogne-Franche-Comté,e10,1.653
+2025-05-13,Bourgogne-Franche-Comté,e10,1.654
 2025-05-13,Bourgogne-Franche-Comté,sp98,1.756
 2025-05-13,Bretagne,gazole,1.499
 2025-05-13,Bretagne,sp95,1.655
@@ -10637,7 +10637,7 @@ date,region,carburant,prix_median
 2025-05-24,Bourgogne-Franche-Comté,e85,0.763
 2025-05-24,Bourgogne-Franche-Comté,gpl,1.032
 2025-05-24,Bourgogne-Franche-Comté,e10,1.659
-2025-05-24,Bourgogne-Franche-Comté,sp98,1.770
+2025-05-24,Bourgogne-Franche-Comté,sp98,1.774
 2025-05-24,Bretagne,gazole,1.514
 2025-05-24,Bretagne,sp95,1.670
 2025-05-24,Bretagne,e85,0.719
@@ -10785,7 +10785,7 @@ date,region,carburant,prix_median
 2025-05-26,Bourgogne-Franche-Comté,e85,0.759
 2025-05-26,Bourgogne-Franche-Comté,gpl,1.032
 2025-05-26,Bourgogne-Franche-Comté,e10,1.659
-2025-05-26,Bourgogne-Franche-Comté,sp98,1.776
+2025-05-26,Bourgogne-Franche-Comté,sp98,1.779
 2025-05-26,Bretagne,gazole,1.509
 2025-05-26,Bretagne,sp95,1.669
 2025-05-26,Bretagne,e85,0.719
@@ -11080,8 +11080,8 @@ date,region,carburant,prix_median
 2025-05-30,Bourgogne-Franche-Comté,sp95,1.738
 2025-05-30,Bourgogne-Franche-Comté,e85,0.742
 2025-05-30,Bourgogne-Franche-Comté,gpl,0.999
-2025-05-30,Bourgogne-Franche-Comté,e10,1.658
-2025-05-30,Bourgogne-Franche-Comté,sp98,1.767
+2025-05-30,Bourgogne-Franche-Comté,e10,1.659
+2025-05-30,Bourgogne-Franche-Comté,sp98,1.768
 2025-05-30,Bretagne,gazole,1.509
 2025-05-30,Bretagne,sp95,1.669
 2025-05-30,Bretagne,e85,0.715
@@ -11372,7 +11372,7 @@ date,region,carburant,prix_median
 2025-06-03,Auvergne-Rhône-Alpes,gpl,0.999
 2025-06-03,Auvergne-Rhône-Alpes,e10,1.662
 2025-06-03,Auvergne-Rhône-Alpes,sp98,1.764
-2025-06-03,Bourgogne-Franche-Comté,gazole,1.548
+2025-06-03,Bourgogne-Franche-Comté,gazole,1.549
 2025-06-03,Bourgogne-Franche-Comté,sp95,1.699
 2025-06-03,Bourgogne-Franche-Comté,e85,0.742
 2025-06-03,Bourgogne-Franche-Comté,gpl,0.990
@@ -11820,7 +11820,7 @@ date,region,carburant,prix_median
 2025-06-09,Bourgogne-Franche-Comté,sp95,1.699
 2025-06-09,Bourgogne-Franche-Comté,e85,0.759
 2025-06-09,Bourgogne-Franche-Comté,gpl,0.990
-2025-06-09,Bourgogne-Franche-Comté,e10,1.654
+2025-06-09,Bourgogne-Franche-Comté,e10,1.655
 2025-06-09,Bourgogne-Franche-Comté,sp98,1.762
 2025-06-09,Bretagne,gazole,1.515
 2025-06-09,Bretagne,sp95,1.669
@@ -11968,8 +11968,8 @@ date,region,carburant,prix_median
 2025-06-11,Bourgogne-Franche-Comté,sp95,1.699
 2025-06-11,Bourgogne-Franche-Comté,e85,0.739
 2025-06-11,Bourgogne-Franche-Comté,gpl,0.997
-2025-06-11,Bourgogne-Franche-Comté,e10,1.655
-2025-06-11,Bourgogne-Franche-Comté,sp98,1.764
+2025-06-11,Bourgogne-Franche-Comté,e10,1.656
+2025-06-11,Bourgogne-Franche-Comté,sp98,1.765
 2025-06-11,Bretagne,gazole,1.519
 2025-06-11,Bretagne,sp95,1.669
 2025-06-11,Bretagne,e85,0.715
@@ -12338,7 +12338,7 @@ date,region,carburant,prix_median
 2025-06-16,Bourgogne-Franche-Comté,sp95,1.714
 2025-06-16,Bourgogne-Franche-Comté,e85,0.746
 2025-06-16,Bourgogne-Franche-Comté,gpl,0.999
-2025-06-16,Bourgogne-Franche-Comté,e10,1.668
+2025-06-16,Bourgogne-Franche-Comté,e10,1.669
 2025-06-16,Bourgogne-Franche-Comté,sp98,1.775
 2025-06-16,Bretagne,gazole,1.539
 2025-06-16,Bretagne,sp95,1.679
@@ -12561,7 +12561,7 @@ date,region,carburant,prix_median
 2025-06-19,Bourgogne-Franche-Comté,e85,0.759
 2025-06-19,Bourgogne-Franche-Comté,gpl,0.999
 2025-06-19,Bourgogne-Franche-Comté,e10,1.679
-2025-06-19,Bourgogne-Franche-Comté,sp98,1.782
+2025-06-19,Bourgogne-Franche-Comté,sp98,1.785
 2025-06-19,Bretagne,gazole,1.580
 2025-06-19,Bretagne,sp95,1.691
 2025-06-19,Bretagne,e85,0.715
@@ -12709,7 +12709,7 @@ date,region,carburant,prix_median
 2025-06-21,Bourgogne-Franche-Comté,e85,0.759
 2025-06-21,Bourgogne-Franche-Comté,gpl,0.999
 2025-06-21,Bourgogne-Franche-Comté,e10,1.698
-2025-06-21,Bourgogne-Franche-Comté,sp98,1.801
+2025-06-21,Bourgogne-Franche-Comté,sp98,1.802
 2025-06-21,Bretagne,gazole,1.625
 2025-06-21,Bretagne,sp95,1.709
 2025-06-21,Bretagne,e85,0.716
@@ -12931,7 +12931,7 @@ date,region,carburant,prix_median
 2025-06-24,Bourgogne-Franche-Comté,e85,0.759
 2025-06-24,Bourgogne-Franche-Comté,gpl,0.997
 2025-06-24,Bourgogne-Franche-Comté,e10,1.709
-2025-06-24,Bourgogne-Franche-Comté,sp98,1.810
+2025-06-24,Bourgogne-Franche-Comté,sp98,1.811
 2025-06-24,Bretagne,gazole,1.639
 2025-06-24,Bretagne,sp95,1.719
 2025-06-24,Bretagne,e85,0.721
@@ -13005,7 +13005,7 @@ date,region,carburant,prix_median
 2025-06-25,Bourgogne-Franche-Comté,sp95,1.781
 2025-06-25,Bourgogne-Franche-Comté,e85,0.759
 2025-06-25,Bourgogne-Franche-Comté,gpl,0.990
-2025-06-25,Bourgogne-Franche-Comté,e10,1.704
+2025-06-25,Bourgogne-Franche-Comté,e10,1.705
 2025-06-25,Bourgogne-Franche-Comté,sp98,1.809
 2025-06-25,Bretagne,gazole,1.632
 2025-06-25,Bretagne,sp95,1.719
@@ -13526,7 +13526,7 @@ date,region,carburant,prix_median
 2025-07-02,Bourgogne-Franche-Comté,sp95,1.709
 2025-07-02,Bourgogne-Franche-Comté,e85,0.739
 2025-07-02,Bourgogne-Franche-Comté,gpl,0.995
-2025-07-02,Bourgogne-Franche-Comté,e10,1.662
+2025-07-02,Bourgogne-Franche-Comté,e10,1.664
 2025-07-02,Bourgogne-Franche-Comté,sp98,1.768
 2025-07-02,Bretagne,gazole,1.569
 2025-07-02,Bretagne,sp95,1.676
@@ -13675,7 +13675,7 @@ date,region,carburant,prix_median
 2025-07-04,Bourgogne-Franche-Comté,e85,0.719
 2025-07-04,Bourgogne-Franche-Comté,gpl,0.990
 2025-07-04,Bourgogne-Franche-Comté,e10,1.643
-2025-07-04,Bourgogne-Franche-Comté,sp98,1.750
+2025-07-04,Bourgogne-Franche-Comté,sp98,1.751
 2025-07-04,Bretagne,gazole,1.539
 2025-07-04,Bretagne,sp95,1.625
 2025-07-04,Bretagne,e85,0.698
@@ -13749,7 +13749,7 @@ date,region,carburant,prix_median
 2025-07-05,Bourgogne-Franche-Comté,e85,0.723
 2025-07-05,Bourgogne-Franche-Comté,gpl,0.995
 2025-07-05,Bourgogne-Franche-Comté,e10,1.649
-2025-07-05,Bourgogne-Franche-Comté,sp98,1.751
+2025-07-05,Bourgogne-Franche-Comté,sp98,1.756
 2025-07-05,Bretagne,gazole,1.559
 2025-07-05,Bretagne,sp95,1.656
 2025-07-05,Bretagne,e85,0.698
@@ -13892,7 +13892,7 @@ date,region,carburant,prix_median
 2025-07-07,Auvergne-Rhône-Alpes,gpl,0.999
 2025-07-07,Auvergne-Rhône-Alpes,e10,1.659
 2025-07-07,Auvergne-Rhône-Alpes,sp98,1.759
-2025-07-07,Bourgogne-Franche-Comté,gazole,1.613
+2025-07-07,Bourgogne-Franche-Comté,gazole,1.615
 2025-07-07,Bourgogne-Franche-Comté,sp95,1.699
 2025-07-07,Bourgogne-Franche-Comté,e85,0.729
 2025-07-07,Bourgogne-Franche-Comté,gpl,0.995
@@ -14044,7 +14044,7 @@ date,region,carburant,prix_median
 2025-07-09,Bourgogne-Franche-Comté,sp95,1.699
 2025-07-09,Bourgogne-Franche-Comté,e85,0.739
 2025-07-09,Bourgogne-Franche-Comté,gpl,0.997
-2025-07-09,Bourgogne-Franche-Comté,e10,1.652
+2025-07-09,Bourgogne-Franche-Comté,e10,1.653
 2025-07-09,Bourgogne-Franche-Comté,sp98,1.758
 2025-07-09,Bretagne,gazole,1.595
 2025-07-09,Bretagne,sp95,1.659
@@ -14114,7 +14114,7 @@ date,region,carburant,prix_median
 2025-07-10,Auvergne-Rhône-Alpes,gpl,0.999
 2025-07-10,Auvergne-Rhône-Alpes,e10,1.663
 2025-07-10,Auvergne-Rhône-Alpes,sp98,1.762
-2025-07-10,Bourgogne-Franche-Comté,gazole,1.638
+2025-07-10,Bourgogne-Franche-Comté,gazole,1.639
 2025-07-10,Bourgogne-Franche-Comté,sp95,1.699
 2025-07-10,Bourgogne-Franche-Comté,e85,0.742
 2025-07-10,Bourgogne-Franche-Comté,gpl,0.995
@@ -14188,7 +14188,7 @@ date,region,carburant,prix_median
 2025-07-11,Auvergne-Rhône-Alpes,gpl,0.999
 2025-07-11,Auvergne-Rhône-Alpes,e10,1.669
 2025-07-11,Auvergne-Rhône-Alpes,sp98,1.767
-2025-07-11,Bourgogne-Franche-Comté,gazole,1.640
+2025-07-11,Bourgogne-Franche-Comté,gazole,1.641
 2025-07-11,Bourgogne-Franche-Comté,sp95,1.705
 2025-07-11,Bourgogne-Franche-Comté,e85,0.742
 2025-07-11,Bourgogne-Franche-Comté,gpl,0.999
@@ -14262,7 +14262,7 @@ date,region,carburant,prix_median
 2025-07-12,Auvergne-Rhône-Alpes,gpl,0.999
 2025-07-12,Auvergne-Rhône-Alpes,e10,1.669
 2025-07-12,Auvergne-Rhône-Alpes,sp98,1.769
-2025-07-12,Bourgogne-Franche-Comté,gazole,1.645
+2025-07-12,Bourgogne-Franche-Comté,gazole,1.646
 2025-07-12,Bourgogne-Franche-Comté,sp95,1.707
 2025-07-12,Bourgogne-Franche-Comté,e85,0.755
 2025-07-12,Bourgogne-Franche-Comté,gpl,0.999
@@ -14410,7 +14410,7 @@ date,region,carburant,prix_median
 2025-07-14,Auvergne-Rhône-Alpes,gpl,0.999
 2025-07-14,Auvergne-Rhône-Alpes,e10,1.669
 2025-07-14,Auvergne-Rhône-Alpes,sp98,1.769
-2025-07-14,Bourgogne-Franche-Comté,gazole,1.646
+2025-07-14,Bourgogne-Franche-Comté,gazole,1.647
 2025-07-14,Bourgogne-Franche-Comté,sp95,1.706
 2025-07-14,Bourgogne-Franche-Comté,e85,0.759
 2025-07-14,Bourgogne-Franche-Comté,gpl,0.999
@@ -14707,7 +14707,7 @@ date,region,carburant,prix_median
 2025-07-18,Auvergne-Rhône-Alpes,gpl,0.999
 2025-07-18,Auvergne-Rhône-Alpes,e10,1.674
 2025-07-18,Auvergne-Rhône-Alpes,sp98,1.769
-2025-07-18,Bourgogne-Franche-Comté,gazole,1.641
+2025-07-18,Bourgogne-Franche-Comté,gazole,1.642
 2025-07-18,Bourgogne-Franche-Comté,sp95,1.709
 2025-07-18,Bourgogne-Franche-Comté,e85,0.763
 2025-07-18,Bourgogne-Franche-Comté,gpl,0.999
@@ -14782,7 +14782,7 @@ date,region,carburant,prix_median
 2025-07-19,Auvergne-Rhône-Alpes,gpl,0.999
 2025-07-19,Auvergne-Rhône-Alpes,e10,1.676
 2025-07-19,Auvergne-Rhône-Alpes,sp98,1.769
-2025-07-19,Bourgogne-Franche-Comté,gazole,1.643
+2025-07-19,Bourgogne-Franche-Comté,gazole,1.644
 2025-07-19,Bourgogne-Franche-Comté,sp95,1.710
 2025-07-19,Bourgogne-Franche-Comté,e85,0.761
 2025-07-19,Bourgogne-Franche-Comté,gpl,0.999
@@ -14856,7 +14856,7 @@ date,region,carburant,prix_median
 2025-07-20,Auvergne-Rhône-Alpes,gpl,0.999
 2025-07-20,Auvergne-Rhône-Alpes,e10,1.677
 2025-07-20,Auvergne-Rhône-Alpes,sp98,1.769
-2025-07-20,Bourgogne-Franche-Comté,gazole,1.644
+2025-07-20,Bourgogne-Franche-Comté,gazole,1.646
 2025-07-20,Bourgogne-Franche-Comté,sp95,1.710
 2025-07-20,Bourgogne-Franche-Comté,e85,0.763
 2025-07-20,Bourgogne-Franche-Comté,gpl,0.999
@@ -15004,7 +15004,7 @@ date,region,carburant,prix_median
 2025-07-22,Auvergne-Rhône-Alpes,gpl,0.999
 2025-07-22,Auvergne-Rhône-Alpes,e10,1.679
 2025-07-22,Auvergne-Rhône-Alpes,sp98,1.769
-2025-07-22,Bourgogne-Franche-Comté,gazole,1.646
+2025-07-22,Bourgogne-Franche-Comté,gazole,1.647
 2025-07-22,Bourgogne-Franche-Comté,sp95,1.704
 2025-07-22,Bourgogne-Franche-Comté,e85,0.761
 2025-07-22,Bourgogne-Franche-Comté,gpl,0.999
@@ -15152,7 +15152,7 @@ date,region,carburant,prix_median
 2025-07-24,Auvergne-Rhône-Alpes,gpl,0.999
 2025-07-24,Auvergne-Rhône-Alpes,e10,1.679
 2025-07-24,Auvergne-Rhône-Alpes,sp98,1.769
-2025-07-24,Bourgogne-Franche-Comté,gazole,1.639
+2025-07-24,Bourgogne-Franche-Comté,gazole,1.642
 2025-07-24,Bourgogne-Franche-Comté,sp95,1.699
 2025-07-24,Bourgogne-Franche-Comté,e85,0.759
 2025-07-24,Bourgogne-Franche-Comté,gpl,0.999
@@ -15966,7 +15966,7 @@ date,region,carburant,prix_median
 2025-08-04,Auvergne-Rhône-Alpes,gpl,0.999
 2025-08-04,Auvergne-Rhône-Alpes,e10,1.679
 2025-08-04,Auvergne-Rhône-Alpes,sp98,1.769
-2025-08-04,Bourgogne-Franche-Comté,gazole,1.623
+2025-08-04,Bourgogne-Franche-Comté,gazole,1.624
 2025-08-04,Bourgogne-Franche-Comté,sp95,1.715
 2025-08-04,Bourgogne-Franche-Comté,e85,0.729
 2025-08-04,Bourgogne-Franche-Comté,gpl,0.995
@@ -16932,8 +16932,8 @@ date,region,carburant,prix_median
 2025-08-17,Bourgogne-Franche-Comté,sp95,1.694
 2025-08-17,Bourgogne-Franche-Comté,e85,0.739
 2025-08-17,Bourgogne-Franche-Comté,gpl,0.995
-2025-08-17,Bourgogne-Franche-Comté,e10,1.652
-2025-08-17,Bourgogne-Franche-Comté,sp98,1.754
+2025-08-17,Bourgogne-Franche-Comté,e10,1.654
+2025-08-17,Bourgogne-Franche-Comté,sp98,1.755
 2025-08-17,Bretagne,gazole,1.549
 2025-08-17,Bretagne,sp95,1.669
 2025-08-17,Bretagne,e85,0.701
@@ -17002,12 +17002,12 @@ date,region,carburant,prix_median
 2025-08-18,Auvergne-Rhône-Alpes,gpl,0.999
 2025-08-18,Auvergne-Rhône-Alpes,e10,1.662
 2025-08-18,Auvergne-Rhône-Alpes,sp98,1.755
-2025-08-18,Bourgogne-Franche-Comté,gazole,1.589
+2025-08-18,Bourgogne-Franche-Comté,gazole,1.592
 2025-08-18,Bourgogne-Franche-Comté,sp95,1.695
 2025-08-18,Bourgogne-Franche-Comté,e85,0.749
 2025-08-18,Bourgogne-Franche-Comté,gpl,0.995
 2025-08-18,Bourgogne-Franche-Comté,e10,1.655
-2025-08-18,Bourgogne-Franche-Comté,sp98,1.754
+2025-08-18,Bourgogne-Franche-Comté,sp98,1.755
 2025-08-18,Bretagne,gazole,1.549
 2025-08-18,Bretagne,sp95,1.669
 2025-08-18,Bretagne,e85,0.705
@@ -17154,7 +17154,7 @@ date,region,carburant,prix_median
 2025-08-20,Bourgogne-Franche-Comté,sp95,1.691
 2025-08-20,Bourgogne-Franche-Comté,e85,0.749
 2025-08-20,Bourgogne-Franche-Comté,gpl,0.989
-2025-08-20,Bourgogne-Franche-Comté,e10,1.656
+2025-08-20,Bourgogne-Franche-Comté,e10,1.657
 2025-08-20,Bourgogne-Franche-Comté,sp98,1.751
 2025-08-20,Bretagne,gazole,1.539
 2025-08-20,Bretagne,sp95,1.665
@@ -17678,7 +17678,7 @@ date,region,carburant,prix_median
 2025-08-27,Bourgogne-Franche-Comté,sp95,1.709
 2025-08-27,Bourgogne-Franche-Comté,e85,0.749
 2025-08-27,Bourgogne-Franche-Comté,gpl,0.990
-2025-08-27,Bourgogne-Franche-Comté,e10,1.660
+2025-08-27,Bourgogne-Franche-Comté,e10,1.661
 2025-08-27,Bourgogne-Franche-Comté,sp98,1.765
 2025-08-27,Bretagne,gazole,1.552
 2025-08-27,Bretagne,sp95,1.669
@@ -18196,7 +18196,7 @@ date,region,carburant,prix_median
 2025-09-03,Bourgogne-Franche-Comté,sp95,1.699
 2025-09-03,Bourgogne-Franche-Comté,e85,0.739
 2025-09-03,Bourgogne-Franche-Comté,gpl,0.995
-2025-09-03,Bourgogne-Franche-Comté,e10,1.663
+2025-09-03,Bourgogne-Franche-Comté,e10,1.664
 2025-09-03,Bourgogne-Franche-Comté,sp98,1.769
 2025-09-03,Bretagne,gazole,1.559
 2025-09-03,Bretagne,sp95,1.669
@@ -18419,7 +18419,7 @@ date,region,carburant,prix_median
 2025-09-06,Bourgogne-Franche-Comté,e85,0.726
 2025-09-06,Bourgogne-Franche-Comté,gpl,0.990
 2025-09-06,Bourgogne-Franche-Comté,e10,1.669
-2025-09-06,Bourgogne-Franche-Comté,sp98,1.767
+2025-09-06,Bourgogne-Franche-Comté,sp98,1.768
 2025-09-06,Bretagne,gazole,1.555
 2025-09-06,Bretagne,sp95,1.669
 2025-09-06,Bretagne,e85,0.698
@@ -18636,11 +18636,11 @@ date,region,carburant,prix_median
 2025-09-09,Auvergne-Rhône-Alpes,gpl,0.999
 2025-09-09,Auvergne-Rhône-Alpes,e10,1.685
 2025-09-09,Auvergne-Rhône-Alpes,sp98,1.779
-2025-09-09,Bourgogne-Franche-Comté,gazole,1.598
+2025-09-09,Bourgogne-Franche-Comté,gazole,1.599
 2025-09-09,Bourgogne-Franche-Comté,sp95,1.719
 2025-09-09,Bourgogne-Franche-Comté,e85,0.734
 2025-09-09,Bourgogne-Franche-Comté,gpl,0.990
-2025-09-09,Bourgogne-Franche-Comté,e10,1.673
+2025-09-09,Bourgogne-Franche-Comté,e10,1.674
 2025-09-09,Bourgogne-Franche-Comté,sp98,1.769
 2025-09-09,Bretagne,gazole,1.573
 2025-09-09,Bretagne,sp95,1.689
@@ -19376,7 +19376,7 @@ date,region,carburant,prix_median
 2025-09-19,Auvergne-Rhône-Alpes,gpl,0.999
 2025-09-19,Auvergne-Rhône-Alpes,e10,1.699
 2025-09-19,Auvergne-Rhône-Alpes,sp98,1.789
-2025-09-19,Bourgogne-Franche-Comté,gazole,1.612
+2025-09-19,Bourgogne-Franche-Comté,gazole,1.614
 2025-09-19,Bourgogne-Franche-Comté,sp95,1.730
 2025-09-19,Bourgogne-Franche-Comté,e85,0.754
 2025-09-19,Bourgogne-Franche-Comté,gpl,0.995
@@ -19454,8 +19454,8 @@ date,region,carburant,prix_median
 2025-09-20,Bourgogne-Franche-Comté,sp95,1.730
 2025-09-20,Bourgogne-Franche-Comté,e85,0.754
 2025-09-20,Bourgogne-Franche-Comté,gpl,0.995
-2025-09-20,Bourgogne-Franche-Comté,e10,1.689
-2025-09-20,Bourgogne-Franche-Comté,sp98,1.784
+2025-09-20,Bourgogne-Franche-Comté,e10,1.690
+2025-09-20,Bourgogne-Franche-Comté,sp98,1.785
 2025-09-20,Bretagne,gazole,1.584
 2025-09-20,Bretagne,sp95,1.699
 2025-09-20,Bretagne,e85,0.719
@@ -19528,8 +19528,8 @@ date,region,carburant,prix_median
 2025-09-21,Bourgogne-Franche-Comté,sp95,1.730
 2025-09-21,Bourgogne-Franche-Comté,e85,0.754
 2025-09-21,Bourgogne-Franche-Comté,gpl,0.995
-2025-09-21,Bourgogne-Franche-Comté,e10,1.689
-2025-09-21,Bourgogne-Franche-Comté,sp98,1.784
+2025-09-21,Bourgogne-Franche-Comté,e10,1.690
+2025-09-21,Bourgogne-Franche-Comté,sp98,1.785
 2025-09-21,Bretagne,gazole,1.584
 2025-09-21,Bretagne,sp95,1.699
 2025-09-21,Bretagne,e85,0.719
@@ -19672,7 +19672,7 @@ date,region,carburant,prix_median
 2025-09-23,Auvergne-Rhône-Alpes,gpl,0.999
 2025-09-23,Auvergne-Rhône-Alpes,e10,1.697
 2025-09-23,Auvergne-Rhône-Alpes,sp98,1.782
-2025-09-23,Bourgogne-Franche-Comté,gazole,1.611
+2025-09-23,Bourgogne-Franche-Comté,gazole,1.612
 2025-09-23,Bourgogne-Franche-Comté,sp95,1.729
 2025-09-23,Bourgogne-Franche-Comté,e85,0.754
 2025-09-23,Bourgogne-Franche-Comté,gpl,0.990
@@ -20417,7 +20417,7 @@ date,region,carburant,prix_median
 2025-10-03,Bourgogne-Franche-Comté,e85,0.738
 2025-10-03,Bourgogne-Franche-Comté,gpl,0.989
 2025-10-03,Bourgogne-Franche-Comté,e10,1.681
-2025-10-03,Bourgogne-Franche-Comté,sp98,1.775
+2025-10-03,Bourgogne-Franche-Comté,sp98,1.776
 2025-10-03,Bretagne,gazole,1.595
 2025-10-03,Bretagne,sp95,1.699
 2025-10-03,Bretagne,e85,0.699
@@ -20486,7 +20486,7 @@ date,region,carburant,prix_median
 2025-10-04,Auvergne-Rhône-Alpes,gpl,0.999
 2025-10-04,Auvergne-Rhône-Alpes,e10,1.689
 2025-10-04,Auvergne-Rhône-Alpes,sp98,1.779
-2025-10-04,Bourgogne-Franche-Comté,gazole,1.610
+2025-10-04,Bourgogne-Franche-Comté,gazole,1.611
 2025-10-04,Bourgogne-Franche-Comté,sp95,1.720
 2025-10-04,Bourgogne-Franche-Comté,e85,0.732
 2025-10-04,Bourgogne-Franche-Comté,gpl,0.989
@@ -20560,7 +20560,7 @@ date,region,carburant,prix_median
 2025-10-05,Auvergne-Rhône-Alpes,gpl,0.999
 2025-10-05,Auvergne-Rhône-Alpes,e10,1.689
 2025-10-05,Auvergne-Rhône-Alpes,sp98,1.779
-2025-10-05,Bourgogne-Franche-Comté,gazole,1.610
+2025-10-05,Bourgogne-Franche-Comté,gazole,1.611
 2025-10-05,Bourgogne-Franche-Comté,sp95,1.720
 2025-10-05,Bourgogne-Franche-Comté,e85,0.732
 2025-10-05,Bourgogne-Franche-Comté,gpl,0.989
@@ -20709,12 +20709,12 @@ date,region,carburant,prix_median
 2025-10-07,Auvergne-Rhône-Alpes,gpl,0.999
 2025-10-07,Auvergne-Rhône-Alpes,e10,1.679
 2025-10-07,Auvergne-Rhône-Alpes,sp98,1.769
-2025-10-07,Bourgogne-Franche-Comté,gazole,1.601
+2025-10-07,Bourgogne-Franche-Comté,gazole,1.602
 2025-10-07,Bourgogne-Franche-Comté,sp95,1.715
 2025-10-07,Bourgogne-Franche-Comté,e85,0.729
 2025-10-07,Bourgogne-Franche-Comté,gpl,0.989
 2025-10-07,Bourgogne-Franche-Comté,e10,1.669
-2025-10-07,Bourgogne-Franche-Comté,sp98,1.768
+2025-10-07,Bourgogne-Franche-Comté,sp98,1.769
 2025-10-07,Bretagne,gazole,1.579
 2025-10-07,Bretagne,sp95,1.689
 2025-10-07,Bretagne,e85,0.689
@@ -20938,7 +20938,7 @@ date,region,carburant,prix_median
 2025-10-10,Bourgogne-Franche-Comté,sp95,1.707
 2025-10-10,Bourgogne-Franche-Comté,e85,0.739
 2025-10-10,Bourgogne-Franche-Comté,gpl,0.990
-2025-10-10,Bourgogne-Franche-Comté,e10,1.668
+2025-10-10,Bourgogne-Franche-Comté,e10,1.669
 2025-10-10,Bourgogne-Franche-Comté,sp98,1.761
 2025-10-10,Bretagne,gazole,1.569
 2025-10-10,Bretagne,sp95,1.684
@@ -21013,7 +21013,7 @@ date,region,carburant,prix_median
 2025-10-11,Bourgogne-Franche-Comté,sp95,1.705
 2025-10-11,Bourgogne-Franche-Comté,e85,0.745
 2025-10-11,Bourgogne-Franche-Comté,gpl,0.990
-2025-10-11,Bourgogne-Franche-Comté,e10,1.665
+2025-10-11,Bourgogne-Franche-Comté,e10,1.666
 2025-10-11,Bourgogne-Franche-Comté,sp98,1.759
 2025-10-11,Bretagne,gazole,1.569
 2025-10-11,Bretagne,sp95,1.684
@@ -21088,7 +21088,7 @@ date,region,carburant,prix_median
 2025-10-12,Bourgogne-Franche-Comté,sp95,1.705
 2025-10-12,Bourgogne-Franche-Comté,e85,0.749
 2025-10-12,Bourgogne-Franche-Comté,gpl,0.990
-2025-10-12,Bourgogne-Franche-Comté,e10,1.665
+2025-10-12,Bourgogne-Franche-Comté,e10,1.666
 2025-10-12,Bourgogne-Franche-Comté,sp98,1.759
 2025-10-12,Bretagne,gazole,1.569
 2025-10-12,Bretagne,sp95,1.684
@@ -21159,7 +21159,7 @@ date,region,carburant,prix_median
 2025-10-13,Auvergne-Rhône-Alpes,gpl,0.999
 2025-10-13,Auvergne-Rhône-Alpes,e10,1.669
 2025-10-13,Auvergne-Rhône-Alpes,sp98,1.763
-2025-10-13,Bourgogne-Franche-Comté,gazole,1.597
+2025-10-13,Bourgogne-Franche-Comté,gazole,1.598
 2025-10-13,Bourgogne-Franche-Comté,sp95,1.699
 2025-10-13,Bourgogne-Franche-Comté,e85,0.739
 2025-10-13,Bourgogne-Franche-Comté,gpl,0.990
@@ -21309,7 +21309,7 @@ date,region,carburant,prix_median
 2025-10-15,Auvergne-Rhône-Alpes,gpl,0.999
 2025-10-15,Auvergne-Rhône-Alpes,e10,1.669
 2025-10-15,Auvergne-Rhône-Alpes,sp98,1.761
-2025-10-15,Bourgogne-Franche-Comté,gazole,1.590
+2025-10-15,Bourgogne-Franche-Comté,gazole,1.591
 2025-10-15,Bourgogne-Franche-Comté,sp95,1.699
 2025-10-15,Bourgogne-Franche-Comté,e85,0.739
 2025-10-15,Bourgogne-Franche-Comté,gpl,0.990
@@ -21686,7 +21686,7 @@ date,region,carburant,prix_median
 2025-10-20,Bourgogne-Franche-Comté,e85,0.723
 2025-10-20,Bourgogne-Franche-Comté,gpl,0.991
 2025-10-20,Bourgogne-Franche-Comté,e10,1.649
-2025-10-20,Bourgogne-Franche-Comté,sp98,1.754
+2025-10-20,Bourgogne-Franche-Comté,sp98,1.755
 2025-10-20,Bretagne,gazole,1.535
 2025-10-20,Bretagne,sp95,1.669
 2025-10-20,Bretagne,e85,0.689
@@ -21833,7 +21833,7 @@ date,region,carburant,prix_median
 2025-10-22,Bourgogne-Franche-Comté,sp95,1.699
 2025-10-22,Bourgogne-Franche-Comté,e85,0.739
 2025-10-22,Bourgogne-Franche-Comté,gpl,0.991
-2025-10-22,Bourgogne-Franche-Comté,e10,1.642
+2025-10-22,Bourgogne-Franche-Comté,e10,1.643
 2025-10-22,Bourgogne-Franche-Comté,sp98,1.749
 2025-10-22,Bretagne,gazole,1.529
 2025-10-22,Bretagne,sp95,1.669
@@ -21982,7 +21982,7 @@ date,region,carburant,prix_median
 2025-10-24,Bourgogne-Franche-Comté,e85,0.745
 2025-10-24,Bourgogne-Franche-Comté,gpl,0.995
 2025-10-24,Bourgogne-Franche-Comté,e10,1.649
-2025-10-24,Bourgogne-Franche-Comté,sp98,1.755
+2025-10-24,Bourgogne-Franche-Comté,sp98,1.756
 2025-10-24,Bretagne,gazole,1.549
 2025-10-24,Bretagne,sp95,1.669
 2025-10-24,Bretagne,e85,0.689
@@ -22865,7 +22865,7 @@ date,region,carburant,prix_median
 2025-11-05,Auvergne-Rhône-Alpes,gpl,0.999
 2025-11-05,Auvergne-Rhône-Alpes,e10,1.685
 2025-11-05,Auvergne-Rhône-Alpes,sp98,1.779
-2025-11-05,Bourgogne-Franche-Comté,gazole,1.647
+2025-11-05,Bourgogne-Franche-Comté,gazole,1.648
 2025-11-05,Bourgogne-Franche-Comté,sp95,1.725
 2025-11-05,Bourgogne-Franche-Comté,e85,0.755
 2025-11-05,Bourgogne-Franche-Comté,gpl,0.990
@@ -23317,7 +23317,7 @@ date,region,carburant,prix_median
 2025-11-11,Bourgogne-Franche-Comté,e85,0.769
 2025-11-11,Bourgogne-Franche-Comté,gpl,0.989
 2025-11-11,Bourgogne-Franche-Comté,e10,1.689
-2025-11-11,Bourgogne-Franche-Comté,sp98,1.792
+2025-11-11,Bourgogne-Franche-Comté,sp98,1.793
 2025-11-11,Bretagne,gazole,1.633
 2025-11-11,Bretagne,sp95,1.688
 2025-11-11,Bretagne,e85,0.743
@@ -23387,7 +23387,7 @@ date,region,carburant,prix_median
 2025-11-12,Auvergne-Rhône-Alpes,gpl,0.999
 2025-11-12,Auvergne-Rhône-Alpes,e10,1.695
 2025-11-12,Auvergne-Rhône-Alpes,sp98,1.791
-2025-11-12,Bourgogne-Franche-Comté,gazole,1.669
+2025-11-12,Bourgogne-Franche-Comté,gazole,1.670
 2025-11-12,Bourgogne-Franche-Comté,sp95,1.769
 2025-11-12,Bourgogne-Franche-Comté,e85,0.765
 2025-11-12,Bourgogne-Franche-Comté,gpl,0.990
@@ -24065,7 +24065,7 @@ date,region,carburant,prix_median
 2025-11-21,Bourgogne-Franche-Comté,sp95,1.749
 2025-11-21,Bourgogne-Franche-Comté,e85,0.769
 2025-11-21,Bourgogne-Franche-Comté,gpl,0.989
-2025-11-21,Bourgogne-Franche-Comté,e10,1.697
+2025-11-21,Bourgogne-Franche-Comté,e10,1.698
 2025-11-21,Bourgogne-Franche-Comté,sp98,1.799
 2025-11-21,Bretagne,gazole,1.662
 2025-11-21,Bretagne,sp95,1.708
@@ -24510,7 +24510,7 @@ date,region,carburant,prix_median
 2025-11-27,Bourgogne-Franche-Comté,e85,0.769
 2025-11-27,Bourgogne-Franche-Comté,gpl,0.989
 2025-11-27,Bourgogne-Franche-Comté,e10,1.686
-2025-11-27,Bourgogne-Franche-Comté,sp98,1.793
+2025-11-27,Bourgogne-Franche-Comté,sp98,1.794
 2025-11-27,Bretagne,gazole,1.639
 2025-11-27,Bretagne,sp95,1.695
 2025-11-27,Bretagne,e85,0.729
@@ -24584,7 +24584,7 @@ date,region,carburant,prix_median
 2025-11-28,Bourgogne-Franche-Comté,e85,0.769
 2025-11-28,Bourgogne-Franche-Comté,gpl,0.990
 2025-11-28,Bourgogne-Franche-Comté,e10,1.681
-2025-11-28,Bourgogne-Franche-Comté,sp98,1.792
+2025-11-28,Bourgogne-Franche-Comté,sp98,1.793
 2025-11-28,Bretagne,gazole,1.624
 2025-11-28,Bretagne,sp95,1.689
 2025-11-28,Bretagne,e85,0.729
@@ -24883,7 +24883,7 @@ date,region,carburant,prix_median
 2025-12-02,Bourgogne-Franche-Comté,e85,0.765
 2025-12-02,Bourgogne-Franche-Comté,gpl,0.990
 2025-12-02,Bourgogne-Franche-Comté,e10,1.689
-2025-12-02,Bourgogne-Franche-Comté,sp98,1.789
+2025-12-02,Bourgogne-Franche-Comté,sp98,1.791
 2025-12-02,Bretagne,gazole,1.599
 2025-12-02,Bretagne,sp95,1.686
 2025-12-02,Bretagne,e85,0.729
@@ -25107,7 +25107,7 @@ date,region,carburant,prix_median
 2025-12-05,Bourgogne-Franche-Comté,e85,0.775
 2025-12-05,Bourgogne-Franche-Comté,gpl,0.990
 2025-12-05,Bourgogne-Franche-Comté,e10,1.689
-2025-12-05,Bourgogne-Franche-Comté,sp98,1.792
+2025-12-05,Bourgogne-Franche-Comté,sp98,1.793
 2025-12-05,Bretagne,gazole,1.584
 2025-12-05,Bretagne,sp95,1.686
 2025-12-05,Bretagne,e85,0.729
@@ -25327,7 +25327,7 @@ date,region,carburant,prix_median
 2025-12-08,Auvergne-Rhône-Alpes,gpl,0.999
 2025-12-08,Auvergne-Rhône-Alpes,e10,1.699
 2025-12-08,Auvergne-Rhône-Alpes,sp98,1.799
-2025-12-08,Bourgogne-Franche-Comté,gazole,1.638
+2025-12-08,Bourgogne-Franche-Comté,gazole,1.639
 2025-12-08,Bourgogne-Franche-Comté,sp95,1.739
 2025-12-08,Bourgogne-Franche-Comté,e85,0.779
 2025-12-08,Bourgogne-Franche-Comté,gpl,0.990
@@ -25402,7 +25402,7 @@ date,region,carburant,prix_median
 2025-12-09,Auvergne-Rhône-Alpes,gpl,0.999
 2025-12-09,Auvergne-Rhône-Alpes,e10,1.699
 2025-12-09,Auvergne-Rhône-Alpes,sp98,1.799
-2025-12-09,Bourgogne-Franche-Comté,gazole,1.629
+2025-12-09,Bourgogne-Franche-Comté,gazole,1.633
 2025-12-09,Bourgogne-Franche-Comté,sp95,1.739
 2025-12-09,Bourgogne-Franche-Comté,e85,0.779
 2025-12-09,Bourgogne-Franche-Comté,gpl,0.990
@@ -25627,7 +25627,7 @@ date,region,carburant,prix_median
 2025-12-12,Auvergne-Rhône-Alpes,gpl,0.999
 2025-12-12,Auvergne-Rhône-Alpes,e10,1.686
 2025-12-12,Auvergne-Rhône-Alpes,sp98,1.789
-2025-12-12,Bourgogne-Franche-Comté,gazole,1.600
+2025-12-12,Bourgogne-Franche-Comté,gazole,1.601
 2025-12-12,Bourgogne-Franche-Comté,sp95,1.729
 2025-12-12,Bourgogne-Franche-Comté,e85,0.774
 2025-12-12,Bourgogne-Franche-Comté,gpl,0.990
@@ -26002,7 +26002,7 @@ date,region,carburant,prix_median
 2025-12-17,Auvergne-Rhône-Alpes,gpl,0.999
 2025-12-17,Auvergne-Rhône-Alpes,e10,1.669
 2025-12-17,Auvergne-Rhône-Alpes,sp98,1.771
-2025-12-17,Bourgogne-Franche-Comté,gazole,1.598
+2025-12-17,Bourgogne-Franche-Comté,gazole,1.599
 2025-12-17,Bourgogne-Franche-Comté,sp95,1.709
 2025-12-17,Bourgogne-Franche-Comté,e85,0.759
 2025-12-17,Bourgogne-Franche-Comté,gpl,0.989
@@ -26157,7 +26157,7 @@ date,region,carburant,prix_median
 2025-12-19,Bourgogne-Franche-Comté,e85,0.749
 2025-12-19,Bourgogne-Franche-Comté,gpl,0.989
 2025-12-19,Bourgogne-Franche-Comté,e10,1.629
-2025-12-19,Bourgogne-Franche-Comté,sp98,1.748
+2025-12-19,Bourgogne-Franche-Comté,sp98,1.749
 2025-12-19,Bretagne,gazole,1.474
 2025-12-19,Bretagne,sp95,1.579
 2025-12-19,Bretagne,e85,0.678
@@ -26301,12 +26301,12 @@ date,region,carburant,prix_median
 2025-12-21,Auvergne-Rhône-Alpes,gpl,0.999
 2025-12-21,Auvergne-Rhône-Alpes,e10,1.649
 2025-12-21,Auvergne-Rhône-Alpes,sp98,1.755
-2025-12-21,Bourgogne-Franche-Comté,gazole,1.570
+2025-12-21,Bourgogne-Franche-Comté,gazole,1.571
 2025-12-21,Bourgogne-Franche-Comté,sp95,1.709
 2025-12-21,Bourgogne-Franche-Comté,e85,0.749
 2025-12-21,Bourgogne-Franche-Comté,gpl,0.989
 2025-12-21,Bourgogne-Franche-Comté,e10,1.639
-2025-12-21,Bourgogne-Franche-Comté,sp98,1.746
+2025-12-21,Bourgogne-Franche-Comté,sp98,1.748
 2025-12-21,Bretagne,gazole,1.509
 2025-12-21,Bretagne,sp95,1.618
 2025-12-21,Bretagne,e85,0.679
@@ -26523,7 +26523,7 @@ date,region,carburant,prix_median
 2025-12-24,Auvergne-Rhône-Alpes,gpl,0.999
 2025-12-24,Auvergne-Rhône-Alpes,e10,1.638
 2025-12-24,Auvergne-Rhône-Alpes,sp98,1.744
-2025-12-24,Bourgogne-Franche-Comté,gazole,1.565
+2025-12-24,Bourgogne-Franche-Comté,gazole,1.566
 2025-12-24,Bourgogne-Franche-Comté,sp95,1.699
 2025-12-24,Bourgogne-Franche-Comté,e85,0.749
 2025-12-24,Bourgogne-Franche-Comté,gpl,0.989
@@ -26971,7 +26971,7 @@ date,region,carburant,prix_median
 2025-12-30,Bourgogne-Franche-Comté,sp95,1.679
 2025-12-30,Bourgogne-Franche-Comté,e85,0.763
 2025-12-30,Bourgogne-Franche-Comté,gpl,0.989
-2025-12-30,Bourgogne-Franche-Comté,e10,1.623
+2025-12-30,Bourgogne-Franche-Comté,e10,1.624
 2025-12-30,Bourgogne-Franche-Comté,sp98,1.733
 2025-12-30,Bretagne,gazole,1.519
 2025-12-30,Bretagne,sp95,1.624
@@ -27046,7 +27046,7 @@ date,region,carburant,prix_median
 2025-12-31,Bourgogne-Franche-Comté,sp95,1.675
 2025-12-31,Bourgogne-Franche-Comté,e85,0.769
 2025-12-31,Bourgogne-Franche-Comté,gpl,0.989
-2025-12-31,Bourgogne-Franche-Comté,e10,1.623
+2025-12-31,Bourgogne-Franche-Comté,e10,1.624
 2025-12-31,Bourgogne-Franche-Comté,sp98,1.731
 2025-12-31,Bretagne,gazole,1.519
 2025-12-31,Bretagne,sp95,1.625
@@ -27121,7 +27121,7 @@ date,region,carburant,prix_median
 2026-01-01,Bourgogne-Franche-Comté,sp95,1.703
 2026-01-01,Bourgogne-Franche-Comté,e85,0.775
 2026-01-01,Bourgogne-Franche-Comté,gpl,0.989
-2026-01-01,Bourgogne-Franche-Comté,e10,1.631
+2026-01-01,Bourgogne-Franche-Comté,e10,1.632
 2026-01-01,Bourgogne-Franche-Comté,sp98,1.749
 2026-01-01,Bretagne,gazole,1.519
 2026-01-01,Bretagne,sp95,1.625
@@ -27195,8 +27195,8 @@ date,region,carburant,prix_median
 2026-01-02,Bourgogne-Franche-Comté,sp95,1.739
 2026-01-02,Bourgogne-Franche-Comté,e85,0.754
 2026-01-02,Bourgogne-Franche-Comté,gpl,0.989
-2026-01-02,Bourgogne-Franche-Comté,e10,1.658
-2026-01-02,Bourgogne-Franche-Comté,sp98,1.770
+2026-01-02,Bourgogne-Franche-Comté,e10,1.659
+2026-01-02,Bourgogne-Franche-Comté,sp98,1.771
 2026-01-02,Bretagne,gazole,1.559
 2026-01-02,Bretagne,sp95,1.649
 2026-01-02,Bretagne,e85,0.749
@@ -27717,7 +27717,7 @@ date,region,carburant,prix_median
 2026-01-09,Bourgogne-Franche-Comté,e85,0.759
 2026-01-09,Bourgogne-Franche-Comté,gpl,0.990
 2026-01-09,Bourgogne-Franche-Comté,e10,1.669
-2026-01-09,Bourgogne-Franche-Comté,sp98,1.770
+2026-01-09,Bourgogne-Franche-Comté,sp98,1.772
 2026-01-09,Bretagne,gazole,1.589
 2026-01-09,Bretagne,sp95,1.670
 2026-01-09,Bretagne,e85,0.749
@@ -28017,7 +28017,7 @@ date,region,carburant,prix_median
 2026-01-13,Bourgogne-Franche-Comté,e85,0.765
 2026-01-13,Bourgogne-Franche-Comté,gpl,0.989
 2026-01-13,Bourgogne-Franche-Comté,e10,1.677
-2026-01-13,Bourgogne-Franche-Comté,sp98,1.780
+2026-01-13,Bourgogne-Franche-Comté,sp98,1.781
 2026-01-13,Bretagne,gazole,1.589
 2026-01-13,Bretagne,sp95,1.679
 2026-01-13,Bretagne,e85,0.749
@@ -28092,7 +28092,7 @@ date,region,carburant,prix_median
 2026-01-14,Bourgogne-Franche-Comté,e85,0.769
 2026-01-14,Bourgogne-Franche-Comté,gpl,0.989
 2026-01-14,Bourgogne-Franche-Comté,e10,1.679
-2026-01-14,Bourgogne-Franche-Comté,sp98,1.779
+2026-01-14,Bourgogne-Franche-Comté,sp98,1.780
 2026-01-14,Bretagne,gazole,1.595
 2026-01-14,Bretagne,sp95,1.675
 2026-01-14,Bretagne,e85,0.739
@@ -28391,7 +28391,7 @@ date,region,carburant,prix_median
 2026-01-18,Bourgogne-Franche-Comté,sp95,1.739
 2026-01-18,Bourgogne-Franche-Comté,e85,0.754
 2026-01-18,Bourgogne-Franche-Comté,gpl,0.990
-2026-01-18,Bourgogne-Franche-Comté,e10,1.684
+2026-01-18,Bourgogne-Franche-Comté,e10,1.685
 2026-01-18,Bourgogne-Franche-Comté,sp98,1.789
 2026-01-18,Bretagne,gazole,1.609
 2026-01-18,Bretagne,sp95,1.680
@@ -28466,7 +28466,7 @@ date,region,carburant,prix_median
 2026-01-19,Bourgogne-Franche-Comté,sp95,1.749
 2026-01-19,Bourgogne-Franche-Comté,e85,0.754
 2026-01-19,Bourgogne-Franche-Comté,gpl,0.989
-2026-01-19,Bourgogne-Franche-Comté,e10,1.682
+2026-01-19,Bourgogne-Franche-Comté,e10,1.683
 2026-01-19,Bourgogne-Franche-Comté,sp98,1.789
 2026-01-19,Bretagne,gazole,1.609
 2026-01-19,Bretagne,sp95,1.679
@@ -28982,11 +28982,11 @@ date,region,carburant,prix_median
 2026-01-26,Auvergne-Rhône-Alpes,gpl,0.999
 2026-01-26,Auvergne-Rhône-Alpes,e10,1.701
 2026-01-26,Auvergne-Rhône-Alpes,sp98,1.809
-2026-01-26,Bourgogne-Franche-Comté,gazole,1.675
+2026-01-26,Bourgogne-Franche-Comté,gazole,1.676
 2026-01-26,Bourgogne-Franche-Comté,sp95,1.749
 2026-01-26,Bourgogne-Franche-Comté,e85,0.762
 2026-01-26,Bourgogne-Franche-Comté,gpl,0.990
-2026-01-26,Bourgogne-Franche-Comté,e10,1.691
+2026-01-26,Bourgogne-Franche-Comté,e10,1.694
 2026-01-26,Bourgogne-Franche-Comté,sp98,1.799
 2026-01-26,Bretagne,gazole,1.623
 2026-01-26,Bretagne,sp95,1.679
@@ -29285,7 +29285,7 @@ date,region,carburant,prix_median
 2026-01-30,Bourgogne-Franche-Comté,e85,0.771
 2026-01-30,Bourgogne-Franche-Comté,gpl,0.990
 2026-01-30,Bourgogne-Franche-Comté,e10,1.689
-2026-01-30,Bourgogne-Franche-Comté,sp98,1.796
+2026-01-30,Bourgogne-Franche-Comté,sp98,1.798
 2026-01-30,Bretagne,gazole,1.628
 2026-01-30,Bretagne,sp95,1.679
 2026-01-30,Bretagne,e85,0.745
@@ -29430,7 +29430,7 @@ date,region,carburant,prix_median
 2026-02-01,Auvergne-Rhône-Alpes,gpl,0.999
 2026-02-01,Auvergne-Rhône-Alpes,e10,1.709
 2026-02-01,Auvergne-Rhône-Alpes,sp98,1.818
-2026-02-01,Bourgogne-Franche-Comté,gazole,1.675
+2026-02-01,Bourgogne-Franche-Comté,gazole,1.676
 2026-02-01,Bourgogne-Franche-Comté,sp95,1.749
 2026-02-01,Bourgogne-Franche-Comté,e85,0.769
 2026-02-01,Bourgogne-Franche-Comté,gpl,0.990
@@ -29584,7 +29584,7 @@ date,region,carburant,prix_median
 2026-02-03,Bourgogne-Franche-Comté,sp95,1.749
 2026-02-03,Bourgogne-Franche-Comté,e85,0.775
 2026-02-03,Bourgogne-Franche-Comté,gpl,0.989
-2026-02-03,Bourgogne-Franche-Comté,e10,1.689
+2026-02-03,Bourgogne-Franche-Comté,e10,1.692
 2026-02-03,Bourgogne-Franche-Comté,sp98,1.799
 2026-02-03,Bretagne,gazole,1.636
 2026-02-03,Bretagne,sp95,1.682
@@ -29882,7 +29882,7 @@ date,region,carburant,prix_median
 2026-02-07,Bourgogne-Franche-Comté,e85,0.789
 2026-02-07,Bourgogne-Franche-Comté,gpl,0.990
 2026-02-07,Bourgogne-Franche-Comté,e10,1.695
-2026-02-07,Bourgogne-Franche-Comté,sp98,1.805
+2026-02-07,Bourgogne-Franche-Comté,sp98,1.807
 2026-02-07,Bretagne,gazole,1.635
 2026-02-07,Bretagne,sp95,1.691
 2026-02-07,Bretagne,e85,0.735
@@ -29956,7 +29956,7 @@ date,region,carburant,prix_median
 2026-02-08,Bourgogne-Franche-Comté,e85,0.789
 2026-02-08,Bourgogne-Franche-Comté,gpl,0.990
 2026-02-08,Bourgogne-Franche-Comté,e10,1.695
-2026-02-08,Bourgogne-Franche-Comté,sp98,1.805
+2026-02-08,Bourgogne-Franche-Comté,sp98,1.807
 2026-02-08,Bretagne,gazole,1.635
 2026-02-08,Bretagne,sp95,1.693
 2026-02-08,Bretagne,e85,0.735
@@ -30025,7 +30025,7 @@ date,region,carburant,prix_median
 2026-02-09,Auvergne-Rhône-Alpes,gpl,0.999
 2026-02-09,Auvergne-Rhône-Alpes,e10,1.709
 2026-02-09,Auvergne-Rhône-Alpes,sp98,1.816
-2026-02-09,Bourgogne-Franche-Comté,gazole,1.697
+2026-02-09,Bourgogne-Franche-Comté,gazole,1.698
 2026-02-09,Bourgogne-Franche-Comté,sp95,1.759
 2026-02-09,Bourgogne-Franche-Comté,e85,0.789
 2026-02-09,Bourgogne-Franche-Comté,gpl,0.990
@@ -30402,7 +30402,7 @@ date,region,carburant,prix_median
 2026-02-14,Bourgogne-Franche-Comté,e85,0.785
 2026-02-14,Bourgogne-Franche-Comté,gpl,0.990
 2026-02-14,Bourgogne-Franche-Comté,e10,1.699
-2026-02-14,Bourgogne-Franche-Comté,sp98,1.805
+2026-02-14,Bourgogne-Franche-Comté,sp98,1.807
 2026-02-14,Bretagne,gazole,1.631
 2026-02-14,Bretagne,sp95,1.699
 2026-02-14,Bretagne,e85,0.739
@@ -30476,7 +30476,7 @@ date,region,carburant,prix_median
 2026-02-15,Bourgogne-Franche-Comté,e85,0.785
 2026-02-15,Bourgogne-Franche-Comté,gpl,0.990
 2026-02-15,Bourgogne-Franche-Comté,e10,1.699
-2026-02-15,Bourgogne-Franche-Comté,sp98,1.805
+2026-02-15,Bourgogne-Franche-Comté,sp98,1.807
 2026-02-15,Bretagne,gazole,1.631
 2026-02-15,Bretagne,sp95,1.699
 2026-02-15,Bretagne,e85,0.739
@@ -30623,7 +30623,7 @@ date,region,carburant,prix_median
 2026-02-17,Bourgogne-Franche-Comté,sp95,1.755
 2026-02-17,Bourgogne-Franche-Comté,e85,0.789
 2026-02-17,Bourgogne-Franche-Comté,gpl,0.999
-2026-02-17,Bourgogne-Franche-Comté,e10,1.696
+2026-02-17,Bourgogne-Franche-Comté,e10,1.698
 2026-02-17,Bourgogne-Franche-Comté,sp98,1.801
 2026-02-17,Bretagne,gazole,1.629
 2026-02-17,Bretagne,sp95,1.699
@@ -30993,7 +30993,7 @@ date,region,carburant,prix_median
 2026-02-22,Bourgogne-Franche-Comté,sp95,1.745
 2026-02-22,Bourgogne-Franche-Comté,e85,0.759
 2026-02-22,Bourgogne-Franche-Comté,gpl,0.990
-2026-02-22,Bourgogne-Franche-Comté,e10,1.689
+2026-02-22,Bourgogne-Franche-Comté,e10,1.690
 2026-02-22,Bourgogne-Franche-Comté,sp98,1.799
 2026-02-22,Bretagne,gazole,1.629
 2026-02-22,Bretagne,sp95,1.689
@@ -31142,7 +31142,7 @@ date,region,carburant,prix_median
 2026-02-24,Bourgogne-Franche-Comté,e85,0.752
 2026-02-24,Bourgogne-Franche-Comté,gpl,0.990
 2026-02-24,Bourgogne-Franche-Comté,e10,1.699
-2026-02-24,Bourgogne-Franche-Comté,sp98,1.814
+2026-02-24,Bourgogne-Franche-Comté,sp98,1.815
 2026-02-24,Bretagne,gazole,1.656
 2026-02-24,Bretagne,sp95,1.708
 2026-02-24,Bretagne,e85,0.728
@@ -31884,7 +31884,7 @@ date,region,carburant,prix_median
 2026-03-06,Bourgogne-Franche-Comté,e85,0.771
 2026-03-06,Bourgogne-Franche-Comté,gpl,0.999
 2026-03-06,Bourgogne-Franche-Comté,e10,1.809
-2026-03-06,Bourgogne-Franche-Comté,sp98,1.948
+2026-03-06,Bourgogne-Franche-Comté,sp98,1.949
 2026-03-06,Bretagne,gazole,1.959
 2026-03-06,Bretagne,sp95,1.809
 2026-03-06,Bretagne,e85,0.758
@@ -32109,7 +32109,7 @@ date,region,carburant,prix_median
 2026-03-09,Bourgogne-Franche-Comté,e85,0.781
 2026-03-09,Bourgogne-Franche-Comté,gpl,0.999
 2026-03-09,Bourgogne-Franche-Comté,e10,1.834
-2026-03-09,Bourgogne-Franche-Comté,sp98,1.963
+2026-03-09,Bourgogne-Franche-Comté,sp98,1.965
 2026-03-09,Bretagne,gazole,1.989
 2026-03-09,Bretagne,sp95,1.829
 2026-03-09,Bretagne,e85,0.759
@@ -32258,7 +32258,7 @@ date,region,carburant,prix_median
 2026-03-11,Bourgogne-Franche-Comté,sp95,1.939
 2026-03-11,Bourgogne-Franche-Comté,e85,0.782
 2026-03-11,Bourgogne-Franche-Comté,gpl,0.990
-2026-03-11,Bourgogne-Franche-Comté,e10,1.865
+2026-03-11,Bourgogne-Franche-Comté,e10,1.867
 2026-03-11,Bourgogne-Franche-Comté,sp98,1.980
 2026-03-11,Bretagne,gazole,1.997
 2026-03-11,Bretagne,sp95,1.852
@@ -32705,7 +32705,7 @@ date,region,carburant,prix_median
 2026-03-17,Bourgogne-Franche-Comté,sp95,1.969
 2026-03-17,Bourgogne-Franche-Comté,e85,0.797
 2026-03-17,Bourgogne-Franche-Comté,gpl,0.999
-2026-03-17,Bourgogne-Franche-Comté,e10,1.915
+2026-03-17,Bourgogne-Franche-Comté,e10,1.916
 2026-03-17,Bourgogne-Franche-Comté,sp98,1.990
 2026-03-17,Bretagne,gazole,2.037
 2026-03-17,Bretagne,sp95,1.879
@@ -32855,7 +32855,7 @@ date,region,carburant,prix_median
 2026-03-19,Bourgogne-Franche-Comté,sp95,1.979
 2026-03-19,Bourgogne-Franche-Comté,e85,0.797
 2026-03-19,Bourgogne-Franche-Comté,gpl,0.999
-2026-03-19,Bourgogne-Franche-Comté,e10,1.931
+2026-03-19,Bourgogne-Franche-Comté,e10,1.932
 2026-03-19,Bourgogne-Franche-Comté,sp98,1.999
 2026-03-19,Bretagne,gazole,2.059
 2026-03-19,Bretagne,sp95,1.918
@@ -33001,7 +33001,7 @@ date,region,carburant,prix_median
 2026-03-21,Auvergne-Rhône-Alpes,gpl,0.999
 2026-03-21,Auvergne-Rhône-Alpes,e10,1.990
 2026-03-21,Auvergne-Rhône-Alpes,sp98,2.070
-2026-03-21,Bourgogne-Franche-Comté,gazole,2.147
+2026-03-21,Bourgogne-Franche-Comté,gazole,2.145
 2026-03-21,Bourgogne-Franche-Comté,sp95,1.999
 2026-03-21,Bourgogne-Franche-Comté,e85,0.824
 2026-03-21,Bourgogne-Franche-Comté,gpl,0.999
@@ -34131,7 +34131,7 @@ date,region,carburant,prix_median
 2026-04-05,Bourgogne-Franche-Comté,e85,0.842
 2026-04-05,Bourgogne-Franche-Comté,gpl,1.039
 2026-04-05,Bourgogne-Franche-Comté,e10,1.999
-2026-04-05,Bourgogne-Franche-Comté,sp98,2.126
+2026-04-05,Bourgogne-Franche-Comté,sp98,2.125
 2026-04-05,Bretagne,gazole,2.279
 2026-04-05,Bretagne,sp95,2.019
 2026-04-05,Bretagne,e85,0.795
@@ -34353,7 +34353,7 @@ date,region,carburant,prix_median
 2026-04-08,Bourgogne-Franche-Comté,sp95,2.125
 2026-04-08,Bourgogne-Franche-Comté,e85,0.849
 2026-04-08,Bourgogne-Franche-Comté,gpl,1.059
-2026-04-08,Bourgogne-Franche-Comté,e10,2.005
+2026-04-08,Bourgogne-Franche-Comté,e10,2.003
 2026-04-08,Bourgogne-Franche-Comté,sp98,2.139
 2026-04-08,Bretagne,gazole,2.380
 2026-04-08,Bretagne,sp95,2.029
@@ -34726,7 +34726,7 @@ date,region,carburant,prix_median
 2026-04-13,Bourgogne-Franche-Comté,e85,0.869
 2026-04-13,Bourgogne-Franche-Comté,gpl,1.079
 2026-04-13,Bourgogne-Franche-Comté,e10,1.990
-2026-04-13,Bourgogne-Franche-Comté,sp98,2.102
+2026-04-13,Bourgogne-Franche-Comté,sp98,2.101
 2026-04-13,Bretagne,gazole,2.259
 2026-04-13,Bretagne,sp95,1.999
 2026-04-13,Bretagne,e85,0.804
@@ -34946,7 +34946,7 @@ date,region,carburant,prix_median
 2026-04-16,Auvergne-Rhône-Alpes,gpl,1.069
 2026-04-16,Auvergne-Rhône-Alpes,e10,1.990
 2026-04-16,Auvergne-Rhône-Alpes,sp98,2.099
-2026-04-16,Bourgogne-Franche-Comté,gazole,2.299
+2026-04-16,Bourgogne-Franche-Comté,gazole,2.298
 2026-04-16,Bourgogne-Franche-Comté,sp95,2.082
 2026-04-16,Bourgogne-Franche-Comté,e85,0.849
 2026-04-16,Bourgogne-Franche-Comté,gpl,1.094
@@ -35021,11 +35021,11 @@ date,region,carburant,prix_median
 2026-04-17,Auvergne-Rhône-Alpes,gpl,1.079
 2026-04-17,Auvergne-Rhône-Alpes,e10,1.990
 2026-04-17,Auvergne-Rhône-Alpes,sp98,2.099
-2026-04-17,Bourgogne-Franche-Comté,gazole,2.279
+2026-04-17,Bourgogne-Franche-Comté,gazole,2.276
 2026-04-17,Bourgogne-Franche-Comté,sp95,2.079
 2026-04-17,Bourgogne-Franche-Comté,e85,0.842
 2026-04-17,Bourgogne-Franche-Comté,gpl,1.096
-2026-04-17,Bourgogne-Franche-Comté,e10,1.989
+2026-04-17,Bourgogne-Franche-Comté,e10,1.990
 2026-04-17,Bourgogne-Franche-Comté,sp98,2.099
 2026-04-17,Bretagne,gazole,2.199
 2026-04-17,Bretagne,sp95,1.990
@@ -35100,7 +35100,7 @@ date,region,carburant,prix_median
 2026-04-18,Bourgogne-Franche-Comté,sp95,2.079
 2026-04-18,Bourgogne-Franche-Comté,e85,0.839
 2026-04-18,Bourgogne-Franche-Comté,gpl,1.096
-2026-04-18,Bourgogne-Franche-Comté,e10,1.985
+2026-04-18,Bourgogne-Franche-Comté,e10,1.986
 2026-04-18,Bourgogne-Franche-Comté,sp98,2.099
 2026-04-18,Bretagne,gazole,2.184
 2026-04-18,Bretagne,sp95,1.990
@@ -35248,7 +35248,7 @@ date,region,carburant,prix_median
 2026-04-20,Bourgogne-Franche-Comté,sp95,2.079
 2026-04-20,Bourgogne-Franche-Comté,e85,0.839
 2026-04-20,Bourgogne-Franche-Comté,gpl,1.094
-2026-04-20,Bourgogne-Franche-Comté,e10,1.980
+2026-04-20,Bourgogne-Franche-Comté,e10,1.981
 2026-04-20,Bourgogne-Franche-Comté,sp98,2.099
 2026-04-20,Bretagne,gazole,2.149
 2026-04-20,Bretagne,sp95,1.989
@@ -35318,7 +35318,7 @@ date,region,carburant,prix_median
 2026-04-21,Auvergne-Rhône-Alpes,gpl,1.080
 2026-04-21,Auvergne-Rhône-Alpes,e10,1.990
 2026-04-21,Auvergne-Rhône-Alpes,sp98,2.090
-2026-04-21,Bourgogne-Franche-Comté,gazole,2.245
+2026-04-21,Bourgogne-Franche-Comté,gazole,2.244
 2026-04-21,Bourgogne-Franche-Comté,sp95,2.069
 2026-04-21,Bourgogne-Franche-Comté,e85,0.819
 2026-04-21,Bourgogne-Franche-Comté,gpl,1.096
@@ -35396,8 +35396,8 @@ date,region,carburant,prix_median
 2026-04-22,Bourgogne-Franche-Comté,sp95,2.029
 2026-04-22,Bourgogne-Franche-Comté,e85,0.819
 2026-04-22,Bourgogne-Franche-Comté,gpl,1.089
-2026-04-22,Bourgogne-Franche-Comté,e10,1.979
-2026-04-22,Bourgogne-Franche-Comté,sp98,2.071
+2026-04-22,Bourgogne-Franche-Comté,e10,1.980
+2026-04-22,Bourgogne-Franche-Comté,sp98,2.069
 2026-04-22,Bretagne,gazole,2.119
 2026-04-22,Bretagne,sp95,1.983
 2026-04-22,Bretagne,e85,0.818
@@ -35471,8 +35471,8 @@ date,region,carburant,prix_median
 2026-04-23,Bourgogne-Franche-Comté,sp95,2.034
 2026-04-23,Bourgogne-Franche-Comté,e85,0.823
 2026-04-23,Bourgogne-Franche-Comté,gpl,1.089
-2026-04-23,Bourgogne-Franche-Comté,e10,1.980
-2026-04-23,Bourgogne-Franche-Comté,sp98,2.079
+2026-04-23,Bourgogne-Franche-Comté,e10,1.981
+2026-04-23,Bourgogne-Franche-Comté,sp98,2.078
 2026-04-23,Bretagne,gazole,2.107
 2026-04-23,Bretagne,sp95,1.983
 2026-04-23,Bretagne,e85,0.818
@@ -35915,7 +35915,7 @@ date,region,carburant,prix_median
 2026-04-29,Auvergne-Rhône-Alpes,gpl,1.082
 2026-04-29,Auvergne-Rhône-Alpes,e10,2.014
 2026-04-29,Auvergne-Rhône-Alpes,sp98,2.119
-2026-04-29,Bourgogne-Franche-Comté,gazole,2.226
+2026-04-29,Bourgogne-Franche-Comté,gazole,2.229
 2026-04-29,Bourgogne-Franche-Comté,sp95,2.050
 2026-04-29,Bourgogne-Franche-Comté,e85,0.849
 2026-04-29,Bourgogne-Franche-Comté,gpl,1.089
@@ -36211,7 +36211,7 @@ date,region,carburant,prix_median
 2026-05-03,Auvergne-Rhône-Alpes,gpl,1.089
 2026-05-03,Auvergne-Rhône-Alpes,e10,2.019
 2026-05-03,Auvergne-Rhône-Alpes,sp98,2.129
-2026-05-03,Bourgogne-Franche-Comté,gazole,2.179
+2026-05-03,Bourgogne-Franche-Comté,gazole,2.180
 2026-05-03,Bourgogne-Franche-Comté,sp95,2.059
 2026-05-03,Bourgogne-Franche-Comté,e85,0.849
 2026-05-03,Bourgogne-Franche-Comté,gpl,1.082
@@ -36363,8 +36363,8 @@ date,region,carburant,prix_median
 2026-05-05,Bourgogne-Franche-Comté,sp95,2.080
 2026-05-05,Bourgogne-Franche-Comté,e85,0.845
 2026-05-05,Bourgogne-Franche-Comté,gpl,1.089
-2026-05-05,Bourgogne-Franche-Comté,e10,2.031
-2026-05-05,Bourgogne-Franche-Comté,sp98,2.129
+2026-05-05,Bourgogne-Franche-Comté,e10,2.030
+2026-05-05,Bourgogne-Franche-Comté,sp98,2.128
 2026-05-05,Bretagne,gazole,2.199
 2026-05-05,Bretagne,sp95,2.049
 2026-05-05,Bretagne,e85,0.819
@@ -36434,7 +36434,7 @@ date,region,carburant,prix_median
 2026-05-06,Auvergne-Rhône-Alpes,gpl,1.082
 2026-05-06,Auvergne-Rhône-Alpes,e10,2.039
 2026-05-06,Auvergne-Rhône-Alpes,sp98,2.139
-2026-05-06,Bourgogne-Franche-Comté,gazole,2.206
+2026-05-06,Bourgogne-Franche-Comté,gazole,2.207
 2026-05-06,Bourgogne-Franche-Comté,sp95,2.080
 2026-05-06,Bourgogne-Franche-Comté,e85,0.848
 2026-05-06,Bourgogne-Franche-Comté,gpl,1.089
@@ -36814,7 +36814,7 @@ date,region,carburant,prix_median
 2026-05-11,Bourgogne-Franche-Comté,e85,0.849
 2026-05-11,Bourgogne-Franche-Comté,gpl,1.097
 2026-05-11,Bourgogne-Franche-Comté,e10,2.029
-2026-05-11,Bourgogne-Franche-Comté,sp98,2.130
+2026-05-11,Bourgogne-Franche-Comté,sp98,2.129
 2026-05-11,Bretagne,gazole,2.158
 2026-05-11,Bretagne,sp95,2.063
 2026-05-11,Bretagne,e85,0.819
@@ -36964,7 +36964,7 @@ date,region,carburant,prix_median
 2026-05-13,Bourgogne-Franche-Comté,e85,0.849
 2026-05-13,Bourgogne-Franche-Comté,gpl,1.098
 2026-05-13,Bourgogne-Franche-Comté,e10,2.023
-2026-05-13,Bourgogne-Franche-Comté,sp98,2.135
+2026-05-13,Bourgogne-Franche-Comté,sp98,2.134
 2026-05-13,Bretagne,gazole,2.099
 2026-05-13,Bretagne,sp95,2.056
 2026-05-13,Bretagne,e85,0.819
@@ -37414,7 +37414,7 @@ date,region,carburant,prix_median
 2026-05-19,Bourgogne-Franche-Comté,e85,0.819
 2026-05-19,Bourgogne-Franche-Comté,gpl,1.089
 2026-05-19,Bourgogne-Franche-Comté,e10,2.054
-2026-05-19,Bourgogne-Franche-Comté,sp98,2.161
+2026-05-19,Bourgogne-Franche-Comté,sp98,2.160
 2026-05-19,Bretagne,gazole,2.099
 2026-05-19,Bretagne,sp95,2.079
 2026-05-19,Bretagne,e85,0.814
@@ -37487,7 +37487,7 @@ date,region,carburant,prix_median
 2026-05-20,Bourgogne-Franche-Comté,sp95,2.129
 2026-05-20,Bourgogne-Franche-Comté,e85,0.828
 2026-05-20,Bourgogne-Franche-Comté,gpl,1.089
-2026-05-20,Bourgogne-Franche-Comté,e10,2.060
+2026-05-20,Bourgogne-Franche-Comté,e10,2.059
 2026-05-20,Bourgogne-Franche-Comté,sp98,2.171
 2026-05-20,Bretagne,gazole,2.099
 2026-05-20,Bretagne,sp95,2.088
@@ -38005,7 +38005,7 @@ date,region,carburant,prix_median
 2026-05-27,Auvergne-Rhône-Alpes,gpl,1.079
 2026-05-27,Auvergne-Rhône-Alpes,e10,2.052
 2026-05-27,Auvergne-Rhône-Alpes,sp98,2.168
-2026-05-27,Bourgogne-Franche-Comté,gazole,2.110
+2026-05-27,Bourgogne-Franche-Comté,gazole,2.109
 2026-05-27,Bourgogne-Franche-Comté,sp95,2.140
 2026-05-27,Bourgogne-Franche-Comté,e85,0.850
 2026-05-27,Bourgogne-Franche-Comté,gpl,1.089
@@ -38980,7 +38980,7 @@ date,region,carburant,prix_median
 2026-06-09,Bourgogne-Franche-Comté,sp95,2.059
 2026-06-09,Bourgogne-Franche-Comté,e85,0.849
 2026-06-09,Bourgogne-Franche-Comté,gpl,1.078
-2026-06-09,Bourgogne-Franche-Comté,e10,1.960
+2026-06-09,Bourgogne-Franche-Comté,e10,1.963
 2026-06-09,Bourgogne-Franche-Comté,sp98,2.059
 2026-06-09,Bretagne,gazole,1.979
 2026-06-09,Bretagne,sp95,1.979
@@ -39794,7 +39794,7 @@ date,region,carburant,prix_median
 2026-06-20,Auvergne-Rhône-Alpes,gpl,1.069
 2026-06-20,Auvergne-Rhône-Alpes,e10,1.897
 2026-06-20,Auvergne-Rhône-Alpes,sp98,1.990
-2026-06-20,Bourgogne-Franche-Comté,gazole,1.943
+2026-06-20,Bourgogne-Franche-Comté,gazole,1.945
 2026-06-20,Bourgogne-Franche-Comté,sp95,1.969
 2026-06-20,Bourgogne-Franche-Comté,e85,0.829
 2026-06-20,Bourgogne-Franche-Comté,gpl,1.078
@@ -40173,7 +40173,7 @@ date,region,carburant,prix_median
 2026-06-25,Bourgogne-Franche-Comté,sp95,1.939
 2026-06-25,Bourgogne-Franche-Comté,e85,0.831
 2026-06-25,Bourgogne-Franche-Comté,gpl,1.070
-2026-06-25,Bourgogne-Franche-Comté,e10,1.888
+2026-06-25,Bourgogne-Franche-Comté,e10,1.889
 2026-06-25,Bourgogne-Franche-Comté,sp98,1.990
 2026-06-25,Bretagne,gazole,1.829
 2026-06-25,Bretagne,sp95,1.909
@@ -40248,7 +40248,7 @@ date,region,carburant,prix_median
 2026-06-26,Bourgogne-Franche-Comté,sp95,1.939
 2026-06-26,Bourgogne-Franche-Comté,e85,0.839
 2026-06-26,Bourgogne-Franche-Comté,gpl,1.070
-2026-06-26,Bourgogne-Franche-Comté,e10,1.881
+2026-06-26,Bourgogne-Franche-Comté,e10,1.883
 2026-06-26,Bourgogne-Franche-Comté,sp98,1.990
 2026-06-26,Bretagne,gazole,1.835
 2026-06-26,Bretagne,sp95,1.909
@@ -40323,7 +40323,7 @@ date,region,carburant,prix_median
 2026-06-27,Bourgogne-Franche-Comté,sp95,1.959
 2026-06-27,Bourgogne-Franche-Comté,e85,0.849
 2026-06-27,Bourgogne-Franche-Comté,gpl,1.070
-2026-06-27,Bourgogne-Franche-Comté,e10,1.886
+2026-06-27,Bourgogne-Franche-Comté,e10,1.887
 2026-06-27,Bourgogne-Franche-Comté,sp98,1.990
 2026-06-27,Bretagne,gazole,1.828
 2026-06-27,Bretagne,sp95,1.909
@@ -40394,11 +40394,11 @@ date,region,carburant,prix_median
 2026-06-28,Auvergne-Rhône-Alpes,gpl,1.070
 2026-06-28,Auvergne-Rhône-Alpes,e10,1.869
 2026-06-28,Auvergne-Rhône-Alpes,sp98,1.987
-2026-06-28,Bourgogne-Franche-Comté,gazole,1.896
+2026-06-28,Bourgogne-Franche-Comté,gazole,1.897
 2026-06-28,Bourgogne-Franche-Comté,sp95,1.959
 2026-06-28,Bourgogne-Franche-Comté,e85,0.849
 2026-06-28,Bourgogne-Franche-Comté,gpl,1.070
-2026-06-28,Bourgogne-Franche-Comté,e10,1.886
+2026-06-28,Bourgogne-Franche-Comté,e10,1.887
 2026-06-28,Bourgogne-Franche-Comté,sp98,1.990
 2026-06-28,Bretagne,gazole,1.828
 2026-06-28,Bretagne,sp95,1.909
@@ -40469,11 +40469,11 @@ date,region,carburant,prix_median
 2026-06-29,Auvergne-Rhône-Alpes,gpl,1.069
 2026-06-29,Auvergne-Rhône-Alpes,e10,1.872
 2026-06-29,Auvergne-Rhône-Alpes,sp98,1.989
-2026-06-29,Bourgogne-Franche-Comté,gazole,1.890
+2026-06-29,Bourgogne-Franche-Comté,gazole,1.891
 2026-06-29,Bourgogne-Franche-Comté,sp95,1.959
 2026-06-29,Bourgogne-Franche-Comté,e85,0.849
 2026-06-29,Bourgogne-Franche-Comté,gpl,1.070
-2026-06-29,Bourgogne-Franche-Comté,e10,1.887
+2026-06-29,Bourgogne-Franche-Comté,e10,1.888
 2026-06-29,Bourgogne-Franche-Comté,sp98,1.990
 2026-06-29,Bretagne,gazole,1.829
 2026-06-29,Bretagne,sp95,1.906
@@ -40544,7 +40544,7 @@ date,region,carburant,prix_median
 2026-06-30,Auvergne-Rhône-Alpes,gpl,1.069
 2026-06-30,Auvergne-Rhône-Alpes,e10,1.878
 2026-06-30,Auvergne-Rhône-Alpes,sp98,1.989
-2026-06-30,Bourgogne-Franche-Comté,gazole,1.898
+2026-06-30,Bourgogne-Franche-Comté,gazole,1.899
 2026-06-30,Bourgogne-Franche-Comté,sp95,1.959
 2026-06-30,Bourgogne-Franche-Comté,e85,0.849
 2026-06-30,Bourgogne-Franche-Comté,gpl,1.070
@@ -40920,7 +40920,7 @@ date,region,carburant,prix_median
 2026-07-05,Bourgogne-Franche-Comté,e85,0.819
 2026-07-05,Bourgogne-Franche-Comté,gpl,1.068
 2026-07-05,Bourgogne-Franche-Comté,e10,1.878
-2026-07-05,Bourgogne-Franche-Comté,sp98,1.989
+2026-07-05,Bourgogne-Franche-Comté,sp98,1.990
 2026-07-05,Bretagne,gazole,1.842
 2026-07-05,Bretagne,sp95,1.904
 2026-07-05,Bretagne,e85,0.809
@@ -41438,7 +41438,7 @@ date,region,carburant,prix_median
 2026-07-12,Bourgogne-Franche-Comté,sp95,1.979
 2026-07-12,Bourgogne-Franche-Comté,e85,0.833
 2026-07-12,Bourgogne-Franche-Comté,gpl,1.068
-2026-07-12,Bourgogne-Franche-Comté,e10,1.925
+2026-07-12,Bourgogne-Franche-Comté,e10,1.926
 2026-07-12,Bourgogne-Franche-Comté,sp98,1.999
 2026-07-12,Bretagne,gazole,1.941
 2026-07-12,Bretagne,sp95,1.949
@@ -42489,7 +42489,7 @@ date,region,carburant,prix_median
 2026-07-26,Bourgogne-Franche-Comté,e85,0.829
 2026-07-26,Bourgogne-Franche-Comté,gpl,1.067
 2026-07-26,Bourgogne-Franche-Comté,e10,2.019
-2026-07-26,Bourgogne-Franche-Comté,sp98,2.138
+2026-07-26,Bourgogne-Franche-Comté,sp98,2.137
 2026-07-26,Bretagne,gazole,2.150
 2026-07-26,Bretagne,sp95,2.059
 2026-07-26,Bretagne,e85,0.819
@@ -42639,7 +42639,7 @@ date,region,carburant,prix_median
 2026-07-28,Bourgogne-Franche-Comté,e85,0.829
 2026-07-28,Bourgogne-Franche-Comté,gpl,1.059
 2026-07-28,Bourgogne-Franche-Comté,e10,2.027
-2026-07-28,Bourgogne-Franche-Comté,sp98,2.140
+2026-07-28,Bourgogne-Franche-Comté,sp98,2.139
 2026-07-28,Bretagne,gazole,2.169
 2026-07-28,Bretagne,sp95,2.058
 2026-07-28,Bretagne,e85,0.819
@@ -42709,7 +42709,7 @@ date,region,carburant,prix_median
 2026-07-29,Auvergne-Rhône-Alpes,gpl,1.079
 2026-07-29,Auvergne-Rhône-Alpes,e10,2.005
 2026-07-29,Auvergne-Rhône-Alpes,sp98,2.109
-2026-07-29,Bourgogne-Franche-Comté,gazole,2.214
+2026-07-29,Bourgogne-Franche-Comté,gazole,2.213
 2026-07-29,Bourgogne-Franche-Comté,sp95,2.109
 2026-07-29,Bourgogne-Franche-Comté,e85,0.829
 2026-07-29,Bourgogne-Franche-Comté,gpl,1.063
@@ -43750,7 +43750,7 @@ date,region,carburant,prix_median
 2026-08-12,Bourgogne-Franche-Comté,e85,0.849
 2026-08-12,Bourgogne-Franche-Comté,gpl,1.059
 2026-08-12,Bourgogne-Franche-Comté,e10,1.990
-2026-08-12,Bourgogne-Franche-Comté,sp98,2.095
+2026-08-12,Bourgogne-Franche-Comté,sp98,2.094
 2026-08-12,Bretagne,gazole,2.124
 2026-08-12,Bretagne,sp95,1.989
 2026-08-12,Bretagne,e85,0.828
@@ -43898,7 +43898,7 @@ date,region,carburant,prix_median
 2026-08-14,Bourgogne-Franche-Comté,e85,0.849
 2026-08-14,Bourgogne-Franche-Comté,gpl,1.059
 2026-08-14,Bourgogne-Franche-Comté,e10,1.999
-2026-08-14,Bourgogne-Franche-Comté,sp98,2.105
+2026-08-14,Bourgogne-Franche-Comté,sp98,2.104
 2026-08-14,Bretagne,gazole,2.164
 2026-08-14,Bretagne,sp95,1.999
 2026-08-14,Bretagne,e85,0.829
@@ -44415,7 +44415,7 @@ date,region,carburant,prix_median
 2026-08-21,Bourgogne-Franche-Comté,sp95,2.099
 2026-08-21,Bourgogne-Franche-Comté,e85,0.859
 2026-08-21,Bourgogne-Franche-Comté,gpl,1.059
-2026-08-21,Bourgogne-Franche-Comté,e10,2.016
+2026-08-21,Bourgogne-Franche-Comté,e10,2.015
 2026-08-21,Bourgogne-Franche-Comté,sp98,2.129
 2026-08-21,Bretagne,gazole,2.189
 2026-08-21,Bretagne,sp95,2.029
@@ -45235,7 +45235,7 @@ date,region,carburant,prix_median
 2026-09-01,Bourgogne-Franche-Comté,e85,0.849
 2026-09-01,Bourgogne-Franche-Comté,gpl,1.059
 2026-09-01,Bourgogne-Franche-Comté,e10,2.039
-2026-09-01,Bourgogne-Franche-Comté,sp98,2.141
+2026-09-01,Bourgogne-Franche-Comté,sp98,2.140
 2026-09-01,Bretagne,gazole,2.159
 2026-09-01,Bretagne,sp95,2.073
 2026-09-01,Bretagne,e85,0.839
@@ -45304,7 +45304,7 @@ date,region,carburant,prix_median
 2026-09-02,Auvergne-Rhône-Alpes,gpl,1.038
 2026-09-02,Auvergne-Rhône-Alpes,e10,2.059
 2026-09-02,Auvergne-Rhône-Alpes,sp98,2.155
-2026-09-02,Bourgogne-Franche-Comté,gazole,2.218
+2026-09-02,Bourgogne-Franche-Comté,gazole,2.219
 2026-09-02,Bourgogne-Franche-Comté,sp95,2.110
 2026-09-02,Bourgogne-Franche-Comté,e85,0.849
 2026-09-02,Bourgogne-Franche-Comté,gpl,1.059
@@ -45452,7 +45452,7 @@ date,region,carburant,prix_median
 2026-09-04,Auvergne-Rhône-Alpes,gpl,1.038
 2026-09-04,Auvergne-Rhône-Alpes,e10,2.079
 2026-09-04,Auvergne-Rhône-Alpes,sp98,2.179
-2026-09-04,Bourgogne-Franche-Comté,gazole,2.271
+2026-09-04,Bourgogne-Franche-Comté,gazole,2.270
 2026-09-04,Bourgogne-Franche-Comté,sp95,2.159
 2026-09-04,Bourgogne-Franche-Comté,e85,0.870
 2026-09-04,Bourgogne-Franche-Comté,gpl,1.068
@@ -45530,7 +45530,7 @@ date,region,carburant,prix_median
 2026-09-05,Bourgogne-Franche-Comté,sp95,2.159
 2026-09-05,Bourgogne-Franche-Comté,e85,0.872
 2026-09-05,Bourgogne-Franche-Comté,gpl,1.068
-2026-09-05,Bourgogne-Franche-Comté,e10,2.092
+2026-09-05,Bourgogne-Franche-Comté,e10,2.091
 2026-09-05,Bourgogne-Franche-Comté,sp98,2.199
 2026-09-05,Bretagne,gazole,2.250
 2026-09-05,Bretagne,sp95,2.169
@@ -45976,7 +45976,7 @@ date,region,carburant,prix_median
 2026-09-11,Bourgogne-Franche-Comté,sp95,2.209
 2026-09-11,Bourgogne-Franche-Comté,e85,0.869
 2026-09-11,Bourgogne-Franche-Comté,gpl,1.068
-2026-09-11,Bourgogne-Franche-Comté,e10,2.132
+2026-09-11,Bourgogne-Franche-Comté,e10,2.130
 2026-09-11,Bourgogne-Franche-Comté,sp98,2.245
 2026-09-11,Bretagne,gazole,2.289
 2026-09-11,Bretagne,sp95,2.198
@@ -46120,7 +46120,7 @@ date,region,carburant,prix_median
 2026-09-13,Auvergne-Rhône-Alpes,gpl,1.059
 2026-09-13,Auvergne-Rhône-Alpes,e10,2.119
 2026-09-13,Auvergne-Rhône-Alpes,sp98,2.223
-2026-09-13,Bourgogne-Franche-Comté,gazole,2.322
+2026-09-13,Bourgogne-Franche-Comté,gazole,2.321
 2026-09-13,Bourgogne-Franche-Comté,sp95,2.215
 2026-09-13,Bourgogne-Franche-Comté,e85,0.868
 2026-09-13,Bourgogne-Franche-Comté,gpl,1.059
@@ -46274,7 +46274,7 @@ date,region,carburant,prix_median
 2026-09-15,Bourgogne-Franche-Comté,e85,0.871
 2026-09-15,Bourgogne-Franche-Comté,gpl,1.068
 2026-09-15,Bourgogne-Franche-Comté,e10,2.159
-2026-09-15,Bourgogne-Franche-Comté,sp98,2.281
+2026-09-15,Bourgogne-Franche-Comté,sp98,2.280
 2026-09-15,Bretagne,gazole,2.335
 2026-09-15,Bretagne,sp95,2.197
 2026-09-15,Bretagne,e85,0.849
@@ -46348,8 +46348,8 @@ date,region,carburant,prix_median
 2026-09-16,Bourgogne-Franche-Comté,sp95,2.269
 2026-09-16,Bourgogne-Franche-Comté,e85,0.874
 2026-09-16,Bourgogne-Franche-Comté,gpl,1.059
-2026-09-16,Bourgogne-Franche-Comté,e10,2.179
-2026-09-16,Bourgogne-Franche-Comté,sp98,2.295
+2026-09-16,Bourgogne-Franche-Comté,e10,2.178
+2026-09-16,Bourgogne-Franche-Comté,sp98,2.293
 2026-09-16,Bretagne,gazole,2.359
 2026-09-16,Bretagne,sp95,2.209
 2026-09-16,Bretagne,e85,0.849
@@ -46419,7 +46419,7 @@ date,region,carburant,prix_median
 2026-09-17,Auvergne-Rhône-Alpes,gpl,1.054
 2026-09-17,Auvergne-Rhône-Alpes,e10,2.169
 2026-09-17,Auvergne-Rhône-Alpes,sp98,2.279
-2026-09-17,Bourgogne-Franche-Comté,gazole,2.422
+2026-09-17,Bourgogne-Franche-Comté,gazole,2.420
 2026-09-17,Bourgogne-Franche-Comté,sp95,2.277
 2026-09-17,Bourgogne-Franche-Comté,e85,0.878
 2026-09-17,Bourgogne-Franche-Comté,gpl,1.059
@@ -46798,7 +46798,7 @@ date,region,carburant,prix_median
 2026-09-22,Bourgogne-Franche-Comté,e85,0.870
 2026-09-22,Bourgogne-Franche-Comté,gpl,1.059
 2026-09-22,Bourgogne-Franche-Comté,e10,2.183
-2026-09-22,Bourgogne-Franche-Comté,sp98,2.295
+2026-09-22,Bourgogne-Franche-Comté,sp98,2.293
 2026-09-22,Bretagne,gazole,2.399
 2026-09-22,Bretagne,sp95,2.219
 2026-09-22,Bretagne,e85,0.859
@@ -47090,7 +47090,7 @@ date,region,carburant,prix_median
 2026-09-26,Auvergne-Rhône-Alpes,gpl,1.039
 2026-09-26,Auvergne-Rhône-Alpes,e10,2.174
 2026-09-26,Auvergne-Rhône-Alpes,sp98,2.286
-2026-09-26,Bourgogne-Franche-Comté,gazole,2.426
+2026-09-26,Bourgogne-Franche-Comté,gazole,2.425
 2026-09-26,Bourgogne-Franche-Comté,sp95,2.269
 2026-09-26,Bourgogne-Franche-Comté,e85,0.882
 2026-09-26,Bourgogne-Franche-Comté,gpl,1.059
@@ -47240,7 +47240,7 @@ date,region,carburant,prix_median
 2026-09-28,Auvergne-Rhône-Alpes,gpl,1.039
 2026-09-28,Auvergne-Rhône-Alpes,e10,2.189
 2026-09-28,Auvergne-Rhône-Alpes,sp98,2.295
-2026-09-28,Bourgogne-Franche-Comté,gazole,2.422
+2026-09-28,Bourgogne-Franche-Comté,gazole,2.420
 2026-09-28,Bourgogne-Franche-Comté,sp95,2.269
 2026-09-28,Bourgogne-Franche-Comté,e85,0.879
 2026-09-28,Bourgogne-Franche-Comté,gpl,1.072
@@ -47618,7 +47618,7 @@ date,region,carburant,prix_median
 2026-10-03,Bourgogne-Franche-Comté,e85,0.869
 2026-10-03,Bourgogne-Franche-Comté,gpl,1.073
 2026-10-03,Bourgogne-Franche-Comté,e10,2.189
-2026-10-03,Bourgogne-Franche-Comté,sp98,2.292
+2026-10-03,Bourgogne-Franche-Comté,sp98,2.291
 2026-10-03,Bretagne,gazole,2.344
 2026-10-03,Bretagne,sp95,2.189
 2026-10-03,Bretagne,e85,0.869
@@ -47692,7 +47692,7 @@ date,region,carburant,prix_median
 2026-10-04,Bourgogne-Franche-Comté,e85,0.869
 2026-10-04,Bourgogne-Franche-Comté,gpl,1.073
 2026-10-04,Bourgogne-Franche-Comté,e10,2.189
-2026-10-04,Bourgogne-Franche-Comté,sp98,2.294
+2026-10-04,Bourgogne-Franche-Comté,sp98,2.292
 2026-10-04,Bretagne,gazole,2.344
 2026-10-04,Bretagne,sp95,2.189
 2026-10-04,Bretagne,e85,0.869
@@ -47913,7 +47913,7 @@ date,region,carburant,prix_median
 2026-10-07,Bourgogne-Franche-Comté,sp95,2.249
 2026-10-07,Bourgogne-Franche-Comté,e85,0.892
 2026-10-07,Bourgogne-Franche-Comté,gpl,1.073
-2026-10-07,Bourgogne-Franche-Comté,e10,2.187
+2026-10-07,Bourgogne-Franche-Comté,e10,2.186
 2026-10-07,Bourgogne-Franche-Comté,sp98,2.295
 2026-10-07,Bretagne,gazole,2.319
 2026-10-07,Bretagne,sp95,2.188
@@ -47984,7 +47984,7 @@ date,region,carburant,prix_median
 2026-10-08,Auvergne-Rhône-Alpes,gpl,1.065
 2026-10-08,Auvergne-Rhône-Alpes,e10,2.173
 2026-10-08,Auvergne-Rhône-Alpes,sp98,2.289
-2026-10-08,Bourgogne-Franche-Comté,gazole,2.375
+2026-10-08,Bourgogne-Franche-Comté,gazole,2.374
 2026-10-08,Bourgogne-Franche-Comté,sp95,2.269
 2026-10-08,Bourgogne-Franche-Comté,e85,0.899
 2026-10-08,Bourgogne-Franche-Comté,gpl,1.078
@@ -48063,8 +48063,8 @@ date,region,carburant,prix_median
 2026-10-09,Bourgogne-Franche-Comté,sp95,2.275
 2026-10-09,Bourgogne-Franche-Comté,e85,0.899
 2026-10-09,Bourgogne-Franche-Comté,gpl,1.078
-2026-10-09,Bourgogne-Franche-Comté,e10,2.182
-2026-10-09,Bourgogne-Franche-Comté,sp98,2.304
+2026-10-09,Bourgogne-Franche-Comté,e10,2.181
+2026-10-09,Bourgogne-Franche-Comté,sp98,2.299
 2026-10-09,Bretagne,gazole,2.299
 2026-10-09,Bretagne,sp95,2.189
 2026-10-09,Bretagne,e85,0.869
@@ -48209,11 +48209,11 @@ date,region,carburant,prix_median
 2026-10-11,Auvergne-Rhône-Alpes,gpl,1.079
 2026-10-11,Auvergne-Rhône-Alpes,e10,2.169
 2026-10-11,Auvergne-Rhône-Alpes,sp98,2.289
-2026-10-11,Bourgogne-Franche-Comté,gazole,2.369
+2026-10-11,Bourgogne-Franche-Comté,gazole,2.368
 2026-10-11,Bourgogne-Franche-Comté,sp95,2.275
 2026-10-11,Bourgogne-Franche-Comté,e85,0.900
 2026-10-11,Bourgogne-Franche-Comté,gpl,1.078
-2026-10-11,Bourgogne-Franche-Comté,e10,2.188
+2026-10-11,Bourgogne-Franche-Comté,e10,2.183
 2026-10-11,Bourgogne-Franche-Comté,sp98,2.299
 2026-10-11,Bretagne,gazole,2.299
 2026-10-11,Bretagne,sp95,2.198
@@ -48364,7 +48364,7 @@ date,region,carburant,prix_median
 2026-10-13,Bourgogne-Franche-Comté,e85,0.900
 2026-10-13,Bourgogne-Franche-Comté,gpl,1.079
 2026-10-13,Bourgogne-Franche-Comté,e10,2.189
-2026-10-13,Bourgogne-Franche-Comté,sp98,2.310
+2026-10-13,Bourgogne-Franche-Comté,sp98,2.309
 2026-10-13,Bretagne,gazole,2.326
 2026-10-13,Bretagne,sp95,2.202
 2026-10-13,Bretagne,e85,0.869
@@ -48438,7 +48438,7 @@ date,region,carburant,prix_median
 2026-10-14,Bourgogne-Franche-Comté,sp95,2.279
 2026-10-14,Bourgogne-Franche-Comté,e85,0.899
 2026-10-14,Bourgogne-Franche-Comté,gpl,1.079
-2026-10-14,Bourgogne-Franche-Comté,e10,2.192
+2026-10-14,Bourgogne-Franche-Comté,e10,2.190
 2026-10-14,Bourgogne-Franche-Comté,sp98,2.319
 2026-10-14,Bretagne,gazole,2.329
 2026-10-14,Bretagne,sp95,2.215
@@ -48882,7 +48882,7 @@ date,region,carburant,prix_median
 2026-10-20,Bourgogne-Franche-Comté,sp95,2.235
 2026-10-20,Bourgogne-Franche-Comté,e85,0.879
 2026-10-20,Bourgogne-Franche-Comté,gpl,1.079
-2026-10-20,Bourgogne-Franche-Comté,e10,2.162
+2026-10-20,Bourgogne-Franche-Comté,e10,2.161
 2026-10-20,Bourgogne-Franche-Comté,sp98,2.281
 2026-10-20,Bretagne,gazole,2.339
 2026-10-20,Bretagne,sp95,2.202
@@ -53127,13 +53127,13 @@ date,region,carburant,prix_median
 2026-12-16,Bourgogne-Franche-Comté,e85,0.859
 2026-12-16,Bourgogne-Franche-Comté,gpl,1.099
 2026-12-16,Bourgogne-Franche-Comté,e10,1.899
-2026-12-16,Bourgogne-Franche-Comté,sp98,2.008
+2026-12-16,Bourgogne-Franche-Comté,sp98,2.005
 2026-12-16,Bretagne,gazole,1.869
 2026-12-16,Bretagne,sp95,1.912
 2026-12-16,Bretagne,e85,0.849
 2026-12-16,Bretagne,gpl,1.025
 2026-12-16,Bretagne,e10,1.835
-2026-12-16,Bretagne,sp98,1.948
+2026-12-16,Bretagne,sp98,1.946
 2026-12-16,"Centre-Val de Loire",gazole,1.915
 2026-12-16,"Centre-Val de Loire",sp95,1.949
 2026-12-16,"Centre-Val de Loire",e85,0.864
@@ -53154,7 +53154,7 @@ date,region,carburant,prix_median
 2026-12-16,Hauts-de-France,e85,0.858
 2026-12-16,Hauts-de-France,gpl,1.076
 2026-12-16,Hauts-de-France,e10,1.858
-2026-12-16,Hauts-de-France,sp98,1.962
+2026-12-16,Hauts-de-France,sp98,1.960
 2026-12-16,Île-de-France,gazole,1.988
 2026-12-16,Île-de-France,sp95,1.929
 2026-12-16,Île-de-France,e85,0.912
@@ -53191,3 +53191,78 @@ date,region,carburant,prix_median
 2026-12-16,"Provence-Alpes-Côte d'Azur",gpl,1.089
 2026-12-16,"Provence-Alpes-Côte d'Azur",e10,1.899
 2026-12-16,"Provence-Alpes-Côte d'Azur",sp98,1.990
+2026-12-17,Auvergne-Rhône-Alpes,gazole,1.940
+2026-12-17,Auvergne-Rhône-Alpes,sp95,1.979
+2026-12-17,Auvergne-Rhône-Alpes,e85,0.859
+2026-12-17,Auvergne-Rhône-Alpes,gpl,1.098
+2026-12-17,Auvergne-Rhône-Alpes,e10,1.899
+2026-12-17,Auvergne-Rhône-Alpes,sp98,1.999
+2026-12-17,Bourgogne-Franche-Comté,gazole,1.955
+2026-12-17,Bourgogne-Franche-Comté,sp95,1.990
+2026-12-17,Bourgogne-Franche-Comté,e85,0.858
+2026-12-17,Bourgogne-Franche-Comté,gpl,1.099
+2026-12-17,Bourgogne-Franche-Comté,e10,1.899
+2026-12-17,Bourgogne-Franche-Comté,sp98,1.999
+2026-12-17,Bretagne,gazole,1.859
+2026-12-17,Bretagne,sp95,1.909
+2026-12-17,Bretagne,e85,0.839
+2026-12-17,Bretagne,gpl,1.025
+2026-12-17,Bretagne,e10,1.829
+2026-12-17,Bretagne,sp98,1.939
+2026-12-17,"Centre-Val de Loire",gazole,1.905
+2026-12-17,"Centre-Val de Loire",sp95,1.940
+2026-12-17,"Centre-Val de Loire",e85,0.860
+2026-12-17,"Centre-Val de Loire",gpl,1.049
+2026-12-17,"Centre-Val de Loire",e10,1.875
+2026-12-17,"Centre-Val de Loire",sp98,1.979
+2026-12-17,Corse,gazole,1.990
+2026-12-17,Corse,sp95,1.980
+2026-12-17,Corse,gpl,1.380
+2026-12-17,"Grand Est",gazole,1.956
+2026-12-17,"Grand Est",sp95,1.965
+2026-12-17,"Grand Est",e85,0.875
+2026-12-17,"Grand Est",gpl,1.049
+2026-12-17,"Grand Est",e10,1.887
+2026-12-17,"Grand Est",sp98,1.990
+2026-12-17,Hauts-de-France,gazole,1.912
+2026-12-17,Hauts-de-France,sp95,1.929
+2026-12-17,Hauts-de-France,e85,0.858
+2026-12-17,Hauts-de-France,gpl,1.076
+2026-12-17,Hauts-de-France,e10,1.849
+2026-12-17,Hauts-de-France,sp98,1.958
+2026-12-17,Île-de-France,gazole,1.986
+2026-12-17,Île-de-France,sp95,1.923
+2026-12-17,Île-de-France,e85,0.912
+2026-12-17,Île-de-France,gpl,1.094
+2026-12-17,Île-de-France,e10,1.879
+2026-12-17,Île-de-France,sp98,1.986
+2026-12-17,Normandie,gazole,1.899
+2026-12-17,Normandie,sp95,1.934
+2026-12-17,Normandie,e85,0.858
+2026-12-17,Normandie,gpl,1.049
+2026-12-17,Normandie,e10,1.859
+2026-12-17,Normandie,sp98,1.969
+2026-12-17,Nouvelle-Aquitaine,gazole,1.899
+2026-12-17,Nouvelle-Aquitaine,sp95,1.938
+2026-12-17,Nouvelle-Aquitaine,e85,0.839
+2026-12-17,Nouvelle-Aquitaine,gpl,1.079
+2026-12-17,Nouvelle-Aquitaine,e10,1.849
+2026-12-17,Nouvelle-Aquitaine,sp98,1.969
+2026-12-17,Occitanie,gazole,1.929
+2026-12-17,Occitanie,sp95,1.968
+2026-12-17,Occitanie,e85,0.858
+2026-12-17,Occitanie,gpl,1.095
+2026-12-17,Occitanie,e10,1.895
+2026-12-17,Occitanie,sp98,1.990
+2026-12-17,"Pays de la Loire",gazole,1.879
+2026-12-17,"Pays de la Loire",sp95,1.939
+2026-12-17,"Pays de la Loire",e85,0.839
+2026-12-17,"Pays de la Loire",gpl,1.054
+2026-12-17,"Pays de la Loire",e10,1.838
+2026-12-17,"Pays de la Loire",sp98,1.956
+2026-12-17,"Provence-Alpes-Côte d'Azur",gazole,1.949
+2026-12-17,"Provence-Alpes-Côte d'Azur",sp95,1.979
+2026-12-17,"Provence-Alpes-Côte d'Azur",e85,0.886
+2026-12-17,"Provence-Alpes-Côte d'Azur",gpl,1.079
+2026-12-17,"Provence-Alpes-Côte d'Azur",e10,1.899
+2026-12-17,"Provence-Alpes-Côte d'Azur",sp98,1.990
