@@ -40,7 +40,7 @@ date,region,carburant,prix_median
 2025-01-01,Île-de-France,e85,0.834
 2025-01-01,Île-de-France,gpl,1.009
 2025-01-01,Île-de-France,e10,1.772
-2025-01-01,Île-de-France,sp98,1.882
+2025-01-01,Île-de-France,sp98,1.884
 2025-01-01,Normandie,gazole,1.639
 2025-01-01,Normandie,sp95,1.745
 2025-01-01,Normandie,e85,0.769
@@ -484,7 +484,7 @@ date,region,carburant,prix_median
 2025-01-07,Île-de-France,e85,0.836
 2025-01-07,Île-de-France,gpl,0.999
 2025-01-07,Île-de-France,e10,1.793
-2025-01-07,Île-de-France,sp98,1.892
+2025-01-07,Île-de-France,sp98,1.893
 2025-01-07,Normandie,gazole,1.665
 2025-01-07,Normandie,sp95,1.779
 2025-01-07,Normandie,e85,0.769
@@ -628,7 +628,7 @@ date,region,carburant,prix_median
 2025-01-09,Hauts-de-France,gpl,0.989
 2025-01-09,Hauts-de-France,e10,1.724
 2025-01-09,Hauts-de-France,sp98,1.823
-2025-01-09,Île-de-France,gazole,1.730
+2025-01-09,Île-de-France,gazole,1.731
 2025-01-09,Île-de-France,sp95,1.799
 2025-01-09,Île-de-France,e85,0.829
 2025-01-09,Île-de-France,gpl,0.999
@@ -705,7 +705,7 @@ date,region,carburant,prix_median
 2025-01-10,Hauts-de-France,sp98,1.821
 2025-01-10,Île-de-France,gazole,1.729
 2025-01-10,Île-de-France,sp95,1.799
-2025-01-10,Île-de-France,e85,0.823
+2025-01-10,Île-de-France,e85,0.825
 2025-01-10,Île-de-France,gpl,1.004
 2025-01-10,Île-de-France,e10,1.789
 2025-01-10,Île-de-France,sp98,1.889
@@ -1304,7 +1304,7 @@ date,region,carburant,prix_median
 2025-01-18,Hauts-de-France,sp98,1.845
 2025-01-18,Île-de-France,gazole,1.783
 2025-01-18,Île-de-France,sp95,1.825
-2025-01-18,Île-de-France,e85,0.821
+2025-01-18,Île-de-France,e85,0.822
 2025-01-18,Île-de-France,gpl,0.999
 2025-01-18,Île-de-France,e10,1.814
 2025-01-18,Île-de-France,sp98,1.922
@@ -1379,7 +1379,7 @@ date,region,carburant,prix_median
 2025-01-19,Hauts-de-France,sp98,1.845
 2025-01-19,Île-de-France,gazole,1.783
 2025-01-19,Île-de-France,sp95,1.825
-2025-01-19,Île-de-France,e85,0.821
+2025-01-19,Île-de-France,e85,0.822
 2025-01-19,Île-de-France,gpl,0.999
 2025-01-19,Île-de-France,e10,1.814
 2025-01-19,Île-de-France,sp98,1.922
@@ -1529,7 +1529,7 @@ date,region,carburant,prix_median
 2025-01-21,Hauts-de-France,sp98,1.847
 2025-01-21,Île-de-France,gazole,1.788
 2025-01-21,Île-de-France,sp95,1.828
-2025-01-21,Île-de-France,e85,0.821
+2025-01-21,Île-de-France,e85,0.822
 2025-01-21,Île-de-France,gpl,0.999
 2025-01-21,Île-de-France,e10,1.818
 2025-01-21,Île-de-France,sp98,1.924
@@ -1681,7 +1681,7 @@ date,region,carburant,prix_median
 2025-01-23,Île-de-France,sp95,1.829
 2025-01-23,Île-de-France,e85,0.819
 2025-01-23,Île-de-France,gpl,0.999
-2025-01-23,Île-de-France,e10,1.814
+2025-01-23,Île-de-France,e10,1.818
 2025-01-23,Île-de-France,sp98,1.924
 2025-01-23,Normandie,gazole,1.719
 2025-01-23,Normandie,sp95,1.799
@@ -1755,7 +1755,7 @@ date,region,carburant,prix_median
 2025-01-24,Île-de-France,sp95,1.824
 2025-01-24,Île-de-France,e85,0.821
 2025-01-24,Île-de-France,gpl,0.999
-2025-01-24,Île-de-France,e10,1.812
+2025-01-24,Île-de-France,e10,1.813
 2025-01-24,Île-de-France,sp98,1.925
 2025-01-24,Normandie,gazole,1.714
 2025-01-24,Normandie,sp95,1.799
@@ -2052,7 +2052,7 @@ date,region,carburant,prix_median
 2025-01-28,Île-de-France,e85,0.821
 2025-01-28,Île-de-France,gpl,0.999
 2025-01-28,Île-de-France,e10,1.803
-2025-01-28,Île-de-France,sp98,1.913
+2025-01-28,Île-de-France,sp98,1.914
 2025-01-28,Normandie,gazole,1.696
 2025-01-28,Normandie,sp95,1.798
 2025-01-28,Normandie,e85,0.765
@@ -2271,7 +2271,7 @@ date,region,carburant,prix_median
 2025-01-31,Hauts-de-France,sp98,1.829
 2025-01-31,Île-de-France,gazole,1.744
 2025-01-31,Île-de-France,sp95,1.815
-2025-01-31,Île-de-France,e85,0.821
+2025-01-31,Île-de-France,e85,0.822
 2025-01-31,Île-de-France,gpl,0.999
 2025-01-31,Île-de-France,e10,1.792
 2025-01-31,Île-de-France,sp98,1.899
@@ -2346,7 +2346,7 @@ date,region,carburant,prix_median
 2025-02-01,Hauts-de-France,sp98,1.829
 2025-02-01,Île-de-France,gazole,1.742
 2025-02-01,Île-de-France,sp95,1.815
-2025-02-01,Île-de-France,e85,0.820
+2025-02-01,Île-de-France,e85,0.821
 2025-02-01,Île-de-France,gpl,0.999
 2025-02-01,Île-de-France,e10,1.792
 2025-02-01,Île-de-France,sp98,1.899
@@ -2421,7 +2421,7 @@ date,region,carburant,prix_median
 2025-02-02,Hauts-de-France,sp98,1.830
 2025-02-02,Île-de-France,gazole,1.742
 2025-02-02,Île-de-France,sp95,1.815
-2025-02-02,Île-de-France,e85,0.820
+2025-02-02,Île-de-France,e85,0.821
 2025-02-02,Île-de-France,gpl,0.999
 2025-02-02,Île-de-France,e10,1.792
 2025-02-02,Île-de-France,sp98,1.899
@@ -2649,7 +2649,7 @@ date,region,carburant,prix_median
 2025-02-05,Île-de-France,e85,0.820
 2025-02-05,Île-de-France,gpl,0.999
 2025-02-05,Île-de-France,e10,1.799
-2025-02-05,Île-de-France,sp98,1.907
+2025-02-05,Île-de-France,sp98,1.908
 2025-02-05,Normandie,gazole,1.680
 2025-02-05,Normandie,sp95,1.789
 2025-02-05,Normandie,e85,0.769
@@ -3241,7 +3241,7 @@ date,region,carburant,prix_median
 2025-02-13,Île-de-France,e85,0.819
 2025-02-13,Île-de-France,gpl,0.999
 2025-02-13,Île-de-France,e10,1.809
-2025-02-13,Île-de-France,sp98,1.915
+2025-02-13,Île-de-France,sp98,1.916
 2025-02-13,Normandie,gazole,1.685
 2025-02-13,Normandie,sp95,1.793
 2025-02-13,Normandie,e85,0.769
@@ -3315,7 +3315,7 @@ date,region,carburant,prix_median
 2025-02-14,Île-de-France,e85,0.819
 2025-02-14,Île-de-France,gpl,1.004
 2025-02-14,Île-de-France,e10,1.802
-2025-02-14,Île-de-France,sp98,1.909
+2025-02-14,Île-de-France,sp98,1.910
 2025-02-14,Normandie,gazole,1.686
 2025-02-14,Normandie,sp95,1.789
 2025-02-14,Normandie,e85,0.769
@@ -3388,8 +3388,8 @@ date,region,carburant,prix_median
 2025-02-15,Île-de-France,sp95,1.819
 2025-02-15,Île-de-France,e85,0.819
 2025-02-15,Île-de-France,gpl,1.004
-2025-02-15,Île-de-France,e10,1.799
-2025-02-15,Île-de-France,sp98,1.908
+2025-02-15,Île-de-France,e10,1.800
+2025-02-15,Île-de-France,sp98,1.909
 2025-02-15,Normandie,gazole,1.686
 2025-02-15,Normandie,sp95,1.789
 2025-02-15,Normandie,e85,0.769
@@ -6805,9 +6805,9 @@ date,region,carburant,prix_median
 2025-04-02,Hauts-de-France,sp98,1.799
 2025-04-02,Île-de-France,gazole,1.679
 2025-04-02,Île-de-France,sp95,1.785
-2025-04-02,Île-de-France,e85,0.788
+2025-04-02,Île-de-France,e85,0.789
 2025-04-02,Île-de-France,gpl,0.999
-2025-04-02,Île-de-France,e10,1.766
+2025-04-02,Île-de-France,e10,1.767
 2025-04-02,Île-de-France,sp98,1.861
 2025-04-02,Normandie,gazole,1.616
 2025-04-02,Normandie,sp95,1.749
@@ -6881,7 +6881,7 @@ date,region,carburant,prix_median
 2025-04-03,Île-de-France,sp95,1.789
 2025-04-03,Île-de-France,e85,0.789
 2025-04-03,Île-de-France,gpl,0.999
-2025-04-03,Île-de-France,e10,1.769
+2025-04-03,Île-de-France,e10,1.770
 2025-04-03,Île-de-France,sp98,1.863
 2025-04-03,Normandie,gazole,1.616
 2025-04-03,Normandie,sp95,1.759
@@ -7101,7 +7101,7 @@ date,region,carburant,prix_median
 2025-04-06,Hauts-de-France,sp98,1.799
 2025-04-06,Île-de-France,gazole,1.659
 2025-04-06,Île-de-France,sp95,1.781
-2025-04-06,Île-de-France,e85,0.786
+2025-04-06,Île-de-France,e85,0.789
 2025-04-06,Île-de-France,gpl,0.999
 2025-04-06,Île-de-France,e10,1.756
 2025-04-06,Île-de-France,sp98,1.848
@@ -7175,7 +7175,7 @@ date,region,carburant,prix_median
 2025-04-07,Hauts-de-France,sp98,1.795
 2025-04-07,Île-de-France,gazole,1.649
 2025-04-07,Île-de-France,sp95,1.773
-2025-04-07,Île-de-France,e85,0.785
+2025-04-07,Île-de-France,e85,0.786
 2025-04-07,Île-de-France,gpl,0.999
 2025-04-07,Île-de-France,e10,1.751
 2025-04-07,Île-de-France,sp98,1.845
@@ -7323,7 +7323,7 @@ date,region,carburant,prix_median
 2025-04-09,Hauts-de-France,sp98,1.775
 2025-04-09,Île-de-France,gazole,1.634
 2025-04-09,Île-de-France,sp95,1.745
-2025-04-09,Île-de-France,e85,0.779
+2025-04-09,Île-de-France,e85,0.781
 2025-04-09,Île-de-France,gpl,0.999
 2025-04-09,Île-de-France,e10,1.734
 2025-04-09,Île-de-France,sp98,1.829
@@ -7397,7 +7397,7 @@ date,region,carburant,prix_median
 2025-04-10,Hauts-de-France,sp98,1.768
 2025-04-10,Île-de-France,gazole,1.616
 2025-04-10,Île-de-France,sp95,1.739
-2025-04-10,Île-de-France,e85,0.776
+2025-04-10,Île-de-France,e85,0.777
 2025-04-10,Île-de-France,gpl,0.999
 2025-04-10,Île-de-France,e10,1.719
 2025-04-10,Île-de-France,sp98,1.815
@@ -7473,7 +7473,7 @@ date,region,carburant,prix_median
 2025-04-11,Île-de-France,sp95,1.720
 2025-04-11,Île-de-France,e85,0.776
 2025-04-11,Île-de-France,gpl,0.999
-2025-04-11,Île-de-France,e10,1.709
+2025-04-11,Île-de-France,e10,1.710
 2025-04-11,Île-de-France,sp98,1.809
 2025-04-11,Normandie,gazole,1.549
 2025-04-11,Normandie,sp95,1.709
@@ -7694,7 +7694,7 @@ date,region,carburant,prix_median
 2025-04-14,Hauts-de-France,sp98,1.749
 2025-04-14,Île-de-France,gazole,1.601
 2025-04-14,Île-de-France,sp95,1.719
-2025-04-14,Île-de-France,e85,0.771
+2025-04-14,Île-de-France,e85,0.772
 2025-04-14,Île-de-France,gpl,0.999
 2025-04-14,Île-de-France,e10,1.704
 2025-04-14,Île-de-France,sp98,1.799
@@ -7769,7 +7769,7 @@ date,region,carburant,prix_median
 2025-04-15,Hauts-de-France,sp98,1.742
 2025-04-15,Île-de-France,gazole,1.599
 2025-04-15,Île-de-France,sp95,1.709
-2025-04-15,Île-de-France,e85,0.771
+2025-04-15,Île-de-France,e85,0.772
 2025-04-15,Île-de-France,gpl,0.999
 2025-04-15,Île-de-France,e10,1.699
 2025-04-15,Île-de-France,sp98,1.793
@@ -8592,7 +8592,7 @@ date,region,carburant,prix_median
 2025-04-26,Île-de-France,sp95,1.713
 2025-04-26,Île-de-France,e85,0.769
 2025-04-26,Île-de-France,gpl,0.999
-2025-04-26,Île-de-France,e10,1.701
+2025-04-26,Île-de-France,e10,1.702
 2025-04-26,Île-de-France,sp98,1.786
 2025-04-26,Normandie,gazole,1.529
 2025-04-26,Normandie,sp95,1.684
@@ -8666,7 +8666,7 @@ date,region,carburant,prix_median
 2025-04-27,Île-de-France,sp95,1.713
 2025-04-27,Île-de-France,e85,0.769
 2025-04-27,Île-de-France,gpl,0.999
-2025-04-27,Île-de-France,e10,1.702
+2025-04-27,Île-de-France,e10,1.703
 2025-04-27,Île-de-France,sp98,1.786
 2025-04-27,Normandie,gazole,1.529
 2025-04-27,Normandie,sp95,1.680
@@ -8741,7 +8741,7 @@ date,region,carburant,prix_median
 2025-04-28,Île-de-France,e85,0.769
 2025-04-28,Île-de-France,gpl,0.999
 2025-04-28,Île-de-France,e10,1.700
-2025-04-28,Île-de-France,sp98,1.784
+2025-04-28,Île-de-France,sp98,1.785
 2025-04-28,Normandie,gazole,1.529
 2025-04-28,Normandie,sp95,1.685
 2025-04-28,Normandie,e85,0.712
@@ -8813,7 +8813,7 @@ date,region,carburant,prix_median
 2025-04-29,Hauts-de-France,sp98,1.735
 2025-04-29,Île-de-France,gazole,1.599
 2025-04-29,Île-de-France,sp95,1.719
-2025-04-29,Île-de-France,e85,0.769
+2025-04-29,Île-de-France,e85,0.772
 2025-04-29,Île-de-France,gpl,0.999
 2025-04-29,Île-de-France,e10,1.704
 2025-04-29,Île-de-France,sp98,1.787
@@ -8891,7 +8891,7 @@ date,region,carburant,prix_median
 2025-04-30,Île-de-France,e85,0.772
 2025-04-30,Île-de-France,gpl,0.999
 2025-04-30,Île-de-France,e10,1.701
-2025-04-30,Île-de-France,sp98,1.788
+2025-04-30,Île-de-France,sp98,1.789
 2025-04-30,Normandie,gazole,1.529
 2025-04-30,Normandie,sp95,1.689
 2025-04-30,Normandie,e85,0.712
@@ -8961,9 +8961,9 @@ date,region,carburant,prix_median
 2025-05-01,Hauts-de-France,gpl,0.965
 2025-05-01,Hauts-de-France,e10,1.636
 2025-05-01,Hauts-de-France,sp98,1.734
-2025-05-01,Île-de-France,gazole,1.596
+2025-05-01,Île-de-France,gazole,1.597
 2025-05-01,Île-de-France,sp95,1.713
-2025-05-01,Île-de-France,e85,0.772
+2025-05-01,Île-de-France,e85,0.774
 2025-05-01,Île-de-France,gpl,0.999
 2025-05-01,Île-de-France,e10,1.703
 2025-05-01,Île-de-France,sp98,1.789
@@ -9035,7 +9035,7 @@ date,region,carburant,prix_median
 2025-05-02,Hauts-de-France,gpl,0.964
 2025-05-02,Hauts-de-France,e10,1.630
 2025-05-02,Hauts-de-France,sp98,1.729
-2025-05-02,Île-de-France,gazole,1.595
+2025-05-02,Île-de-France,gazole,1.596
 2025-05-02,Île-de-France,sp95,1.710
 2025-05-02,Île-de-France,e85,0.774
 2025-05-02,Île-de-France,gpl,0.996
@@ -9109,7 +9109,7 @@ date,region,carburant,prix_median
 2025-05-03,Hauts-de-France,gpl,0.964
 2025-05-03,Hauts-de-France,e10,1.629
 2025-05-03,Hauts-de-France,sp98,1.725
-2025-05-03,Île-de-France,gazole,1.592
+2025-05-03,Île-de-France,gazole,1.593
 2025-05-03,Île-de-France,sp95,1.710
 2025-05-03,Île-de-France,e85,0.774
 2025-05-03,Île-de-France,gpl,0.999
@@ -9331,9 +9331,9 @@ date,region,carburant,prix_median
 2025-05-06,Hauts-de-France,gpl,0.966
 2025-05-06,Hauts-de-France,e10,1.621
 2025-05-06,Hauts-de-France,sp98,1.719
-2025-05-06,Île-de-France,gazole,1.585
+2025-05-06,Île-de-France,gazole,1.586
 2025-05-06,Île-de-France,sp95,1.699
-2025-05-06,Île-de-France,e85,0.769
+2025-05-06,Île-de-France,e85,0.772
 2025-05-06,Île-de-France,gpl,0.996
 2025-05-06,Île-de-France,e10,1.689
 2025-05-06,Île-de-France,sp98,1.773
@@ -9410,7 +9410,7 @@ date,region,carburant,prix_median
 2025-05-07,Île-de-France,e85,0.769
 2025-05-07,Île-de-France,gpl,0.997
 2025-05-07,Île-de-France,e10,1.679
-2025-05-07,Île-de-France,sp98,1.766
+2025-05-07,Île-de-France,sp98,1.767
 2025-05-07,Normandie,gazole,1.509
 2025-05-07,Normandie,sp95,1.665
 2025-05-07,Normandie,e85,0.711
@@ -9849,7 +9849,7 @@ date,region,carburant,prix_median
 2025-05-13,Hauts-de-France,gpl,0.960
 2025-05-13,Hauts-de-France,e10,1.629
 2025-05-13,Hauts-de-France,sp98,1.725
-2025-05-13,Île-de-France,gazole,1.578
+2025-05-13,Île-de-France,gazole,1.579
 2025-05-13,Île-de-France,sp95,1.709
 2025-05-13,Île-de-France,e85,0.769
 2025-05-13,Île-de-France,gpl,0.989
@@ -10001,7 +10001,7 @@ date,region,carburant,prix_median
 2025-05-15,Île-de-France,sp95,1.719
 2025-05-15,Île-de-France,e85,0.769
 2025-05-15,Île-de-France,gpl,0.989
-2025-05-15,Île-de-France,e10,1.708
+2025-05-15,Île-de-France,e10,1.709
 2025-05-15,Île-de-France,sp98,1.790
 2025-05-15,Normandie,gazole,1.529
 2025-05-15,Normandie,sp95,1.689
@@ -10147,7 +10147,7 @@ date,region,carburant,prix_median
 2025-05-17,Hauts-de-France,sp98,1.739
 2025-05-17,Île-de-France,gazole,1.599
 2025-05-17,Île-de-France,sp95,1.729
-2025-05-17,Île-de-France,e85,0.771
+2025-05-17,Île-de-France,e85,0.772
 2025-05-17,Île-de-France,gpl,0.989
 2025-05-17,Île-de-France,e10,1.709
 2025-05-17,Île-de-France,sp98,1.792
@@ -10221,7 +10221,7 @@ date,region,carburant,prix_median
 2025-05-18,Hauts-de-France,sp98,1.739
 2025-05-18,Île-de-France,gazole,1.599
 2025-05-18,Île-de-France,sp95,1.728
-2025-05-18,Île-de-France,e85,0.771
+2025-05-18,Île-de-France,e85,0.772
 2025-05-18,Île-de-France,gpl,0.989
 2025-05-18,Île-de-France,e10,1.709
 2025-05-18,Île-de-France,sp98,1.792
@@ -10443,10 +10443,10 @@ date,region,carburant,prix_median
 2025-05-21,Hauts-de-France,sp98,1.739
 2025-05-21,Île-de-France,gazole,1.599
 2025-05-21,Île-de-France,sp95,1.725
-2025-05-21,Île-de-France,e85,0.773
+2025-05-21,Île-de-France,e85,0.774
 2025-05-21,Île-de-France,gpl,0.989
 2025-05-21,Île-de-France,e10,1.709
-2025-05-21,Île-de-France,sp98,1.791
+2025-05-21,Île-de-France,sp98,1.792
 2025-05-21,Normandie,gazole,1.535
 2025-05-21,Normandie,sp95,1.697
 2025-05-21,Normandie,e85,0.714
@@ -10521,7 +10521,7 @@ date,region,carburant,prix_median
 2025-05-22,Île-de-France,e85,0.773
 2025-05-22,Île-de-France,gpl,0.989
 2025-05-22,Île-de-France,e10,1.709
-2025-05-22,Île-de-France,sp98,1.790
+2025-05-22,Île-de-France,sp98,1.792
 2025-05-22,Normandie,gazole,1.535
 2025-05-22,Normandie,sp95,1.694
 2025-05-22,Normandie,e85,0.715
@@ -10590,12 +10590,12 @@ date,region,carburant,prix_median
 2025-05-23,Hauts-de-France,gpl,0.959
 2025-05-23,Hauts-de-France,e10,1.639
 2025-05-23,Hauts-de-France,sp98,1.739
-2025-05-23,Île-de-France,gazole,1.597
+2025-05-23,Île-de-France,gazole,1.598
 2025-05-23,Île-de-France,sp95,1.719
 2025-05-23,Île-de-France,e85,0.772
 2025-05-23,Île-de-France,gpl,0.989
 2025-05-23,Île-de-France,e10,1.709
-2025-05-23,Île-de-France,sp98,1.792
+2025-05-23,Île-de-France,sp98,1.793
 2025-05-23,Normandie,gazole,1.529
 2025-05-23,Normandie,sp95,1.689
 2025-05-23,Normandie,e85,0.714
@@ -11184,7 +11184,7 @@ date,region,carburant,prix_median
 2025-05-31,Hauts-de-France,sp98,1.737
 2025-05-31,Île-de-France,gazole,1.589
 2025-05-31,Île-de-France,sp95,1.710
-2025-05-31,Île-de-France,e85,0.771
+2025-05-31,Île-de-France,e85,0.772
 2025-05-31,Île-de-France,gpl,0.989
 2025-05-31,Île-de-France,e10,1.704
 2025-05-31,Île-de-France,sp98,1.784
@@ -11258,7 +11258,7 @@ date,region,carburant,prix_median
 2025-06-01,Hauts-de-France,sp98,1.738
 2025-06-01,Île-de-France,gazole,1.589
 2025-06-01,Île-de-France,sp95,1.715
-2025-06-01,Île-de-France,e85,0.771
+2025-06-01,Île-de-France,e85,0.772
 2025-06-01,Île-de-France,gpl,0.989
 2025-06-01,Île-de-France,e10,1.704
 2025-06-01,Île-de-France,sp98,1.783
@@ -11480,7 +11480,7 @@ date,region,carburant,prix_median
 2025-06-04,Hauts-de-France,sp98,1.737
 2025-06-04,Île-de-France,gazole,1.589
 2025-06-04,Île-de-France,sp95,1.709
-2025-06-04,Île-de-France,e85,0.769
+2025-06-04,Île-de-France,e85,0.771
 2025-06-04,Île-de-France,gpl,0.989
 2025-06-04,Île-de-France,e10,1.705
 2025-06-04,Île-de-France,sp98,1.782
@@ -11628,7 +11628,7 @@ date,region,carburant,prix_median
 2025-06-06,Hauts-de-France,sp98,1.734
 2025-06-06,Île-de-France,gazole,1.591
 2025-06-06,Île-de-France,sp95,1.709
-2025-06-06,Île-de-France,e85,0.771
+2025-06-06,Île-de-France,e85,0.772
 2025-06-06,Île-de-France,gpl,0.989
 2025-06-06,Île-de-France,e10,1.708
 2025-06-06,Île-de-France,sp98,1.781
@@ -11700,7 +11700,7 @@ date,region,carburant,prix_median
 2025-06-07,Hauts-de-France,gpl,0.953
 2025-06-07,Hauts-de-France,e10,1.635
 2025-06-07,Hauts-de-France,sp98,1.734
-2025-06-07,Île-de-France,gazole,1.590
+2025-06-07,Île-de-France,gazole,1.591
 2025-06-07,Île-de-France,sp95,1.709
 2025-06-07,Île-de-France,e85,0.772
 2025-06-07,Île-de-France,gpl,0.989
@@ -11774,7 +11774,7 @@ date,region,carburant,prix_median
 2025-06-08,Hauts-de-France,gpl,0.953
 2025-06-08,Hauts-de-France,e10,1.635
 2025-06-08,Hauts-de-France,sp98,1.734
-2025-06-08,Île-de-France,gazole,1.590
+2025-06-08,Île-de-France,gazole,1.591
 2025-06-08,Île-de-France,sp95,1.709
 2025-06-08,Île-de-France,e85,0.772
 2025-06-08,Île-de-France,gpl,0.989
@@ -11850,7 +11850,7 @@ date,region,carburant,prix_median
 2025-06-09,Hauts-de-France,sp98,1.735
 2025-06-09,Île-de-France,gazole,1.594
 2025-06-09,Île-de-France,sp95,1.715
-2025-06-09,Île-de-France,e85,0.771
+2025-06-09,Île-de-France,e85,0.772
 2025-06-09,Île-de-France,gpl,0.989
 2025-06-09,Île-de-France,e10,1.709
 2025-06-09,Île-de-France,sp98,1.782
@@ -12001,7 +12001,7 @@ date,region,carburant,prix_median
 2025-06-11,Île-de-France,e85,0.771
 2025-06-11,Île-de-France,gpl,0.989
 2025-06-11,Île-de-France,e10,1.711
-2025-06-11,Île-de-France,sp98,1.785
+2025-06-11,Île-de-France,sp98,1.786
 2025-06-11,Normandie,gazole,1.529
 2025-06-11,Normandie,sp95,1.680
 2025-06-11,Normandie,e85,0.709
@@ -12144,7 +12144,7 @@ date,region,carburant,prix_median
 2025-06-13,Hauts-de-France,gpl,0.959
 2025-06-13,Hauts-de-France,e10,1.643
 2025-06-13,Hauts-de-France,sp98,1.740
-2025-06-13,Île-de-France,gazole,1.604
+2025-06-13,Île-de-France,gazole,1.605
 2025-06-13,Île-de-France,sp95,1.718
 2025-06-13,Île-de-France,e85,0.769
 2025-06-13,Île-de-France,gpl,0.989
@@ -12223,7 +12223,7 @@ date,region,carburant,prix_median
 2025-06-14,Île-de-France,e85,0.769
 2025-06-14,Île-de-France,gpl,0.989
 2025-06-14,Île-de-France,e10,1.722
-2025-06-14,Île-de-France,sp98,1.800
+2025-06-14,Île-de-France,sp98,1.801
 2025-06-14,Normandie,gazole,1.549
 2025-06-14,Normandie,sp95,1.689
 2025-06-14,Normandie,e85,0.711
@@ -12886,7 +12886,7 @@ date,region,carburant,prix_median
 2025-06-23,Hauts-de-France,sp98,1.775
 2025-06-23,Île-de-France,gazole,1.719
 2025-06-23,Île-de-France,sp95,1.769
-2025-06-23,Île-de-France,e85,0.773
+2025-06-23,Île-de-France,e85,0.774
 2025-06-23,Île-de-France,gpl,0.989
 2025-06-23,Île-de-France,e10,1.759
 2025-06-23,Île-de-France,sp98,1.831
@@ -13111,7 +13111,7 @@ date,region,carburant,prix_median
 2025-06-26,Hauts-de-France,sp98,1.774
 2025-06-26,Île-de-France,gazole,1.698
 2025-06-26,Île-de-France,sp95,1.760
-2025-06-26,Île-de-France,e85,0.772
+2025-06-26,Île-de-France,e85,0.774
 2025-06-26,Île-de-France,gpl,0.989
 2025-06-26,Île-de-France,e10,1.749
 2025-06-26,Île-de-France,sp98,1.819
@@ -13188,8 +13188,8 @@ date,region,carburant,prix_median
 2025-06-27,Île-de-France,sp95,1.749
 2025-06-27,Île-de-France,e85,0.772
 2025-06-27,Île-de-France,gpl,0.989
-2025-06-27,Île-de-France,e10,1.742
-2025-06-27,Île-de-France,sp98,1.816
+2025-06-27,Île-de-France,e10,1.743
+2025-06-27,Île-de-France,sp98,1.817
 2025-06-27,Normandie,gazole,1.629
 2025-06-27,Normandie,sp95,1.726
 2025-06-27,Normandie,e85,0.711
@@ -13480,9 +13480,9 @@ date,region,carburant,prix_median
 2025-07-01,Hauts-de-France,gpl,0.971
 2025-07-01,Hauts-de-France,e10,1.659
 2025-07-01,Hauts-de-France,sp98,1.751
-2025-07-01,Île-de-France,gazole,1.666
+2025-07-01,Île-de-France,gazole,1.668
 2025-07-01,Île-de-France,sp95,1.711
-2025-07-01,Île-de-France,e85,0.769
+2025-07-01,Île-de-France,e85,0.771
 2025-07-01,Île-de-France,gpl,0.989
 2025-07-01,Île-de-France,e10,1.721
 2025-07-01,Île-de-France,sp98,1.795
@@ -13854,7 +13854,7 @@ date,region,carburant,prix_median
 2025-07-06,Île-de-France,sp95,1.706
 2025-07-06,Île-de-France,e85,0.769
 2025-07-06,Île-de-France,gpl,0.989
-2025-07-06,Île-de-France,e10,1.708
+2025-07-06,Île-de-France,e10,1.709
 2025-07-06,Île-de-France,sp98,1.781
 2025-07-06,Normandie,gazole,1.586
 2025-07-06,Normandie,sp95,1.679
@@ -13924,7 +13924,7 @@ date,region,carburant,prix_median
 2025-07-07,Hauts-de-France,gpl,0.969
 2025-07-07,Hauts-de-France,e10,1.639
 2025-07-07,Hauts-de-France,sp98,1.735
-2025-07-07,Île-de-France,gazole,1.668
+2025-07-07,Île-de-France,gazole,1.669
 2025-07-07,Île-de-France,sp95,1.709
 2025-07-07,Île-de-France,e85,0.769
 2025-07-07,Île-de-France,gpl,0.989
@@ -14225,7 +14225,7 @@ date,region,carburant,prix_median
 2025-07-11,Île-de-France,e85,0.769
 2025-07-11,Île-de-France,gpl,0.989
 2025-07-11,Île-de-France,e10,1.723
-2025-07-11,Île-de-France,sp98,1.798
+2025-07-11,Île-de-France,sp98,1.799
 2025-07-11,Normandie,gazole,1.629
 2025-07-11,Normandie,sp95,1.690
 2025-07-11,Normandie,e85,0.706
@@ -14370,7 +14370,7 @@ date,region,carburant,prix_median
 2025-07-13,Hauts-de-France,sp98,1.744
 2025-07-13,Île-de-France,gazole,1.703
 2025-07-13,Île-de-France,sp95,1.724
-2025-07-13,Île-de-France,e85,0.769
+2025-07-13,Île-de-France,e85,0.771
 2025-07-13,Île-de-France,gpl,0.989
 2025-07-13,Île-de-France,e10,1.725
 2025-07-13,Île-de-France,sp98,1.800
@@ -14444,7 +14444,7 @@ date,region,carburant,prix_median
 2025-07-14,Hauts-de-France,sp98,1.746
 2025-07-14,Île-de-France,gazole,1.705
 2025-07-14,Île-de-France,sp95,1.719
-2025-07-14,Île-de-France,e85,0.769
+2025-07-14,Île-de-France,e85,0.771
 2025-07-14,Île-de-France,gpl,0.989
 2025-07-14,Île-de-France,e10,1.726
 2025-07-14,Île-de-France,sp98,1.801
@@ -14595,7 +14595,7 @@ date,region,carburant,prix_median
 2025-07-16,Île-de-France,e85,0.769
 2025-07-16,Île-de-France,gpl,0.989
 2025-07-16,Île-de-France,e10,1.720
-2025-07-16,Île-de-France,sp98,1.796
+2025-07-16,Île-de-France,sp98,1.798
 2025-07-16,Normandie,gazole,1.629
 2025-07-16,Normandie,sp95,1.690
 2025-07-16,Normandie,e85,0.709
@@ -14745,7 +14745,7 @@ date,region,carburant,prix_median
 2025-07-18,Île-de-France,e85,0.769
 2025-07-18,Île-de-France,gpl,0.989
 2025-07-18,Île-de-France,e10,1.719
-2025-07-18,Île-de-France,sp98,1.795
+2025-07-18,Île-de-France,sp98,1.796
 2025-07-18,Normandie,gazole,1.624
 2025-07-18,Normandie,sp95,1.693
 2025-07-18,Normandie,e85,0.712
@@ -14888,11 +14888,11 @@ date,region,carburant,prix_median
 2025-07-20,Hauts-de-France,gpl,0.954
 2025-07-20,Hauts-de-France,e10,1.649
 2025-07-20,Hauts-de-France,sp98,1.741
-2025-07-20,Île-de-France,gazole,1.690
+2025-07-20,Île-de-France,gazole,1.691
 2025-07-20,Île-de-France,sp95,1.714
 2025-07-20,Île-de-France,e85,0.769
 2025-07-20,Île-de-France,gpl,0.979
-2025-07-20,Île-de-France,e10,1.722
+2025-07-20,Île-de-France,e10,1.723
 2025-07-20,Île-de-France,sp98,1.798
 2025-07-20,Normandie,gazole,1.626
 2025-07-20,Normandie,sp95,1.692
@@ -14962,7 +14962,7 @@ date,region,carburant,prix_median
 2025-07-21,Hauts-de-France,gpl,0.954
 2025-07-21,Hauts-de-France,e10,1.649
 2025-07-21,Hauts-de-France,sp98,1.739
-2025-07-21,Île-de-France,gazole,1.691
+2025-07-21,Île-de-France,gazole,1.693
 2025-07-21,Île-de-France,sp95,1.719
 2025-07-21,Île-de-France,e85,0.769
 2025-07-21,Île-de-France,gpl,0.979
@@ -15184,7 +15184,7 @@ date,region,carburant,prix_median
 2025-07-24,Hauts-de-France,gpl,0.960
 2025-07-24,Hauts-de-France,e10,1.643
 2025-07-24,Hauts-de-France,sp98,1.739
-2025-07-24,Île-de-France,gazole,1.701
+2025-07-24,Île-de-France,gazole,1.702
 2025-07-24,Île-de-France,sp95,1.714
 2025-07-24,Île-de-France,e85,0.769
 2025-07-24,Île-de-France,gpl,0.979
@@ -15485,7 +15485,7 @@ date,region,carburant,prix_median
 2025-07-28,Île-de-France,e85,0.769
 2025-07-28,Île-de-France,gpl,0.979
 2025-07-28,Île-de-France,e10,1.711
-2025-07-28,Île-de-France,sp98,1.782
+2025-07-28,Île-de-France,sp98,1.783
 2025-07-28,Normandie,gazole,1.618
 2025-07-28,Normandie,sp95,1.685
 2025-07-28,Normandie,e85,0.712
@@ -15633,7 +15633,7 @@ date,region,carburant,prix_median
 2025-07-30,Île-de-France,e85,0.769
 2025-07-30,Île-de-France,gpl,0.979
 2025-07-30,Île-de-France,e10,1.719
-2025-07-30,Île-de-France,sp98,1.792
+2025-07-30,Île-de-France,sp98,1.793
 2025-07-30,Normandie,gazole,1.614
 2025-07-30,Normandie,sp95,1.679
 2025-07-30,Normandie,e85,0.711
@@ -15998,9 +15998,9 @@ date,region,carburant,prix_median
 2025-08-04,Hauts-de-France,gpl,0.969
 2025-08-04,Hauts-de-France,e10,1.653
 2025-08-04,Hauts-de-France,sp98,1.749
-2025-08-04,Île-de-France,gazole,1.691
+2025-08-04,Île-de-France,gazole,1.692
 2025-08-04,Île-de-France,sp95,1.730
-2025-08-04,Île-de-France,e85,0.762
+2025-08-04,Île-de-France,e85,0.763
 2025-08-04,Île-de-France,gpl,0.989
 2025-08-04,Île-de-France,e10,1.725
 2025-08-04,Île-de-France,sp98,1.801
@@ -16148,9 +16148,9 @@ date,region,carburant,prix_median
 2025-08-06,Hauts-de-France,sp98,1.749
 2025-08-06,Île-de-France,gazole,1.676
 2025-08-06,Île-de-France,sp95,1.728
-2025-08-06,Île-de-France,e85,0.763
+2025-08-06,Île-de-France,e85,0.764
 2025-08-06,Île-de-France,gpl,0.989
-2025-08-06,Île-de-France,e10,1.723
+2025-08-06,Île-de-France,e10,1.724
 2025-08-06,Île-de-France,sp98,1.798
 2025-08-06,Normandie,gazole,1.603
 2025-08-06,Normandie,sp95,1.699
@@ -16447,7 +16447,7 @@ date,region,carburant,prix_median
 2025-08-10,Île-de-France,e85,0.769
 2025-08-10,Île-de-France,gpl,0.989
 2025-08-10,Île-de-France,e10,1.723
-2025-08-10,Île-de-France,sp98,1.798
+2025-08-10,Île-de-France,sp98,1.799
 2025-08-10,Normandie,gazole,1.589
 2025-08-10,Normandie,sp95,1.694
 2025-08-10,Normandie,e85,0.699
@@ -16590,7 +16590,7 @@ date,region,carburant,prix_median
 2025-08-12,Hauts-de-France,gpl,0.964
 2025-08-12,Hauts-de-France,e10,1.649
 2025-08-12,Hauts-de-France,sp98,1.739
-2025-08-12,Île-de-France,gazole,1.648
+2025-08-12,Île-de-France,gazole,1.649
 2025-08-12,Île-de-France,sp95,1.722
 2025-08-12,Île-de-France,e85,0.769
 2025-08-12,Île-de-France,gpl,0.989
@@ -16886,7 +16886,7 @@ date,region,carburant,prix_median
 2025-08-16,Hauts-de-France,gpl,0.963
 2025-08-16,Hauts-de-France,e10,1.641
 2025-08-16,Hauts-de-France,sp98,1.736
-2025-08-16,Île-de-France,gazole,1.631
+2025-08-16,Île-de-France,gazole,1.632
 2025-08-16,Île-de-France,sp95,1.721
 2025-08-16,Île-de-France,e85,0.769
 2025-08-16,Île-de-France,gpl,0.989
@@ -16960,7 +16960,7 @@ date,region,carburant,prix_median
 2025-08-17,Hauts-de-France,gpl,0.963
 2025-08-17,Hauts-de-France,e10,1.641
 2025-08-17,Hauts-de-France,sp98,1.736
-2025-08-17,Île-de-France,gazole,1.631
+2025-08-17,Île-de-France,gazole,1.632
 2025-08-17,Île-de-France,sp95,1.721
 2025-08-17,Île-de-France,e85,0.769
 2025-08-17,Île-de-France,gpl,0.989
@@ -17488,7 +17488,7 @@ date,region,carburant,prix_median
 2025-08-24,Île-de-France,e85,0.769
 2025-08-24,Île-de-France,gpl,0.979
 2025-08-24,Île-de-France,e10,1.729
-2025-08-24,Île-de-France,sp98,1.799
+2025-08-24,Île-de-France,sp98,1.800
 2025-08-24,Normandie,gazole,1.561
 2025-08-24,Normandie,sp95,1.689
 2025-08-24,Normandie,e85,0.701
@@ -17711,7 +17711,7 @@ date,region,carburant,prix_median
 2025-08-27,Île-de-France,e85,0.769
 2025-08-27,Île-de-France,gpl,0.989
 2025-08-27,Île-de-France,e10,1.734
-2025-08-27,Île-de-France,sp98,1.806
+2025-08-27,Île-de-France,sp98,1.808
 2025-08-27,Normandie,gazole,1.569
 2025-08-27,Normandie,sp95,1.694
 2025-08-27,Normandie,e85,0.706
@@ -17859,7 +17859,7 @@ date,region,carburant,prix_median
 2025-08-29,Île-de-France,e85,0.769
 2025-08-29,Île-de-France,gpl,0.985
 2025-08-29,Île-de-France,e10,1.729
-2025-08-29,Île-de-France,sp98,1.803
+2025-08-29,Île-de-France,sp98,1.804
 2025-08-29,Normandie,gazole,1.566
 2025-08-29,Normandie,sp95,1.689
 2025-08-29,Normandie,e85,0.699
@@ -18002,7 +18002,7 @@ date,region,carburant,prix_median
 2025-08-31,Hauts-de-France,gpl,0.959
 2025-08-31,Hauts-de-France,e10,1.646
 2025-08-31,Hauts-de-France,sp98,1.739
-2025-08-31,Île-de-France,gazole,1.647
+2025-08-31,Île-de-France,gazole,1.648
 2025-08-31,Île-de-France,sp95,1.719
 2025-08-31,Île-de-France,e85,0.769
 2025-08-31,Île-de-France,gpl,0.985
@@ -18300,7 +18300,7 @@ date,region,carburant,prix_median
 2025-09-04,Hauts-de-France,sp98,1.741
 2025-09-04,Île-de-France,gazole,1.661
 2025-09-04,Île-de-France,sp95,1.723
-2025-09-04,Île-de-France,e85,0.766
+2025-09-04,Île-de-France,e85,0.769
 2025-09-04,Île-de-France,gpl,0.979
 2025-09-04,Île-de-France,e10,1.729
 2025-09-04,Île-de-France,sp98,1.802
@@ -18448,7 +18448,7 @@ date,region,carburant,prix_median
 2025-09-06,Hauts-de-France,sp98,1.741
 2025-09-06,Île-de-France,gazole,1.659
 2025-09-06,Île-de-France,sp95,1.722
-2025-09-06,Île-de-France,e85,0.765
+2025-09-06,Île-de-France,e85,0.766
 2025-09-06,Île-de-France,gpl,0.979
 2025-09-06,Île-de-France,e10,1.729
 2025-09-06,Île-de-France,sp98,1.799
@@ -18522,7 +18522,7 @@ date,region,carburant,prix_median
 2025-09-07,Hauts-de-France,sp98,1.742
 2025-09-07,Île-de-France,gazole,1.659
 2025-09-07,Île-de-France,sp95,1.729
-2025-09-07,Île-de-France,e85,0.765
+2025-09-07,Île-de-France,e85,0.766
 2025-09-07,Île-de-France,gpl,0.979
 2025-09-07,Île-de-France,e10,1.729
 2025-09-07,Île-de-France,sp98,1.799
@@ -18744,7 +18744,7 @@ date,region,carburant,prix_median
 2025-09-10,Hauts-de-France,sp98,1.747
 2025-09-10,Île-de-France,gazole,1.665
 2025-09-10,Île-de-France,sp95,1.729
-2025-09-10,Île-de-France,e85,0.766
+2025-09-10,Île-de-France,e85,0.768
 2025-09-10,Île-de-France,gpl,0.979
 2025-09-10,Île-de-France,e10,1.729
 2025-09-10,Île-de-France,sp98,1.799
@@ -18821,7 +18821,7 @@ date,region,carburant,prix_median
 2025-09-11,Île-de-France,e85,0.769
 2025-09-11,Île-de-France,gpl,0.979
 2025-09-11,Île-de-France,e10,1.731
-2025-09-11,Île-de-France,sp98,1.803
+2025-09-11,Île-de-France,sp98,1.804
 2025-09-11,Normandie,gazole,1.592
 2025-09-11,Normandie,sp95,1.708
 2025-09-11,Normandie,e85,0.699
@@ -19561,7 +19561,7 @@ date,region,carburant,prix_median
 2025-09-21,Île-de-France,e85,0.769
 2025-09-21,Île-de-France,gpl,0.979
 2025-09-21,Île-de-France,e10,1.739
-2025-09-21,Île-de-France,sp98,1.814
+2025-09-21,Île-de-France,sp98,1.815
 2025-09-21,Normandie,gazole,1.599
 2025-09-21,Normandie,sp95,1.714
 2025-09-21,Normandie,e85,0.709
@@ -19635,7 +19635,7 @@ date,region,carburant,prix_median
 2025-09-22,Île-de-France,e85,0.769
 2025-09-22,Île-de-France,gpl,0.979
 2025-09-22,Île-de-France,e10,1.739
-2025-09-22,Île-de-France,sp98,1.812
+2025-09-22,Île-de-France,sp98,1.814
 2025-09-22,Normandie,gazole,1.599
 2025-09-22,Normandie,sp95,1.710
 2025-09-22,Normandie,e85,0.709
@@ -20520,7 +20520,7 @@ date,region,carburant,prix_median
 2025-10-04,Hauts-de-France,sp98,1.749
 2025-10-04,Île-de-France,gazole,1.662
 2025-10-04,Île-de-France,sp95,1.739
-2025-10-04,Île-de-France,e85,0.765
+2025-10-04,Île-de-France,e85,0.768
 2025-10-04,Île-de-France,gpl,0.979
 2025-10-04,Île-de-France,e10,1.719
 2025-10-04,Île-de-France,sp98,1.799
@@ -20817,7 +20817,7 @@ date,region,carburant,prix_median
 2025-10-08,Hauts-de-France,gpl,0.953
 2025-10-08,Hauts-de-France,e10,1.649
 2025-10-08,Hauts-de-France,sp98,1.744
-2025-10-08,Île-de-France,gazole,1.656
+2025-10-08,Île-de-France,gazole,1.657
 2025-10-08,Île-de-France,sp95,1.725
 2025-10-08,Île-de-France,e85,0.759
 2025-10-08,Île-de-France,gpl,0.979
@@ -20971,8 +20971,8 @@ date,region,carburant,prix_median
 2025-10-10,Île-de-France,sp95,1.724
 2025-10-10,Île-de-France,e85,0.759
 2025-10-10,Île-de-France,gpl,0.979
-2025-10-10,Île-de-France,e10,1.720
-2025-10-10,Île-de-France,sp98,1.797
+2025-10-10,Île-de-France,e10,1.721
+2025-10-10,Île-de-France,sp98,1.798
 2025-10-10,Normandie,gazole,1.583
 2025-10-10,Normandie,sp95,1.695
 2025-10-10,Normandie,e85,0.689
@@ -21044,7 +21044,7 @@ date,region,carburant,prix_median
 2025-10-11,Hauts-de-France,sp98,1.749
 2025-10-11,Île-de-France,gazole,1.650
 2025-10-11,Île-de-France,sp95,1.723
-2025-10-11,Île-de-France,e85,0.759
+2025-10-11,Île-de-France,e85,0.760
 2025-10-11,Île-de-France,gpl,0.979
 2025-10-11,Île-de-France,e10,1.720
 2025-10-11,Île-de-France,sp98,1.798
@@ -21119,9 +21119,9 @@ date,region,carburant,prix_median
 2025-10-12,Hauts-de-France,sp98,1.749
 2025-10-12,Île-de-France,gazole,1.650
 2025-10-12,Île-de-France,sp95,1.724
-2025-10-12,Île-de-France,e85,0.760
+2025-10-12,Île-de-France,e85,0.762
 2025-10-12,Île-de-France,gpl,0.979
-2025-10-12,Île-de-France,e10,1.720
+2025-10-12,Île-de-France,e10,1.721
 2025-10-12,Île-de-France,sp98,1.798
 2025-10-12,Normandie,gazole,1.580
 2025-10-12,Normandie,sp95,1.695
@@ -21344,10 +21344,10 @@ date,region,carburant,prix_median
 2025-10-15,Hauts-de-France,sp98,1.749
 2025-10-15,Île-de-France,gazole,1.653
 2025-10-15,Île-de-France,sp95,1.723
-2025-10-15,Île-de-France,e85,0.765
+2025-10-15,Île-de-France,e85,0.769
 2025-10-15,Île-de-France,gpl,0.979
 2025-10-15,Île-de-France,e10,1.729
-2025-10-15,Île-de-France,sp98,1.801
+2025-10-15,Île-de-France,sp98,1.802
 2025-10-15,Normandie,gazole,1.579
 2025-10-15,Normandie,sp95,1.699
 2025-10-15,Normandie,e85,0.705
@@ -21641,7 +21641,7 @@ date,region,carburant,prix_median
 2025-10-19,Hauts-de-France,sp98,1.743
 2025-10-19,Île-de-France,gazole,1.649
 2025-10-19,Île-de-France,sp95,1.719
-2025-10-19,Île-de-France,e85,0.763
+2025-10-19,Île-de-France,e85,0.765
 2025-10-19,Île-de-France,gpl,0.979
 2025-10-19,Île-de-France,e10,1.719
 2025-10-19,Île-de-France,sp98,1.793
@@ -21787,7 +21787,7 @@ date,region,carburant,prix_median
 2025-10-21,Hauts-de-France,gpl,0.947
 2025-10-21,Hauts-de-France,e10,1.643
 2025-10-21,Hauts-de-France,sp98,1.739
-2025-10-21,Île-de-France,gazole,1.630
+2025-10-21,Île-de-France,gazole,1.631
 2025-10-21,Île-de-France,sp95,1.715
 2025-10-21,Île-de-France,e85,0.762
 2025-10-21,Île-de-France,gpl,0.979
@@ -22601,7 +22601,7 @@ date,region,carburant,prix_median
 2025-11-01,Hauts-de-France,gpl,0.953
 2025-11-01,Hauts-de-France,e10,1.651
 2025-11-01,Hauts-de-France,sp98,1.745
-2025-11-01,Île-de-France,gazole,1.679
+2025-11-01,Île-de-France,gazole,1.681
 2025-11-01,Île-de-France,sp95,1.727
 2025-11-01,Île-de-France,e85,0.769
 2025-11-01,Île-de-France,gpl,0.979
@@ -22675,7 +22675,7 @@ date,region,carburant,prix_median
 2025-11-02,Hauts-de-France,gpl,0.953
 2025-11-02,Hauts-de-France,e10,1.652
 2025-11-02,Hauts-de-France,sp98,1.744
-2025-11-02,Île-de-France,gazole,1.679
+2025-11-02,Île-de-France,gazole,1.681
 2025-11-02,Île-de-France,sp95,1.729
 2025-11-02,Île-de-France,e85,0.769
 2025-11-02,Île-de-France,gpl,0.979
@@ -22897,7 +22897,7 @@ date,region,carburant,prix_median
 2025-11-05,Hauts-de-France,gpl,0.959
 2025-11-05,Hauts-de-France,e10,1.654
 2025-11-05,Hauts-de-France,sp98,1.748
-2025-11-05,Île-de-France,gazole,1.707
+2025-11-05,Île-de-France,gazole,1.708
 2025-11-05,Île-de-France,sp95,1.729
 2025-11-05,Île-de-France,e85,0.769
 2025-11-05,Île-de-France,gpl,0.979
@@ -23122,7 +23122,7 @@ date,region,carburant,prix_median
 2025-11-08,Hauts-de-France,sp98,1.749
 2025-11-08,Île-de-France,gazole,1.743
 2025-11-08,Île-de-France,sp95,1.725
-2025-11-08,Île-de-France,e85,0.786
+2025-11-08,Île-de-France,e85,0.788
 2025-11-08,Île-de-France,gpl,0.985
 2025-11-08,Île-de-France,e10,1.740
 2025-11-08,Île-de-France,sp98,1.811
@@ -23197,9 +23197,9 @@ date,region,carburant,prix_median
 2025-11-09,Hauts-de-France,sp98,1.749
 2025-11-09,Île-de-France,gazole,1.744
 2025-11-09,Île-de-France,sp95,1.725
-2025-11-09,Île-de-France,e85,0.786
+2025-11-09,Île-de-France,e85,0.788
 2025-11-09,Île-de-France,gpl,0.985
-2025-11-09,Île-de-France,e10,1.740
+2025-11-09,Île-de-France,e10,1.741
 2025-11-09,Île-de-France,sp98,1.811
 2025-11-09,Normandie,gazole,1.642
 2025-11-09,Normandie,sp95,1.699
@@ -23272,7 +23272,7 @@ date,region,carburant,prix_median
 2025-11-10,Hauts-de-France,sp98,1.750
 2025-11-10,Île-de-France,gazole,1.744
 2025-11-10,Île-de-France,sp95,1.722
-2025-11-10,Île-de-France,e85,0.786
+2025-11-10,Île-de-France,e85,0.788
 2025-11-10,Île-de-France,gpl,0.982
 2025-11-10,Île-de-France,e10,1.742
 2025-11-10,Île-de-France,sp98,1.811
@@ -23722,7 +23722,7 @@ date,region,carburant,prix_median
 2025-11-16,Hauts-de-France,sp98,1.769
 2025-11-16,Île-de-France,gazole,1.754
 2025-11-16,Île-de-France,sp95,1.749
-2025-11-16,Île-de-France,e85,0.785
+2025-11-16,Île-de-France,e85,0.786
 2025-11-16,Île-de-France,gpl,0.979
 2025-11-16,Île-de-France,e10,1.754
 2025-11-16,Île-de-France,sp98,1.839
@@ -23795,9 +23795,9 @@ date,region,carburant,prix_median
 2025-11-17,Hauts-de-France,gpl,0.959
 2025-11-17,Hauts-de-France,e10,1.684
 2025-11-17,Hauts-de-France,sp98,1.773
-2025-11-17,Île-de-France,gazole,1.755
+2025-11-17,Île-de-France,gazole,1.756
 2025-11-17,Île-de-France,sp95,1.756
-2025-11-17,Île-de-France,e85,0.786
+2025-11-17,Île-de-France,e85,0.789
 2025-11-17,Île-de-France,gpl,0.979
 2025-11-17,Île-de-France,e10,1.755
 2025-11-17,Île-de-France,sp98,1.839
@@ -23947,7 +23947,7 @@ date,region,carburant,prix_median
 2025-11-19,Hauts-de-France,sp98,1.779
 2025-11-19,Île-de-France,gazole,1.769
 2025-11-19,Île-de-France,sp95,1.759
-2025-11-19,Île-de-France,e85,0.784
+2025-11-19,Île-de-France,e85,0.785
 2025-11-19,Île-de-France,gpl,0.979
 2025-11-19,Île-de-France,e10,1.769
 2025-11-19,Île-de-France,sp98,1.843
@@ -24021,9 +24021,9 @@ date,region,carburant,prix_median
 2025-11-20,Hauts-de-France,sp98,1.774
 2025-11-20,Île-de-France,gazole,1.769
 2025-11-20,Île-de-France,sp95,1.757
-2025-11-20,Île-de-France,e85,0.785
+2025-11-20,Île-de-France,e85,0.786
 2025-11-20,Île-de-France,gpl,0.979
-2025-11-20,Île-de-France,e10,1.763
+2025-11-20,Île-de-France,e10,1.764
 2025-11-20,Île-de-France,sp98,1.836
 2025-11-20,Normandie,gazole,1.674
 2025-11-20,Normandie,sp95,1.730
@@ -24169,7 +24169,7 @@ date,region,carburant,prix_median
 2025-11-22,Hauts-de-France,sp98,1.769
 2025-11-22,Île-de-France,gazole,1.759
 2025-11-22,Île-de-France,sp95,1.749
-2025-11-22,Île-de-France,e85,0.783
+2025-11-22,Île-de-France,e85,0.784
 2025-11-22,Île-de-France,gpl,0.979
 2025-11-22,Île-de-France,e10,1.749
 2025-11-22,Île-de-France,sp98,1.822
@@ -24243,7 +24243,7 @@ date,region,carburant,prix_median
 2025-11-23,Hauts-de-France,sp98,1.769
 2025-11-23,Île-de-France,gazole,1.759
 2025-11-23,Île-de-France,sp95,1.749
-2025-11-23,Île-de-France,e85,0.784
+2025-11-23,Île-de-France,e85,0.785
 2025-11-23,Île-de-France,gpl,0.979
 2025-11-23,Île-de-France,e10,1.749
 2025-11-23,Île-de-France,sp98,1.822
@@ -24315,7 +24315,7 @@ date,region,carburant,prix_median
 2025-11-24,Hauts-de-France,gpl,0.949
 2025-11-24,Hauts-de-France,e10,1.679
 2025-11-24,Hauts-de-France,sp98,1.769
-2025-11-24,Île-de-France,gazole,1.757
+2025-11-24,Île-de-France,gazole,1.759
 2025-11-24,Île-de-France,sp95,1.745
 2025-11-24,Île-de-France,e85,0.783
 2025-11-24,Île-de-France,gpl,0.979
@@ -24691,7 +24691,7 @@ date,region,carburant,prix_median
 2025-11-29,Île-de-France,e85,0.779
 2025-11-29,Île-de-France,gpl,0.979
 2025-11-29,Île-de-France,e10,1.715
-2025-11-29,Île-de-France,sp98,1.793
+2025-11-29,Île-de-France,sp98,1.794
 2025-11-29,Normandie,gazole,1.639
 2025-11-29,Normandie,sp95,1.700
 2025-11-29,Normandie,e85,0.723
@@ -24766,7 +24766,7 @@ date,region,carburant,prix_median
 2025-11-30,Île-de-France,e85,0.779
 2025-11-30,Île-de-France,gpl,0.979
 2025-11-30,Île-de-France,e10,1.715
-2025-11-30,Île-de-France,sp98,1.793
+2025-11-30,Île-de-France,sp98,1.794
 2025-11-30,Normandie,gazole,1.639
 2025-11-30,Normandie,sp95,1.700
 2025-11-30,Normandie,e85,0.723
@@ -25515,7 +25515,7 @@ date,region,carburant,prix_median
 2025-12-10,Île-de-France,e85,0.776
 2025-12-10,Île-de-France,gpl,0.979
 2025-12-10,Île-de-France,e10,1.703
-2025-12-10,Île-de-France,sp98,1.780
+2025-12-10,Île-de-France,sp98,1.781
 2025-12-10,Normandie,gazole,1.595
 2025-12-10,Normandie,sp95,1.690
 2025-12-10,Normandie,e85,0.733
@@ -25587,7 +25587,7 @@ date,region,carburant,prix_median
 2025-12-11,Hauts-de-France,sp98,1.734
 2025-12-11,Île-de-France,gazole,1.664
 2025-12-11,Île-de-France,sp95,1.709
-2025-12-11,Île-de-France,e85,0.776
+2025-12-11,Île-de-France,e85,0.777
 2025-12-11,Île-de-France,gpl,0.979
 2025-12-11,Île-de-France,e10,1.699
 2025-12-11,Île-de-France,sp98,1.778
@@ -25665,7 +25665,7 @@ date,region,carburant,prix_median
 2025-12-12,Île-de-France,e85,0.776
 2025-12-12,Île-de-France,gpl,0.979
 2025-12-12,Île-de-France,e10,1.692
-2025-12-12,Île-de-France,sp98,1.771
+2025-12-12,Île-de-France,sp98,1.772
 2025-12-12,Normandie,gazole,1.579
 2025-12-12,Normandie,sp95,1.685
 2025-12-12,Normandie,e85,0.733
@@ -25962,10 +25962,10 @@ date,region,carburant,prix_median
 2025-12-16,Hauts-de-France,sp98,1.719
 2025-12-16,Île-de-France,gazole,1.633
 2025-12-16,Île-de-France,sp95,1.696
-2025-12-16,Île-de-France,e85,0.775
+2025-12-16,Île-de-France,e85,0.776
 2025-12-16,Île-de-France,gpl,0.979
 2025-12-16,Île-de-France,e10,1.679
-2025-12-16,Île-de-France,sp98,1.759
+2025-12-16,Île-de-France,sp98,1.760
 2025-12-16,Normandie,gazole,1.565
 2025-12-16,Normandie,sp95,1.679
 2025-12-16,Normandie,e85,0.729
@@ -26037,7 +26037,7 @@ date,region,carburant,prix_median
 2025-12-17,Hauts-de-France,sp98,1.717
 2025-12-17,Île-de-France,gazole,1.619
 2025-12-17,Île-de-France,sp95,1.689
-2025-12-17,Île-de-France,e85,0.775
+2025-12-17,Île-de-France,e85,0.776
 2025-12-17,Île-de-France,gpl,0.979
 2025-12-17,Île-de-France,e10,1.669
 2025-12-17,Île-de-France,sp98,1.754
@@ -26629,7 +26629,7 @@ date,region,carburant,prix_median
 2025-12-25,Hauts-de-France,gpl,0.940
 2025-12-25,Hauts-de-France,e10,1.599
 2025-12-25,Hauts-de-France,sp98,1.693
-2025-12-25,Île-de-France,gazole,1.616
+2025-12-25,Île-de-France,gazole,1.619
 2025-12-25,Île-de-France,sp95,1.669
 2025-12-25,Île-de-France,e85,0.773
 2025-12-25,Île-de-France,gpl,0.979
@@ -27228,7 +27228,7 @@ date,region,carburant,prix_median
 2026-01-02,Île-de-France,e85,0.773
 2026-01-02,Île-de-France,gpl,0.979
 2026-01-02,Île-de-France,e10,1.694
-2026-01-02,Île-de-France,sp98,1.785
+2026-01-02,Île-de-France,sp98,1.786
 2026-01-02,Normandie,gazole,1.582
 2026-01-02,Normandie,sp95,1.663
 2026-01-02,Normandie,e85,0.754
@@ -27371,7 +27371,7 @@ date,region,carburant,prix_median
 2026-01-04,Hauts-de-France,gpl,0.960
 2026-01-04,Hauts-de-France,e10,1.629
 2026-01-04,Hauts-de-France,sp98,1.718
-2026-01-04,Île-de-France,gazole,1.659
+2026-01-04,Île-de-France,gazole,1.660
 2026-01-04,Île-de-France,sp95,1.706
 2026-01-04,Île-de-France,e85,0.774
 2026-01-04,Île-de-France,gpl,0.986
@@ -27447,7 +27447,7 @@ date,region,carburant,prix_median
 2026-01-05,Hauts-de-France,sp98,1.719
 2026-01-05,Île-de-France,gazole,1.658
 2026-01-05,Île-de-France,sp95,1.706
-2026-01-05,Île-de-France,e85,0.773
+2026-01-05,Île-de-France,e85,0.774
 2026-01-05,Île-de-France,gpl,0.986
 2026-01-05,Île-de-France,e10,1.693
 2026-01-05,Île-de-France,sp98,1.775
@@ -27597,7 +27597,7 @@ date,region,carburant,prix_median
 2026-01-07,Hauts-de-France,sp98,1.729
 2026-01-07,Île-de-France,gazole,1.659
 2026-01-07,Île-de-France,sp95,1.707
-2026-01-07,Île-de-France,e85,0.773
+2026-01-07,Île-de-France,e85,0.774
 2026-01-07,Île-de-France,gpl,0.979
 2026-01-07,Île-de-France,e10,1.699
 2026-01-07,Île-de-France,sp98,1.781
@@ -27674,7 +27674,7 @@ date,region,carburant,prix_median
 2026-01-08,Île-de-France,sp95,1.699
 2026-01-08,Île-de-France,e85,0.773
 2026-01-08,Île-de-France,gpl,0.979
-2026-01-08,Île-de-France,e10,1.697
+2026-01-08,Île-de-France,e10,1.698
 2026-01-08,Île-de-France,sp98,1.779
 2026-01-08,Normandie,gazole,1.599
 2026-01-08,Normandie,sp95,1.689
@@ -28125,7 +28125,7 @@ date,region,carburant,prix_median
 2026-01-14,Île-de-France,e85,0.779
 2026-01-14,Île-de-France,gpl,0.979
 2026-01-14,Île-de-France,e10,1.699
-2026-01-14,Île-de-France,sp98,1.782
+2026-01-14,Île-de-France,sp98,1.783
 2026-01-14,Normandie,gazole,1.614
 2026-01-14,Normandie,sp95,1.699
 2026-01-14,Normandie,e85,0.754
@@ -28199,7 +28199,7 @@ date,region,carburant,prix_median
 2026-01-15,Île-de-France,sp95,1.710
 2026-01-15,Île-de-France,e85,0.779
 2026-01-15,Île-de-France,gpl,0.979
-2026-01-15,Île-de-France,e10,1.703
+2026-01-15,Île-de-France,e10,1.704
 2026-01-15,Île-de-France,sp98,1.786
 2026-01-15,Normandie,gazole,1.619
 2026-01-15,Normandie,sp95,1.699
@@ -28495,7 +28495,7 @@ date,region,carburant,prix_median
 2026-01-19,Hauts-de-France,gpl,0.946
 2026-01-19,Hauts-de-France,e10,1.642
 2026-01-19,Hauts-de-France,sp98,1.744
-2026-01-19,Île-de-France,gazole,1.672
+2026-01-19,Île-de-France,gazole,1.673
 2026-01-19,Île-de-France,sp95,1.709
 2026-01-19,Île-de-France,e85,0.779
 2026-01-19,Île-de-France,gpl,0.979
@@ -28575,7 +28575,7 @@ date,region,carburant,prix_median
 2026-01-20,Île-de-France,e85,0.779
 2026-01-20,Île-de-France,gpl,0.979
 2026-01-20,Île-de-France,e10,1.693
-2026-01-20,Île-de-France,sp98,1.789
+2026-01-20,Île-de-France,sp98,1.791
 2026-01-20,Normandie,gazole,1.629
 2026-01-20,Normandie,sp95,1.699
 2026-01-20,Normandie,e85,0.739
@@ -29093,7 +29093,7 @@ date,region,carburant,prix_median
 2026-01-27,Île-de-France,e85,0.780
 2026-01-27,Île-de-France,gpl,0.979
 2026-01-27,Île-de-France,e10,1.693
-2026-01-27,Île-de-France,sp98,1.787
+2026-01-27,Île-de-France,sp98,1.788
 2026-01-27,Normandie,gazole,1.642
 2026-01-27,Normandie,sp95,1.699
 2026-01-27,Normandie,e85,0.744
@@ -29317,7 +29317,7 @@ date,region,carburant,prix_median
 2026-01-30,Île-de-France,sp95,1.709
 2026-01-30,Île-de-France,e85,0.782
 2026-01-30,Île-de-France,gpl,0.979
-2026-01-30,Île-de-France,e10,1.695
+2026-01-30,Île-de-France,e10,1.696
 2026-01-30,Île-de-France,sp98,1.788
 2026-01-30,Normandie,gazole,1.644
 2026-01-30,Normandie,sp95,1.698
@@ -29465,7 +29465,7 @@ date,region,carburant,prix_median
 2026-02-01,Hauts-de-France,sp98,1.754
 2026-02-01,Île-de-France,gazole,1.701
 2026-02-01,Île-de-France,sp95,1.709
-2026-02-01,Île-de-France,e85,0.784
+2026-02-01,Île-de-France,e85,0.785
 2026-02-01,Île-de-France,gpl,0.979
 2026-02-01,Île-de-France,e10,1.698
 2026-02-01,Île-de-France,sp98,1.789
@@ -29540,7 +29540,7 @@ date,region,carburant,prix_median
 2026-02-02,Hauts-de-France,sp98,1.754
 2026-02-02,Île-de-France,gazole,1.707
 2026-02-02,Île-de-France,sp95,1.712
-2026-02-02,Île-de-France,e85,0.783
+2026-02-02,Île-de-France,e85,0.784
 2026-02-02,Île-de-France,gpl,0.979
 2026-02-02,Île-de-France,e10,1.698
 2026-02-02,Île-de-France,sp98,1.790
@@ -29763,7 +29763,7 @@ date,region,carburant,prix_median
 2026-02-05,Hauts-de-France,sp98,1.756
 2026-02-05,Île-de-France,gazole,1.701
 2026-02-05,Île-de-France,sp95,1.719
-2026-02-05,Île-de-France,e85,0.785
+2026-02-05,Île-de-France,e85,0.786
 2026-02-05,Île-de-France,gpl,0.979
 2026-02-05,Île-de-France,e10,1.698
 2026-02-05,Île-de-France,sp98,1.789
@@ -29840,7 +29840,7 @@ date,region,carburant,prix_median
 2026-02-06,Île-de-France,e85,0.783
 2026-02-06,Île-de-France,gpl,0.979
 2026-02-06,Île-de-France,e10,1.699
-2026-02-06,Île-de-France,sp98,1.789
+2026-02-06,Île-de-France,sp98,1.790
 2026-02-06,Normandie,gazole,1.656
 2026-02-06,Normandie,sp95,1.699
 2026-02-06,Normandie,e85,0.744
@@ -30507,7 +30507,7 @@ date,region,carburant,prix_median
 2026-02-15,Île-de-France,sp95,1.730
 2026-02-15,Île-de-France,e85,0.789
 2026-02-15,Île-de-France,gpl,0.979
-2026-02-15,Île-de-France,e10,1.708
+2026-02-15,Île-de-France,e10,1.709
 2026-02-15,Île-de-France,sp98,1.803
 2026-02-15,Normandie,gazole,1.652
 2026-02-15,Normandie,sp95,1.719
@@ -30655,7 +30655,7 @@ date,region,carburant,prix_median
 2026-02-17,Île-de-France,sp95,1.727
 2026-02-17,Île-de-France,e85,0.789
 2026-02-17,Île-de-France,gpl,0.979
-2026-02-17,Île-de-France,e10,1.705
+2026-02-17,Île-de-France,e10,1.706
 2026-02-17,Île-de-France,sp98,1.799
 2026-02-17,Normandie,gazole,1.649
 2026-02-17,Normandie,sp95,1.719
@@ -30729,7 +30729,7 @@ date,region,carburant,prix_median
 2026-02-18,Île-de-France,sp95,1.727
 2026-02-18,Île-de-France,e85,0.789
 2026-02-18,Île-de-France,gpl,0.979
-2026-02-18,Île-de-France,e10,1.704
+2026-02-18,Île-de-France,e10,1.705
 2026-02-18,Île-de-France,sp98,1.799
 2026-02-18,Normandie,gazole,1.649
 2026-02-18,Normandie,sp95,1.719
@@ -30803,7 +30803,7 @@ date,region,carburant,prix_median
 2026-02-19,Île-de-France,sp95,1.725
 2026-02-19,Île-de-France,e85,0.789
 2026-02-19,Île-de-France,gpl,0.979
-2026-02-19,Île-de-France,e10,1.708
+2026-02-19,Île-de-France,e10,1.709
 2026-02-19,Île-de-France,sp98,1.799
 2026-02-19,Normandie,gazole,1.649
 2026-02-19,Normandie,sp95,1.713
@@ -31174,7 +31174,7 @@ date,region,carburant,prix_median
 2026-02-24,Île-de-France,e85,0.799
 2026-02-24,Île-de-France,gpl,0.979
 2026-02-24,Île-de-France,e10,1.726
-2026-02-24,Île-de-France,sp98,1.817
+2026-02-24,Île-de-France,sp98,1.818
 2026-02-24,Normandie,gazole,1.679
 2026-02-24,Normandie,sp95,1.729
 2026-02-24,Normandie,e85,0.729
@@ -31688,12 +31688,12 @@ date,region,carburant,prix_median
 2026-03-03,Hauts-de-France,gpl,0.940
 2026-03-03,Hauts-de-France,e10,1.719
 2026-03-03,Hauts-de-France,sp98,1.829
-2026-03-03,Île-de-France,gazole,1.841
+2026-03-03,Île-de-France,gazole,1.842
 2026-03-03,Île-de-France,sp95,1.799
 2026-03-03,Île-de-France,e85,0.799
 2026-03-03,Île-de-France,gpl,0.979
 2026-03-03,Île-de-France,e10,1.785
-2026-03-03,Île-de-France,sp98,1.875
+2026-03-03,Île-de-France,sp98,1.876
 2026-03-03,Normandie,gazole,1.789
 2026-03-03,Normandie,sp95,1.779
 2026-03-03,Normandie,e85,0.744
@@ -31837,7 +31837,7 @@ date,region,carburant,prix_median
 2026-03-05,Hauts-de-France,gpl,0.942
 2026-03-05,Hauts-de-France,e10,1.749
 2026-03-05,Hauts-de-France,sp98,1.860
-2026-03-05,Île-de-France,gazole,1.972
+2026-03-05,Île-de-France,gazole,1.973
 2026-03-05,Île-de-France,sp95,1.839
 2026-03-05,Île-de-France,e85,0.789
 2026-03-05,Île-de-France,gpl,0.979
@@ -32663,7 +32663,7 @@ date,region,carburant,prix_median
 2026-03-16,Île-de-France,sp95,1.932
 2026-03-16,Île-de-France,e85,0.804
 2026-03-16,Île-de-France,gpl,0.979
-2026-03-16,Île-de-France,e10,1.916
+2026-03-16,Île-de-France,e10,1.917
 2026-03-16,Île-de-France,sp98,1.990
 2026-03-16,Normandie,gazole,2.040
 2026-03-16,Normandie,sp95,1.899
@@ -32886,7 +32886,7 @@ date,region,carburant,prix_median
 2026-03-19,Hauts-de-France,sp98,1.990
 2026-03-19,Île-de-France,gazole,2.090
 2026-03-19,Île-de-France,sp95,1.969
-2026-03-19,Île-de-France,e85,0.814
+2026-03-19,Île-de-France,e85,0.817
 2026-03-19,Île-de-France,gpl,0.979
 2026-03-19,Île-de-France,e10,1.985
 2026-03-19,Île-de-France,sp98,1.990
@@ -33034,7 +33034,7 @@ date,region,carburant,prix_median
 2026-03-21,Hauts-de-France,gpl,0.952
 2026-03-21,Hauts-de-France,e10,1.953
 2026-03-21,Hauts-de-France,sp98,2.001
-2026-03-21,Île-de-France,gazole,2.106
+2026-03-21,Île-de-France,gazole,2.105
 2026-03-21,Île-de-France,sp95,1.995
 2026-03-21,Île-de-France,e85,0.835
 2026-03-21,Île-de-France,gpl,0.982
@@ -33486,7 +33486,7 @@ date,region,carburant,prix_median
 2026-03-27,Hauts-de-France,sp98,2.049
 2026-03-27,Île-de-France,gazole,2.199
 2026-03-27,Île-de-France,sp95,2.000
-2026-03-27,Île-de-France,e85,0.835
+2026-03-27,Île-de-France,e85,0.836
 2026-03-27,Île-de-France,gpl,0.999
 2026-03-27,Île-de-France,e10,1.990
 2026-03-27,Île-de-France,sp98,2.033
@@ -33711,7 +33711,7 @@ date,region,carburant,prix_median
 2026-03-30,Hauts-de-France,sp98,2.049
 2026-03-30,Île-de-France,gazole,2.239
 2026-03-30,Île-de-France,sp95,2.015
-2026-03-30,Île-de-France,e85,0.835
+2026-03-30,Île-de-France,e85,0.836
 2026-03-30,Île-de-France,gpl,0.999
 2026-03-30,Île-de-France,e10,1.990
 2026-03-30,Île-de-France,sp98,2.043
@@ -33789,7 +33789,7 @@ date,region,carburant,prix_median
 2026-03-31,Île-de-France,e85,0.839
 2026-03-31,Île-de-France,gpl,0.999
 2026-03-31,Île-de-France,e10,1.990
-2026-03-31,Île-de-France,sp98,2.054
+2026-03-31,Île-de-France,sp98,2.053
 2026-03-31,Normandie,gazole,2.249
 2026-03-31,Normandie,sp95,2.002
 2026-03-31,Normandie,e85,0.809
@@ -33864,7 +33864,7 @@ date,region,carburant,prix_median
 2026-04-01,Île-de-France,e85,0.839
 2026-04-01,Île-de-France,gpl,0.999
 2026-04-01,Île-de-France,e10,1.990
-2026-04-01,Île-de-France,sp98,2.068
+2026-04-01,Île-de-France,sp98,2.067
 2026-04-01,Normandie,gazole,2.269
 2026-04-01,Normandie,sp95,2.019
 2026-04-01,Normandie,e85,0.801
@@ -34084,12 +34084,12 @@ date,region,carburant,prix_median
 2026-04-04,Hauts-de-France,gpl,0.999
 2026-04-04,Hauts-de-France,e10,1.985
 2026-04-04,Hauts-de-France,sp98,2.078
-2026-04-04,Île-de-France,gazole,2.293
+2026-04-04,Île-de-France,gazole,2.292
 2026-04-04,Île-de-France,sp95,2.033
 2026-04-04,Île-de-France,e85,0.849
 2026-04-04,Île-de-France,gpl,1.019
 2026-04-04,Île-de-France,e10,1.990
-2026-04-04,Île-de-France,sp98,2.080
+2026-04-04,Île-de-France,sp98,2.079
 2026-04-04,Normandie,gazole,2.290
 2026-04-04,Normandie,sp95,2.039
 2026-04-04,Normandie,e85,0.812
@@ -35054,7 +35054,7 @@ date,region,carburant,prix_median
 2026-04-17,Hauts-de-France,gpl,1.031
 2026-04-17,Hauts-de-France,e10,1.951
 2026-04-17,Hauts-de-France,sp98,2.049
-2026-04-17,Île-de-France,gazole,2.245
+2026-04-17,Île-de-France,gazole,2.246
 2026-04-17,Île-de-France,sp95,2.006
 2026-04-17,Île-de-France,e85,0.874
 2026-04-17,Île-de-France,gpl,1.071
@@ -35206,7 +35206,7 @@ date,region,carburant,prix_median
 2026-04-19,Île-de-France,sp95,2.005
 2026-04-19,Île-de-France,e85,0.874
 2026-04-19,Île-de-France,gpl,1.079
-2026-04-19,Île-de-France,e10,1.967
+2026-04-19,Île-de-France,e10,1.968
 2026-04-19,Île-de-France,sp98,2.039
 2026-04-19,Normandie,gazole,2.199
 2026-04-19,Normandie,sp95,1.999
@@ -35425,7 +35425,7 @@ date,region,carburant,prix_median
 2026-04-22,Hauts-de-France,gpl,1.036
 2026-04-22,Hauts-de-France,e10,1.942
 2026-04-22,Hauts-de-France,sp98,2.035
-2026-04-22,Île-de-France,gazole,2.158
+2026-04-22,Île-de-France,gazole,2.159
 2026-04-22,Île-de-France,sp95,1.999
 2026-04-22,Île-de-France,e85,0.874
 2026-04-22,Île-de-France,gpl,1.079
@@ -35652,7 +35652,7 @@ date,region,carburant,prix_median
 2026-04-25,Hauts-de-France,sp98,2.039
 2026-04-25,Île-de-France,gazole,2.198
 2026-04-25,Île-de-France,sp95,2.013
-2026-04-25,Île-de-France,e85,0.881
+2026-04-25,Île-de-France,e85,0.882
 2026-04-25,Île-de-France,gpl,1.082
 2026-04-25,Île-de-France,e10,1.990
 2026-04-25,Île-de-France,sp98,2.046
@@ -35804,7 +35804,7 @@ date,region,carburant,prix_median
 2026-04-27,Île-de-France,e85,0.879
 2026-04-27,Île-de-France,gpl,1.083
 2026-04-27,Île-de-France,e10,1.990
-2026-04-27,Île-de-France,sp98,2.064
+2026-04-27,Île-de-France,sp98,2.062
 2026-04-27,Normandie,gazole,2.149
 2026-04-27,Normandie,sp95,1.999
 2026-04-27,Normandie,e85,0.824
@@ -35875,7 +35875,7 @@ date,region,carburant,prix_median
 2026-04-28,Hauts-de-France,sp98,2.059
 2026-04-28,Île-de-France,gazole,2.211
 2026-04-28,Île-de-France,sp95,2.039
-2026-04-28,Île-de-France,e85,0.885
+2026-04-28,Île-de-France,e85,0.886
 2026-04-28,Île-de-France,gpl,1.083
 2026-04-28,Île-de-France,e10,1.990
 2026-04-28,Île-de-France,sp98,2.069
@@ -36100,7 +36100,7 @@ date,region,carburant,prix_median
 2026-05-01,Île-de-France,e85,0.885
 2026-05-01,Île-de-France,gpl,1.089
 2026-05-01,Île-de-France,e10,1.990
-2026-05-01,Île-de-France,sp98,2.079
+2026-05-01,Île-de-France,sp98,2.078
 2026-05-01,Normandie,gazole,2.179
 2026-05-01,Normandie,sp95,2.049
 2026-05-01,Normandie,e85,0.834
@@ -36396,8 +36396,8 @@ date,region,carburant,prix_median
 2026-05-05,Île-de-France,sp95,2.090
 2026-05-05,Île-de-France,e85,0.884
 2026-05-05,Île-de-France,gpl,1.083
-2026-05-05,Île-de-France,e10,2.016
-2026-05-05,Île-de-France,sp98,2.114
+2026-05-05,Île-de-France,e10,2.015
+2026-05-05,Île-de-France,sp98,2.113
 2026-05-05,Normandie,gazole,2.219
 2026-05-05,Normandie,sp95,2.079
 2026-05-05,Normandie,e85,0.834
@@ -36471,7 +36471,7 @@ date,region,carburant,prix_median
 2026-05-06,Île-de-France,sp95,2.090
 2026-05-06,Île-de-France,e85,0.884
 2026-05-06,Île-de-France,gpl,1.089
-2026-05-06,Île-de-France,e10,2.027
+2026-05-06,Île-de-France,e10,2.025
 2026-05-06,Île-de-France,sp98,2.119
 2026-05-06,Normandie,gazole,2.219
 2026-05-06,Normandie,sp95,2.089
@@ -36619,7 +36619,7 @@ date,region,carburant,prix_median
 2026-05-08,Hauts-de-France,sp98,2.122
 2026-05-08,Île-de-France,gazole,2.169
 2026-05-08,Île-de-France,sp95,2.088
-2026-05-08,Île-de-France,e85,0.885
+2026-05-08,Île-de-France,e85,0.888
 2026-05-08,Île-de-France,gpl,1.089
 2026-05-08,Île-de-France,e10,2.021
 2026-05-08,Île-de-France,sp98,2.121
@@ -36694,7 +36694,7 @@ date,region,carburant,prix_median
 2026-05-09,Hauts-de-France,sp98,2.122
 2026-05-09,Île-de-France,gazole,2.153
 2026-05-09,Île-de-France,sp95,2.082
-2026-05-09,Île-de-France,e85,0.885
+2026-05-09,Île-de-France,e85,0.888
 2026-05-09,Île-de-France,gpl,1.083
 2026-05-09,Île-de-France,e10,2.019
 2026-05-09,Île-de-France,sp98,2.120
@@ -36769,7 +36769,7 @@ date,region,carburant,prix_median
 2026-05-10,Hauts-de-France,sp98,2.122
 2026-05-10,Île-de-France,gazole,2.151
 2026-05-10,Île-de-France,sp95,2.079
-2026-05-10,Île-de-France,e85,0.885
+2026-05-10,Île-de-France,e85,0.888
 2026-05-10,Île-de-France,gpl,1.083
 2026-05-10,Île-de-France,e10,2.016
 2026-05-10,Île-de-France,sp98,2.120
@@ -36842,7 +36842,7 @@ date,region,carburant,prix_median
 2026-05-11,Hauts-de-France,gpl,1.050
 2026-05-11,Hauts-de-France,e10,2.010
 2026-05-11,Hauts-de-France,sp98,2.117
-2026-05-11,Île-de-France,gazole,2.158
+2026-05-11,Île-de-France,gazole,2.159
 2026-05-11,Île-de-France,sp95,2.065
 2026-05-11,Île-de-France,e85,0.888
 2026-05-11,Île-de-France,gpl,1.082
@@ -36997,7 +36997,7 @@ date,region,carburant,prix_median
 2026-05-13,Île-de-France,e85,0.889
 2026-05-13,Île-de-France,gpl,1.079
 2026-05-13,Île-de-France,e10,1.999
-2026-05-13,Île-de-France,sp98,2.107
+2026-05-13,Île-de-France,sp98,2.106
 2026-05-13,Normandie,gazole,2.125
 2026-05-13,Normandie,sp95,2.069
 2026-05-13,Normandie,e85,0.834
@@ -37222,7 +37222,7 @@ date,region,carburant,prix_median
 2026-05-16,Île-de-France,e85,0.883
 2026-05-16,Île-de-France,gpl,1.069
 2026-05-16,Île-de-France,e10,2.025
-2026-05-16,Île-de-France,sp98,2.128
+2026-05-16,Île-de-France,sp98,2.127
 2026-05-16,Normandie,gazole,2.099
 2026-05-16,Normandie,sp95,2.079
 2026-05-16,Normandie,e85,0.822
@@ -37296,7 +37296,7 @@ date,region,carburant,prix_median
 2026-05-17,Île-de-France,sp95,2.090
 2026-05-17,Île-de-France,e85,0.884
 2026-05-17,Île-de-France,gpl,1.069
-2026-05-17,Île-de-France,e10,2.025
+2026-05-17,Île-de-France,e10,2.024
 2026-05-17,Île-de-France,sp98,2.128
 2026-05-17,Normandie,gazole,2.099
 2026-05-17,Normandie,sp95,2.079
@@ -37520,7 +37520,7 @@ date,region,carburant,prix_median
 2026-05-20,Île-de-France,e85,0.879
 2026-05-20,Île-de-France,gpl,1.070
 2026-05-20,Île-de-France,e10,2.049
-2026-05-20,Île-de-France,sp98,2.152
+2026-05-20,Île-de-France,sp98,2.151
 2026-05-20,Normandie,gazole,2.129
 2026-05-20,Normandie,sp95,2.109
 2026-05-20,Normandie,e85,0.799
@@ -37738,9 +37738,9 @@ date,region,carburant,prix_median
 2026-05-23,Hauts-de-France,gpl,1.031
 2026-05-23,Hauts-de-France,e10,2.046
 2026-05-23,Hauts-de-France,sp98,2.149
-2026-05-23,Île-de-France,gazole,2.095
+2026-05-23,Île-de-France,gazole,2.094
 2026-05-23,Île-de-France,sp95,2.119
-2026-05-23,Île-de-France,e85,0.883
+2026-05-23,Île-de-France,e85,0.884
 2026-05-23,Île-de-France,gpl,1.069
 2026-05-23,Île-de-France,e10,2.057
 2026-05-23,Île-de-France,sp98,2.157
@@ -37893,7 +37893,7 @@ date,region,carburant,prix_median
 2026-05-25,Île-de-France,e85,0.884
 2026-05-25,Île-de-France,gpl,1.070
 2026-05-25,Île-de-France,e10,2.050
-2026-05-25,Île-de-France,sp98,2.155
+2026-05-25,Île-de-France,sp98,2.154
 2026-05-25,Normandie,gazole,2.099
 2026-05-25,Normandie,sp95,2.119
 2026-05-25,Normandie,e85,0.834
@@ -38040,7 +38040,7 @@ date,region,carburant,prix_median
 2026-05-27,Hauts-de-France,sp98,2.139
 2026-05-27,Île-de-France,gazole,2.091
 2026-05-27,Île-de-France,sp95,2.099
-2026-05-27,Île-de-France,e85,0.884
+2026-05-27,Île-de-France,e85,0.885
 2026-05-27,Île-de-France,gpl,1.069
 2026-05-27,Île-de-France,e10,2.025
 2026-05-27,Île-de-France,sp98,2.138
@@ -38265,7 +38265,7 @@ date,region,carburant,prix_median
 2026-05-30,Hauts-de-France,sp98,2.090
 2026-05-30,Île-de-France,gazole,2.090
 2026-05-30,Île-de-France,sp95,2.023
-2026-05-30,Île-de-France,e85,0.885
+2026-05-30,Île-de-France,e85,0.889
 2026-05-30,Île-de-France,gpl,1.059
 2026-05-30,Île-de-France,e10,1.990
 2026-05-30,Île-de-France,sp98,2.069
@@ -38566,7 +38566,7 @@ date,region,carburant,prix_median
 2026-06-03,Île-de-France,sp95,1.994
 2026-06-03,Île-de-France,e85,0.883
 2026-06-03,Île-de-France,gpl,1.059
-2026-06-03,Île-de-France,e10,1.977
+2026-06-03,Île-de-France,e10,1.978
 2026-06-03,Île-de-France,sp98,2.047
 2026-06-03,Normandie,gazole,1.992
 2026-06-03,Normandie,sp95,1.999
@@ -38640,7 +38640,7 @@ date,region,carburant,prix_median
 2026-06-04,Île-de-France,sp95,1.996
 2026-06-04,Île-de-France,e85,0.883
 2026-06-04,Île-de-France,gpl,1.056
-2026-06-04,Île-de-France,e10,1.969
+2026-06-04,Île-de-France,e10,1.970
 2026-06-04,Île-de-France,sp98,2.041
 2026-06-04,Normandie,gazole,1.999
 2026-06-04,Normandie,sp95,1.999
@@ -39156,11 +39156,11 @@ date,region,carburant,prix_median
 2026-06-11,Hauts-de-France,gpl,0.999
 2026-06-11,Hauts-de-France,e10,1.925
 2026-06-11,Hauts-de-France,sp98,2.019
-2026-06-11,Île-de-France,gazole,2.006
+2026-06-11,Île-de-France,gazole,2.007
 2026-06-11,Île-de-France,sp95,1.988
 2026-06-11,Île-de-France,e85,0.869
 2026-06-11,Île-de-France,gpl,1.034
-2026-06-11,Île-de-France,e10,1.960
+2026-06-11,Île-de-France,e10,1.961
 2026-06-11,Île-de-France,sp98,2.010
 2026-06-11,Normandie,gazole,1.995
 2026-06-11,Normandie,sp95,1.990
@@ -39232,10 +39232,10 @@ date,region,carburant,prix_median
 2026-06-12,Hauts-de-France,sp98,2.019
 2026-06-12,Île-de-France,gazole,2.007
 2026-06-12,Île-de-France,sp95,1.990
-2026-06-12,Île-de-France,e85,0.866
+2026-06-12,Île-de-France,e85,0.869
 2026-06-12,Île-de-France,gpl,1.029
 2026-06-12,Île-de-France,e10,1.969
-2026-06-12,Île-de-France,sp98,2.018
+2026-06-12,Île-de-France,sp98,2.015
 2026-06-12,Normandie,gazole,1.987
 2026-06-12,Normandie,sp95,1.989
 2026-06-12,Normandie,e85,0.809
@@ -39306,7 +39306,7 @@ date,region,carburant,prix_median
 2026-06-13,Hauts-de-France,sp98,2.020
 2026-06-13,Île-de-France,gazole,1.999
 2026-06-13,Île-de-France,sp95,1.991
-2026-06-13,Île-de-France,e85,0.865
+2026-06-13,Île-de-France,e85,0.866
 2026-06-13,Île-de-France,gpl,1.029
 2026-06-13,Île-de-France,e10,1.962
 2026-06-13,Île-de-France,sp98,2.020
@@ -39829,7 +39829,7 @@ date,region,carburant,prix_median
 2026-06-20,Hauts-de-France,sp98,1.990
 2026-06-20,Île-de-France,gazole,1.899
 2026-06-20,Île-de-France,sp95,1.949
-2026-06-20,Île-de-France,e85,0.869
+2026-06-20,Île-de-France,e85,0.870
 2026-06-20,Île-de-France,gpl,1.039
 2026-06-20,Île-de-France,e10,1.905
 2026-06-20,Île-de-France,sp98,1.990
@@ -39981,7 +39981,7 @@ date,region,carburant,prix_median
 2026-06-22,Île-de-France,sp95,1.945
 2026-06-22,Île-de-France,e85,0.874
 2026-06-22,Île-de-France,gpl,1.039
-2026-06-22,Île-de-France,e10,1.903
+2026-06-22,Île-de-France,e10,1.904
 2026-06-22,Île-de-France,sp98,1.990
 2026-06-22,Normandie,gazole,1.869
 2026-06-22,Normandie,sp95,1.949
@@ -41023,9 +41023,9 @@ date,region,carburant,prix_median
 2026-07-06,Hauts-de-France,sp98,1.989
 2026-07-06,Île-de-France,gazole,1.907
 2026-07-06,Île-de-France,sp95,1.949
-2026-07-06,Île-de-France,e85,0.865
+2026-07-06,Île-de-France,e85,0.866
 2026-07-06,Île-de-France,gpl,1.024
-2026-07-06,Île-de-France,e10,1.921
+2026-07-06,Île-de-France,e10,1.922
 2026-07-06,Île-de-France,sp98,1.990
 2026-07-06,Normandie,gazole,1.869
 2026-07-06,Normandie,sp95,1.931
@@ -41097,7 +41097,7 @@ date,region,carburant,prix_median
 2026-07-07,Hauts-de-France,sp98,1.990
 2026-07-07,Île-de-France,gazole,1.919
 2026-07-07,Île-de-France,sp95,1.959
-2026-07-07,Île-de-France,e85,0.866
+2026-07-07,Île-de-France,e85,0.869
 2026-07-07,Île-de-France,gpl,1.019
 2026-07-07,Île-de-France,e10,1.934
 2026-07-07,Île-de-France,sp98,1.990
@@ -41617,7 +41617,7 @@ date,region,carburant,prix_median
 2026-07-14,Hauts-de-France,gpl,0.999
 2026-07-14,Hauts-de-France,e10,1.920
 2026-07-14,Hauts-de-France,sp98,1.999
-2026-07-14,Île-de-France,gazole,2.018
+2026-07-14,Île-de-France,gazole,2.019
 2026-07-14,Île-de-France,sp95,1.980
 2026-07-14,Île-de-France,e85,0.869
 2026-07-14,Île-de-France,gpl,1.019
@@ -41767,7 +41767,7 @@ date,region,carburant,prix_median
 2026-07-16,Hauts-de-France,gpl,0.999
 2026-07-16,Hauts-de-France,e10,1.948
 2026-07-16,Hauts-de-France,sp98,2.010
-2026-07-16,Île-de-France,gazole,2.078
+2026-07-16,Île-de-France,gazole,2.079
 2026-07-16,Île-de-France,sp95,1.999
 2026-07-16,Île-de-France,e85,0.869
 2026-07-16,Île-de-France,gpl,1.029
@@ -41996,7 +41996,7 @@ date,region,carburant,prix_median
 2026-07-19,Île-de-France,sp95,2.040
 2026-07-19,Île-de-France,e85,0.869
 2026-07-19,Île-de-France,gpl,1.024
-2026-07-19,Île-de-France,e10,2.030
+2026-07-19,Île-de-France,e10,2.032
 2026-07-19,Île-de-France,sp98,2.122
 2026-07-19,Normandie,gazole,2.080
 2026-07-19,Normandie,sp95,2.016
@@ -42142,9 +42142,9 @@ date,region,carburant,prix_median
 2026-07-21,Hauts-de-France,gpl,0.999
 2026-07-21,Hauts-de-France,e10,1.999
 2026-07-21,Hauts-de-France,sp98,2.101
-2026-07-21,Île-de-France,gazole,2.168
+2026-07-21,Île-de-France,gazole,2.169
 2026-07-21,Île-de-France,sp95,2.070
-2026-07-21,Île-de-France,e85,0.869
+2026-07-21,Île-de-France,e85,0.873
 2026-07-21,Île-de-France,gpl,1.029
 2026-07-21,Île-de-France,e10,2.048
 2026-07-21,Île-de-France,sp98,2.139
@@ -42594,7 +42594,7 @@ date,region,carburant,prix_median
 2026-07-27,Hauts-de-France,sp98,2.105
 2026-07-27,Île-de-France,gazole,2.211
 2026-07-27,Île-de-France,sp95,2.077
-2026-07-27,Île-de-France,e85,0.873
+2026-07-27,Île-de-France,e85,0.874
 2026-07-27,Île-de-France,gpl,1.032
 2026-07-27,Île-de-France,e10,2.009
 2026-07-27,Île-de-France,sp98,2.109
@@ -42672,7 +42672,7 @@ date,region,carburant,prix_median
 2026-07-28,Île-de-France,e85,0.874
 2026-07-28,Île-de-France,gpl,1.032
 2026-07-28,Île-de-France,e10,2.004
-2026-07-28,Île-de-France,sp98,2.104
+2026-07-28,Île-de-France,sp98,2.103
 2026-07-28,Normandie,gazole,2.183
 2026-07-28,Normandie,sp95,2.069
 2026-07-28,Normandie,e85,0.819
@@ -42963,7 +42963,7 @@ date,region,carburant,prix_median
 2026-08-01,Hauts-de-France,gpl,0.999
 2026-08-01,Hauts-de-France,e10,1.999
 2026-08-01,Hauts-de-France,sp98,2.099
-2026-08-01,Île-de-France,gazole,2.233
+2026-08-01,Île-de-France,gazole,2.234
 2026-08-01,Île-de-France,sp95,2.077
 2026-08-01,Île-de-France,e85,0.873
 2026-08-01,Île-de-France,gpl,1.024
@@ -43412,7 +43412,7 @@ date,region,carburant,prix_median
 2026-08-07,Île-de-France,e85,0.874
 2026-08-07,Île-de-France,gpl,1.024
 2026-08-07,Île-de-France,e10,1.979
-2026-08-07,Île-de-France,sp98,2.014
+2026-08-07,Île-de-France,sp98,2.013
 2026-08-07,Normandie,gazole,2.155
 2026-08-07,Normandie,sp95,2.023
 2026-08-07,Normandie,e85,0.829
@@ -43853,7 +43853,7 @@ date,region,carburant,prix_median
 2026-08-13,Hauts-de-France,sp98,2.032
 2026-08-13,Île-de-France,gazole,2.208
 2026-08-13,Île-de-France,sp95,2.019
-2026-08-13,Île-de-France,e85,0.879
+2026-08-13,Île-de-France,e85,0.881
 2026-08-13,Île-de-France,gpl,1.019
 2026-08-13,Île-de-France,e10,1.990
 2026-08-13,Île-de-France,sp98,2.050
@@ -43925,7 +43925,7 @@ date,region,carburant,prix_median
 2026-08-14,Hauts-de-France,gpl,1.018
 2026-08-14,Hauts-de-France,e10,1.972
 2026-08-14,Hauts-de-France,sp98,2.050
-2026-08-14,Île-de-France,gazole,2.211
+2026-08-14,Île-de-France,gazole,2.212
 2026-08-14,Île-de-France,sp95,2.034
 2026-08-14,Île-de-France,e85,0.879
 2026-08-14,Île-de-France,gpl,1.019
@@ -44149,7 +44149,7 @@ date,region,carburant,prix_median
 2026-08-17,Hauts-de-France,sp98,2.060
 2026-08-17,Île-de-France,gazole,2.209
 2026-08-17,Île-de-France,sp95,2.041
-2026-08-17,Île-de-France,e85,0.879
+2026-08-17,Île-de-France,e85,0.881
 2026-08-17,Île-de-France,gpl,1.019
 2026-08-17,Île-de-France,e10,1.990
 2026-08-17,Île-de-France,sp98,2.069
@@ -44223,7 +44223,7 @@ date,region,carburant,prix_median
 2026-08-18,Hauts-de-France,sp98,2.069
 2026-08-18,Île-de-France,gazole,2.218
 2026-08-18,Île-de-France,sp95,2.049
-2026-08-18,Île-de-France,e85,0.879
+2026-08-18,Île-de-France,e85,0.881
 2026-08-18,Île-de-France,gpl,1.022
 2026-08-18,Île-de-France,e10,1.990
 2026-08-18,Île-de-France,sp98,2.077
@@ -44297,7 +44297,7 @@ date,region,carburant,prix_median
 2026-08-19,Hauts-de-France,sp98,2.075
 2026-08-19,Île-de-France,gazole,2.225
 2026-08-19,Île-de-France,sp95,2.055
-2026-08-19,Île-de-France,e85,0.879
+2026-08-19,Île-de-France,e85,0.881
 2026-08-19,Île-de-France,gpl,1.022
 2026-08-19,Île-de-France,e10,1.990
 2026-08-19,Île-de-France,sp98,2.079
@@ -44371,7 +44371,7 @@ date,region,carburant,prix_median
 2026-08-20,Hauts-de-France,sp98,2.079
 2026-08-20,Île-de-France,gazole,2.230
 2026-08-20,Île-de-France,sp95,2.059
-2026-08-20,Île-de-France,e85,0.882
+2026-08-20,Île-de-France,e85,0.883
 2026-08-20,Île-de-France,gpl,1.022
 2026-08-20,Île-de-France,e10,1.990
 2026-08-20,Île-de-France,sp98,2.086
@@ -44444,11 +44444,11 @@ date,region,carburant,prix_median
 2026-08-21,Hauts-de-France,gpl,1.018
 2026-08-21,Hauts-de-France,e10,1.990
 2026-08-21,Hauts-de-France,sp98,2.088
-2026-08-21,Île-de-France,gazole,2.234
+2026-08-21,Île-de-France,gazole,2.235
 2026-08-21,Île-de-France,sp95,2.063
 2026-08-21,Île-de-France,e85,0.884
 2026-08-21,Île-de-France,gpl,1.018
-2026-08-21,Île-de-France,e10,1.993
+2026-08-21,Île-de-France,e10,1.992
 2026-08-21,Île-de-France,sp98,2.090
 2026-08-21,Normandie,gazole,2.208
 2026-08-21,Normandie,sp95,2.052
@@ -45044,7 +45044,7 @@ date,region,carburant,prix_median
 2026-08-29,Île-de-France,sp95,2.079
 2026-08-29,Île-de-France,e85,0.882
 2026-08-29,Île-de-France,gpl,0.999
-2026-08-29,Île-de-France,e10,2.008
+2026-08-29,Île-de-France,e10,2.007
 2026-08-29,Île-de-France,sp98,2.118
 2026-08-29,Normandie,gazole,2.184
 2026-08-29,Normandie,sp95,2.069
@@ -45190,7 +45190,7 @@ date,region,carburant,prix_median
 2026-08-31,Hauts-de-France,sp98,2.109
 2026-08-31,Île-de-France,gazole,2.208
 2026-08-31,Île-de-France,sp95,2.097
-2026-08-31,Île-de-France,e85,0.876
+2026-08-31,Île-de-France,e85,0.882
 2026-08-31,Île-de-France,gpl,1.015
 2026-08-31,Île-de-France,e10,2.018
 2026-08-31,Île-de-France,sp98,2.129
@@ -45415,7 +45415,7 @@ date,region,carburant,prix_median
 2026-09-03,Île-de-France,e85,0.884
 2026-09-03,Île-de-France,gpl,1.018
 2026-09-03,Île-de-France,e10,2.091
-2026-09-03,Île-de-France,sp98,2.197
+2026-09-03,Île-de-France,sp98,2.196
 2026-09-03,Normandie,gazole,2.219
 2026-09-03,Normandie,sp95,2.139
 2026-09-03,Normandie,e85,0.839
@@ -45486,7 +45486,7 @@ date,region,carburant,prix_median
 2026-09-04,Hauts-de-France,sp98,2.195
 2026-09-04,Île-de-France,gazole,2.250
 2026-09-04,Île-de-France,sp95,2.199
-2026-09-04,Île-de-France,e85,0.885
+2026-09-04,Île-de-France,e85,0.886
 2026-09-04,Île-de-France,gpl,1.018
 2026-09-04,Île-de-France,e10,2.114
 2026-09-04,Île-de-France,sp98,2.219
@@ -45560,9 +45560,9 @@ date,region,carburant,prix_median
 2026-09-05,Hauts-de-France,sp98,2.204
 2026-09-05,Île-de-France,gazole,2.259
 2026-09-05,Île-de-France,sp95,2.200
-2026-09-05,Île-de-France,e85,0.885
+2026-09-05,Île-de-France,e85,0.886
 2026-09-05,Île-de-France,gpl,1.009
-2026-09-05,Île-de-France,e10,2.126
+2026-09-05,Île-de-France,e10,2.125
 2026-09-05,Île-de-France,sp98,2.238
 2026-09-05,Normandie,gazole,2.259
 2026-09-05,Normandie,sp95,2.189
@@ -45637,7 +45637,7 @@ date,region,carburant,prix_median
 2026-09-06,Île-de-France,e85,0.886
 2026-09-06,Île-de-France,gpl,1.009
 2026-09-06,Île-de-France,e10,2.128
-2026-09-06,Île-de-France,sp98,2.239
+2026-09-06,Île-de-France,sp98,2.238
 2026-09-06,Normandie,gazole,2.259
 2026-09-06,Normandie,sp95,2.189
 2026-09-06,Normandie,e85,0.849
@@ -45711,7 +45711,7 @@ date,region,carburant,prix_median
 2026-09-07,Île-de-France,sp95,2.226
 2026-09-07,Île-de-France,e85,0.887
 2026-09-07,Île-de-France,gpl,1.009
-2026-09-07,Île-de-France,e10,2.142
+2026-09-07,Île-de-France,e10,2.141
 2026-09-07,Île-de-France,sp98,2.249
 2026-09-07,Normandie,gazole,2.269
 2026-09-07,Normandie,sp95,2.209
@@ -45858,7 +45858,7 @@ date,region,carburant,prix_median
 2026-09-09,Hauts-de-France,sp98,2.240
 2026-09-09,Île-de-France,gazole,2.279
 2026-09-09,Île-de-France,sp95,2.221
-2026-09-09,Île-de-France,e85,0.886
+2026-09-09,Île-de-France,e85,0.887
 2026-09-09,Île-de-France,gpl,1.009
 2026-09-09,Île-de-France,e10,2.149
 2026-09-09,Île-de-France,sp98,2.250
@@ -46078,7 +46078,7 @@ date,region,carburant,prix_median
 2026-09-12,Hauts-de-France,gpl,1.009
 2026-09-12,Hauts-de-France,e10,2.119
 2026-09-12,Hauts-de-France,sp98,2.225
-2026-09-12,Île-de-France,gazole,2.298
+2026-09-12,Île-de-France,gazole,2.297
 2026-09-12,Île-de-France,sp95,2.199
 2026-09-12,Île-de-France,e85,0.884
 2026-09-12,Île-de-France,gpl,0.999
@@ -46157,7 +46157,7 @@ date,region,carburant,prix_median
 2026-09-13,Île-de-France,e85,0.884
 2026-09-13,Île-de-France,gpl,0.999
 2026-09-13,Île-de-France,e10,2.135
-2026-09-13,Île-de-France,sp98,2.230
+2026-09-13,Île-de-France,sp98,2.229
 2026-09-13,Normandie,gazole,2.299
 2026-09-13,Normandie,sp95,2.209
 2026-09-13,Normandie,e85,0.849
@@ -46306,7 +46306,7 @@ date,region,carburant,prix_median
 2026-09-15,Île-de-France,sp95,2.225
 2026-09-15,Île-de-France,e85,0.885
 2026-09-15,Île-de-France,gpl,0.999
-2026-09-15,Île-de-France,e10,2.150
+2026-09-15,Île-de-France,e10,2.149
 2026-09-15,Île-de-France,sp98,2.240
 2026-09-15,Normandie,gazole,2.349
 2026-09-15,Normandie,sp95,2.209
@@ -46379,7 +46379,7 @@ date,region,carburant,prix_median
 2026-09-16,Hauts-de-France,sp98,2.249
 2026-09-16,Île-de-France,gazole,2.365
 2026-09-16,Île-de-France,sp95,2.249
-2026-09-16,Île-de-France,e85,0.882
+2026-09-16,Île-de-France,e85,0.883
 2026-09-16,Île-de-France,gpl,0.999
 2026-09-16,Île-de-France,e10,2.165
 2026-09-16,Île-de-France,sp98,2.263
@@ -46457,7 +46457,7 @@ date,region,carburant,prix_median
 2026-09-17,Île-de-France,e85,0.883
 2026-09-17,Île-de-France,gpl,0.999
 2026-09-17,Île-de-France,e10,2.186
-2026-09-17,Île-de-France,sp98,2.282
+2026-09-17,Île-de-France,sp98,2.279
 2026-09-17,Normandie,gazole,2.398
 2026-09-17,Normandie,sp95,2.239
 2026-09-17,Normandie,e85,0.859
@@ -46527,12 +46527,12 @@ date,region,carburant,prix_median
 2026-09-18,Hauts-de-France,gpl,1.009
 2026-09-18,Hauts-de-France,e10,2.157
 2026-09-18,Hauts-de-France,sp98,2.262
-2026-09-18,Île-de-France,gazole,2.400
+2026-09-18,Île-de-France,gazole,2.399
 2026-09-18,Île-de-France,sp95,2.244
-2026-09-18,Île-de-France,e85,0.881
+2026-09-18,Île-de-France,e85,0.882
 2026-09-18,Île-de-France,gpl,0.999
 2026-09-18,Île-de-France,e10,2.172
-2026-09-18,Île-de-France,sp98,2.278
+2026-09-18,Île-de-France,sp98,2.277
 2026-09-18,Normandie,gazole,2.409
 2026-09-18,Normandie,sp95,2.249
 2026-09-18,Normandie,e85,0.859
@@ -46677,7 +46677,7 @@ date,region,carburant,prix_median
 2026-09-20,Hauts-de-France,gpl,1.009
 2026-09-20,Hauts-de-France,e10,2.157
 2026-09-20,Hauts-de-France,sp98,2.260
-2026-09-20,Île-de-France,gazole,2.402
+2026-09-20,Île-de-France,gazole,2.401
 2026-09-20,Île-de-France,sp95,2.239
 2026-09-20,Île-de-France,e85,0.880
 2026-09-20,Île-de-France,gpl,1.008
@@ -46973,12 +46973,12 @@ date,region,carburant,prix_median
 2026-09-24,Hauts-de-France,gpl,0.999
 2026-09-24,Hauts-de-France,e10,2.139
 2026-09-24,Hauts-de-France,sp98,2.249
-2026-09-24,Île-de-France,gazole,2.387
+2026-09-24,Île-de-France,gazole,2.385
 2026-09-24,Île-de-France,sp95,2.225
 2026-09-24,Île-de-France,e85,0.885
 2026-09-24,Île-de-France,gpl,1.009
-2026-09-24,Île-de-France,e10,2.158
-2026-09-24,Île-de-France,sp98,2.251
+2026-09-24,Île-de-France,e10,2.157
+2026-09-24,Île-de-France,sp98,2.250
 2026-09-24,Normandie,gazole,2.392
 2026-09-24,Normandie,sp95,2.222
 2026-09-24,Normandie,e85,0.859
@@ -47053,7 +47053,7 @@ date,region,carburant,prix_median
 2026-09-25,Île-de-France,e85,0.889
 2026-09-25,Île-de-France,gpl,1.009
 2026-09-25,Île-de-France,e10,2.152
-2026-09-25,Île-de-France,sp98,2.252
+2026-09-25,Île-de-France,sp98,2.251
 2026-09-25,Normandie,gazole,2.389
 2026-09-25,Normandie,sp95,2.219
 2026-09-25,Normandie,e85,0.863
@@ -47128,7 +47128,7 @@ date,region,carburant,prix_median
 2026-09-26,Île-de-France,e85,0.889
 2026-09-26,Île-de-France,gpl,1.009
 2026-09-26,Île-de-France,e10,2.152
-2026-09-26,Île-de-France,sp98,2.253
+2026-09-26,Île-de-France,sp98,2.252
 2026-09-26,Normandie,gazole,2.386
 2026-09-26,Normandie,sp95,2.219
 2026-09-26,Normandie,e85,0.865
@@ -47203,7 +47203,7 @@ date,region,carburant,prix_median
 2026-09-27,Île-de-France,e85,0.889
 2026-09-27,Île-de-France,gpl,1.008
 2026-09-27,Île-de-France,e10,2.152
-2026-09-27,Île-de-France,sp98,2.255
+2026-09-27,Île-de-France,sp98,2.254
 2026-09-27,Normandie,gazole,2.385
 2026-09-27,Normandie,sp95,2.219
 2026-09-27,Normandie,e85,0.865
@@ -47274,9 +47274,9 @@ date,region,carburant,prix_median
 2026-09-28,Hauts-de-France,sp98,2.255
 2026-09-28,Île-de-France,gazole,2.385
 2026-09-28,Île-de-France,sp95,2.233
-2026-09-28,Île-de-France,e85,0.884
+2026-09-28,Île-de-France,e85,0.885
 2026-09-28,Île-de-France,gpl,0.999
-2026-09-28,Île-de-France,e10,2.164
+2026-09-28,Île-de-France,e10,2.163
 2026-09-28,Île-de-France,sp98,2.259
 2026-09-28,Normandie,gazole,2.385
 2026-09-28,Normandie,sp95,2.221
@@ -47649,7 +47649,7 @@ date,region,carburant,prix_median
 2026-10-03,Île-de-France,sp95,2.207
 2026-10-03,Île-de-France,e85,0.894
 2026-10-03,Île-de-France,gpl,1.009
-2026-10-03,Île-de-France,e10,2.151
+2026-10-03,Île-de-France,e10,2.150
 2026-10-03,Île-de-France,sp98,2.249
 2026-10-03,Normandie,gazole,2.359
 2026-10-03,Normandie,sp95,2.209
@@ -47867,9 +47867,9 @@ date,region,carburant,prix_median
 2026-10-06,Hauts-de-France,gpl,0.999
 2026-10-06,Hauts-de-France,e10,2.133
 2026-10-06,Hauts-de-France,sp98,2.239
-2026-10-06,Île-de-France,gazole,2.359
+2026-10-06,Île-de-France,gazole,2.358
 2026-10-06,Île-de-France,sp95,2.211
-2026-10-06,Île-de-France,e85,0.896
+2026-10-06,Île-de-France,e85,0.897
 2026-10-06,Île-de-France,gpl,1.009
 2026-10-06,Île-de-France,e10,2.154
 2026-10-06,Île-de-France,sp98,2.250
@@ -48096,7 +48096,7 @@ date,region,carburant,prix_median
 2026-10-09,Île-de-France,sp95,2.228
 2026-10-09,Île-de-France,e85,0.912
 2026-10-09,Île-de-France,gpl,1.029
-2026-10-09,Île-de-France,e10,2.149
+2026-10-09,Île-de-France,e10,2.148
 2026-10-09,Île-de-France,sp98,2.249
 2026-10-09,Normandie,gazole,2.323
 2026-10-09,Normandie,sp95,2.217
@@ -48244,7 +48244,7 @@ date,region,carburant,prix_median
 2026-10-11,Hauts-de-France,sp98,2.255
 2026-10-11,Île-de-France,gazole,2.339
 2026-10-11,Île-de-France,sp95,2.227
-2026-10-11,Île-de-France,e85,0.926
+2026-10-11,Île-de-France,e85,0.929
 2026-10-11,Île-de-France,gpl,1.039
 2026-10-11,Île-de-France,e10,2.158
 2026-10-11,Île-de-France,sp98,2.259
@@ -48317,7 +48317,7 @@ date,region,carburant,prix_median
 2026-10-12,Hauts-de-France,gpl,1.022
 2026-10-12,Hauts-de-France,e10,2.150
 2026-10-12,Hauts-de-France,sp98,2.260
-2026-10-12,Île-de-France,gazole,2.350
+2026-10-12,Île-de-France,gazole,2.349
 2026-10-12,Île-de-France,sp95,2.231
 2026-10-12,Île-de-France,e85,0.929
 2026-10-12,Île-de-France,gpl,1.039
@@ -48396,7 +48396,7 @@ date,region,carburant,prix_median
 2026-10-13,Île-de-France,sp95,2.246
 2026-10-13,Île-de-France,e85,0.939
 2026-10-13,Île-de-France,gpl,1.054
-2026-10-13,Île-de-France,e10,2.177
+2026-10-13,Île-de-France,e10,2.176
 2026-10-13,Île-de-France,sp98,2.285
 2026-10-13,Normandie,gazole,2.342
 2026-10-13,Normandie,sp95,2.239
@@ -48466,7 +48466,7 @@ date,region,carburant,prix_median
 2026-10-14,Hauts-de-France,gpl,1.035
 2026-10-14,Hauts-de-France,e10,2.177
 2026-10-14,Hauts-de-France,sp98,2.279
-2026-10-14,Île-de-France,gazole,2.356
+2026-10-14,Île-de-France,gazole,2.355
 2026-10-14,Île-de-France,sp95,2.260
 2026-10-14,Île-de-France,e85,0.939
 2026-10-14,Île-de-France,gpl,1.055
@@ -48910,7 +48910,7 @@ date,region,carburant,prix_median
 2026-10-20,Hauts-de-France,gpl,1.042
 2026-10-20,Hauts-de-France,e10,2.147
 2026-10-20,Hauts-de-France,sp98,2.259
-2026-10-20,Île-de-France,gazole,2.366
+2026-10-20,Île-de-France,gazole,2.364
 2026-10-20,Île-de-France,sp95,2.215
 2026-10-20,Île-de-France,e85,0.932
 2026-10-20,Île-de-France,gpl,1.059
@@ -49058,7 +49058,7 @@ date,region,carburant,prix_median
 2026-10-22,Hauts-de-France,gpl,1.039
 2026-10-22,Hauts-de-France,e10,2.129
 2026-10-22,Hauts-de-France,sp98,2.249
-2026-10-22,Île-de-France,gazole,2.370
+2026-10-22,Île-de-France,gazole,2.369
 2026-10-22,Île-de-France,sp95,2.199
 2026-10-22,Île-de-France,e85,0.933
 2026-10-22,Île-de-France,gpl,1.059
@@ -49210,7 +49210,7 @@ date,region,carburant,prix_median
 2026-10-24,Île-de-France,sp95,2.189
 2026-10-24,Île-de-France,e85,0.933
 2026-10-24,Île-de-France,gpl,1.059
-2026-10-24,Île-de-France,e10,2.107
+2026-10-24,Île-de-France,e10,2.105
 2026-10-24,Île-de-France,sp98,2.229
 2026-10-24,Normandie,gazole,2.369
 2026-10-24,Normandie,sp95,2.196
@@ -49728,7 +49728,7 @@ date,region,carburant,prix_median
 2026-10-31,Île-de-France,sp95,2.159
 2026-10-31,Île-de-France,e85,0.924
 2026-10-31,Île-de-France,gpl,1.064
-2026-10-31,Île-de-France,e10,2.080
+2026-10-31,Île-de-France,e10,2.079
 2026-10-31,Île-de-France,sp98,2.199
 2026-10-31,Normandie,gazole,2.390
 2026-10-31,Normandie,sp95,2.149
@@ -50024,7 +50024,7 @@ date,region,carburant,prix_median
 2026-11-04,Île-de-France,sp95,2.099
 2026-11-04,Île-de-France,e85,0.924
 2026-11-04,Île-de-France,gpl,1.070
-2026-11-04,Île-de-France,e10,2.037
+2026-11-04,Île-de-France,e10,2.036
 2026-11-04,Île-de-France,sp98,2.162
 2026-11-04,Normandie,gazole,2.222
 2026-11-04,Normandie,sp95,2.116
@@ -50094,7 +50094,7 @@ date,region,carburant,prix_median
 2026-11-05,Hauts-de-France,gpl,1.059
 2026-11-05,Hauts-de-France,e10,2.028
 2026-11-05,Hauts-de-France,sp98,2.145
-2026-11-05,Île-de-France,gazole,2.245
+2026-11-05,Île-de-France,gazole,2.246
 2026-11-05,Île-de-France,sp95,2.089
 2026-11-05,Île-de-France,e85,0.923
 2026-11-05,Île-de-France,gpl,1.069
@@ -50909,7 +50909,7 @@ date,region,carburant,prix_median
 2026-11-16,Hauts-de-France,gpl,1.076
 2026-11-16,Hauts-de-France,e10,1.959
 2026-11-16,Hauts-de-France,sp98,2.045
-2026-11-16,Île-de-France,gazole,2.152
+2026-11-16,Île-de-France,gazole,2.155
 2026-11-16,Île-de-France,sp95,1.999
 2026-11-16,Île-de-France,e85,0.916
 2026-11-16,Île-de-France,gpl,1.084
@@ -51138,7 +51138,7 @@ date,region,carburant,prix_median
 2026-11-19,Île-de-France,sp95,1.997
 2026-11-19,Île-de-France,e85,0.914
 2026-11-19,Île-de-France,gpl,1.094
-2026-11-19,Île-de-France,e10,1.985
+2026-11-19,Île-de-France,e10,1.987
 2026-11-19,Île-de-France,sp98,2.019
 2026-11-19,Normandie,gazole,2.099
 2026-11-19,Normandie,sp95,1.999
@@ -51288,7 +51288,7 @@ date,region,carburant,prix_median
 2026-11-21,Île-de-France,sp95,1.980
 2026-11-21,Île-de-France,e85,0.919
 2026-11-21,Île-de-France,gpl,1.098
-2026-11-21,Île-de-France,e10,1.971
+2026-11-21,Île-de-France,e10,1.972
 2026-11-21,Île-de-France,sp98,1.999
 2026-11-21,Normandie,gazole,2.089
 2026-11-21,Normandie,sp95,1.990
@@ -53341,7 +53341,7 @@ date,region,carburant,prix_median
 2026-12-18,"Provence-Alpes-Côte d'Azur",gpl,1.083
 2026-12-18,"Provence-Alpes-Côte d'Azur",e10,1.899
 2026-12-18,"Provence-Alpes-Côte d'Azur",sp98,1.990
-2026-12-19,Auvergne-Rhône-Alpes,gazole,1.910
+2026-12-19,Auvergne-Rhône-Alpes,gazole,1.911
 2026-12-19,Auvergne-Rhône-Alpes,sp95,1.979
 2026-12-19,Auvergne-Rhône-Alpes,e85,0.859
 2026-12-19,Auvergne-Rhône-Alpes,gpl,1.090
@@ -53368,7 +53368,7 @@ date,region,carburant,prix_median
 2026-12-19,Corse,gazole,1.988
 2026-12-19,Corse,sp95,1.980
 2026-12-19,Corse,gpl,1.380
-2026-12-19,"Grand Est",gazole,1.934
+2026-12-19,"Grand Est",gazole,1.933
 2026-12-19,"Grand Est",sp95,1.958
 2026-12-19,"Grand Est",e85,0.869
 2026-12-19,"Grand Est",gpl,1.049
@@ -53380,7 +53380,7 @@ date,region,carburant,prix_median
 2026-12-19,Hauts-de-France,gpl,1.076
 2026-12-19,Hauts-de-France,e10,1.839
 2026-12-19,Hauts-de-France,sp98,1.949
-2026-12-19,Île-de-France,gazole,1.969
+2026-12-19,Île-de-France,gazole,1.965
 2026-12-19,Île-de-France,sp95,1.925
 2026-12-19,Île-de-France,e85,0.911
 2026-12-19,Île-de-France,gpl,1.095
@@ -53416,3 +53416,78 @@ date,region,carburant,prix_median
 2026-12-19,"Provence-Alpes-Côte d'Azur",gpl,1.089
 2026-12-19,"Provence-Alpes-Côte d'Azur",e10,1.898
 2026-12-19,"Provence-Alpes-Côte d'Azur",sp98,1.990
+2026-12-20,Auvergne-Rhône-Alpes,gazole,1.912
+2026-12-20,Auvergne-Rhône-Alpes,sp95,1.979
+2026-12-20,Auvergne-Rhône-Alpes,e85,0.859
+2026-12-20,Auvergne-Rhône-Alpes,gpl,1.090
+2026-12-20,Auvergne-Rhône-Alpes,e10,1.899
+2026-12-20,Auvergne-Rhône-Alpes,sp98,1.999
+2026-12-20,Bourgogne-Franche-Comté,gazole,1.939
+2026-12-20,Bourgogne-Franche-Comté,sp95,1.990
+2026-12-20,Bourgogne-Franche-Comté,e85,0.858
+2026-12-20,Bourgogne-Franche-Comté,gpl,1.098
+2026-12-20,Bourgogne-Franche-Comté,e10,1.898
+2026-12-20,Bourgogne-Franche-Comté,sp98,1.999
+2026-12-20,Bretagne,gazole,1.842
+2026-12-20,Bretagne,sp95,1.899
+2026-12-20,Bretagne,e85,0.839
+2026-12-20,Bretagne,gpl,1.025
+2026-12-20,Bretagne,e10,1.819
+2026-12-20,Bretagne,sp98,1.935
+2026-12-20,"Centre-Val de Loire",gazole,1.889
+2026-12-20,"Centre-Val de Loire",sp95,1.939
+2026-12-20,"Centre-Val de Loire",e85,0.859
+2026-12-20,"Centre-Val de Loire",gpl,1.049
+2026-12-20,"Centre-Val de Loire",e10,1.859
+2026-12-20,"Centre-Val de Loire",sp98,1.965
+2026-12-20,Corse,gazole,1.988
+2026-12-20,Corse,sp95,1.980
+2026-12-20,Corse,gpl,1.380
+2026-12-20,"Grand Est",gazole,1.934
+2026-12-20,"Grand Est",sp95,1.959
+2026-12-20,"Grand Est",e85,0.869
+2026-12-20,"Grand Est",gpl,1.049
+2026-12-20,"Grand Est",e10,1.870
+2026-12-20,"Grand Est",sp98,1.989
+2026-12-20,Hauts-de-France,gazole,1.896
+2026-12-20,Hauts-de-France,sp95,1.919
+2026-12-20,Hauts-de-France,e85,0.849
+2026-12-20,Hauts-de-France,gpl,1.077
+2026-12-20,Hauts-de-France,e10,1.839
+2026-12-20,Hauts-de-France,sp98,1.949
+2026-12-20,Île-de-France,gazole,1.965
+2026-12-20,Île-de-France,sp95,1.925
+2026-12-20,Île-de-France,e85,0.911
+2026-12-20,Île-de-France,gpl,1.095
+2026-12-20,Île-de-France,e10,1.879
+2026-12-20,Île-de-France,sp98,1.980
+2026-12-20,Normandie,gazole,1.885
+2026-12-20,Normandie,sp95,1.929
+2026-12-20,Normandie,e85,0.850
+2026-12-20,Normandie,gpl,1.049
+2026-12-20,Normandie,e10,1.849
+2026-12-20,Normandie,sp98,1.959
+2026-12-20,Nouvelle-Aquitaine,gazole,1.888
+2026-12-20,Nouvelle-Aquitaine,sp95,1.929
+2026-12-20,Nouvelle-Aquitaine,e85,0.839
+2026-12-20,Nouvelle-Aquitaine,gpl,1.079
+2026-12-20,Nouvelle-Aquitaine,e10,1.839
+2026-12-20,Nouvelle-Aquitaine,sp98,1.963
+2026-12-20,Occitanie,gazole,1.899
+2026-12-20,Occitanie,sp95,1.965
+2026-12-20,Occitanie,e85,0.858
+2026-12-20,Occitanie,gpl,1.098
+2026-12-20,Occitanie,e10,1.889
+2026-12-20,Occitanie,sp98,1.990
+2026-12-20,"Pays de la Loire",gazole,1.859
+2026-12-20,"Pays de la Loire",sp95,1.929
+2026-12-20,"Pays de la Loire",e85,0.839
+2026-12-20,"Pays de la Loire",gpl,1.060
+2026-12-20,"Pays de la Loire",e10,1.829
+2026-12-20,"Pays de la Loire",sp98,1.949
+2026-12-20,"Provence-Alpes-Côte d'Azur",gazole,1.934
+2026-12-20,"Provence-Alpes-Côte d'Azur",sp95,1.979
+2026-12-20,"Provence-Alpes-Côte d'Azur",e85,0.879
+2026-12-20,"Provence-Alpes-Côte d'Azur",gpl,1.089
+2026-12-20,"Provence-Alpes-Côte d'Azur",e10,1.899
+2026-12-20,"Provence-Alpes-Côte d'Azur",sp98,1.990
