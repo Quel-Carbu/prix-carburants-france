@@ -29643,7 +29643,7 @@ date,region,carburant,prix_median
 2026-02-03,"Pays de la Loire",gpl,0.915
 2026-02-03,"Pays de la Loire",e10,1.638
 2026-02-03,"Pays de la Loire",sp98,1.739
-2026-02-03,"Provence-Alpes-Côte d'Azur",gazole,1.675
+2026-02-03,"Provence-Alpes-Côte d'Azur",gazole,1.676
 2026-02-03,"Provence-Alpes-Côte d'Azur",sp95,1.749
 2026-02-03,"Provence-Alpes-Côte d'Azur",e85,0.773
 2026-02-03,"Provence-Alpes-Côte d'Azur",gpl,0.959
@@ -31199,7 +31199,7 @@ date,region,carburant,prix_median
 2026-02-24,"Pays de la Loire",gpl,0.919
 2026-02-24,"Pays de la Loire",e10,1.649
 2026-02-24,"Pays de la Loire",sp98,1.759
-2026-02-24,"Provence-Alpes-Côte d'Azur",gazole,1.692
+2026-02-24,"Provence-Alpes-Côte d'Azur",gazole,1.693
 2026-02-24,"Provence-Alpes-Côte d'Azur",sp95,1.770
 2026-02-24,"Provence-Alpes-Côte d'Azur",e85,0.769
 2026-02-24,"Provence-Alpes-Côte d'Azur",gpl,0.969
@@ -32021,7 +32021,7 @@ date,region,carburant,prix_median
 2026-03-07,"Provence-Alpes-Côte d'Azur",sp95,1.890
 2026-03-07,"Provence-Alpes-Côte d'Azur",e85,0.789
 2026-03-07,"Provence-Alpes-Côte d'Azur",gpl,0.963
-2026-03-07,"Provence-Alpes-Côte d'Azur",e10,1.828
+2026-03-07,"Provence-Alpes-Côte d'Azur",e10,1.829
 2026-03-07,"Provence-Alpes-Côte d'Azur",sp98,1.939
 2026-03-08,Auvergne-Rhône-Alpes,gazole,1.989
 2026-03-08,Auvergne-Rhône-Alpes,sp95,1.909
@@ -32321,7 +32321,7 @@ date,region,carburant,prix_median
 2026-03-11,"Provence-Alpes-Côte d'Azur",sp95,1.934
 2026-03-11,"Provence-Alpes-Côte d'Azur",e85,0.799
 2026-03-11,"Provence-Alpes-Côte d'Azur",gpl,0.963
-2026-03-11,"Provence-Alpes-Côte d'Azur",e10,1.879
+2026-03-11,"Provence-Alpes-Côte d'Azur",e10,1.880
 2026-03-11,"Provence-Alpes-Côte d'Azur",sp98,1.989
 2026-03-12,Auvergne-Rhône-Alpes,gazole,2.024
 2026-03-12,Auvergne-Rhône-Alpes,sp95,1.950
@@ -33214,7 +33214,7 @@ date,region,carburant,prix_median
 2026-03-23,"Pays de la Loire",gpl,0.923
 2026-03-23,"Pays de la Loire",e10,1.957
 2026-03-23,"Pays de la Loire",sp98,2.010
-2026-03-23,"Provence-Alpes-Côte d'Azur",gazole,2.168
+2026-03-23,"Provence-Alpes-Côte d'Azur",gazole,2.169
 2026-03-23,"Provence-Alpes-Côte d'Azur",sp95,2.059
 2026-03-23,"Provence-Alpes-Côte d'Azur",e85,0.825
 2026-03-23,"Provence-Alpes-Côte d'Azur",gpl,0.969
@@ -33589,7 +33589,7 @@ date,region,carburant,prix_median
 2026-03-28,"Pays de la Loire",gpl,0.929
 2026-03-28,"Pays de la Loire",e10,1.949
 2026-03-28,"Pays de la Loire",sp98,2.028
-2026-03-28,"Provence-Alpes-Côte d'Azur",gazole,2.210
+2026-03-28,"Provence-Alpes-Côte d'Azur",gazole,2.214
 2026-03-28,"Provence-Alpes-Côte d'Azur",sp95,2.049
 2026-03-28,"Provence-Alpes-Côte d'Azur",e85,0.825
 2026-03-28,"Provence-Alpes-Côte d'Azur",gpl,0.989
@@ -33739,7 +33739,7 @@ date,region,carburant,prix_median
 2026-03-30,"Pays de la Loire",gpl,0.939
 2026-03-30,"Pays de la Loire",e10,1.949
 2026-03-30,"Pays de la Loire",sp98,2.029
-2026-03-30,"Provence-Alpes-Côte d'Azur",gazole,2.231
+2026-03-30,"Provence-Alpes-Côte d'Azur",gazole,2.232
 2026-03-30,"Provence-Alpes-Côte d'Azur",sp95,2.049
 2026-03-30,"Provence-Alpes-Côte d'Azur",e85,0.825
 2026-03-30,"Provence-Alpes-Côte d'Azur",gpl,0.989
@@ -34341,7 +34341,7 @@ date,region,carburant,prix_median
 2026-04-07,"Provence-Alpes-Côte d'Azur",sp95,2.099
 2026-04-07,"Provence-Alpes-Côte d'Azur",e85,0.843
 2026-04-07,"Provence-Alpes-Côte d'Azur",gpl,1.024
-2026-04-07,"Provence-Alpes-Côte d'Azur",e10,2.010
+2026-04-07,"Provence-Alpes-Côte d'Azur",e10,2.012
 2026-04-07,"Provence-Alpes-Côte d'Azur",sp98,2.128
 2026-04-08,Auvergne-Rhône-Alpes,gazole,2.439
 2026-04-08,Auvergne-Rhône-Alpes,sp95,2.099
@@ -34411,7 +34411,7 @@ date,region,carburant,prix_median
 2026-04-08,"Pays de la Loire",gpl,0.999
 2026-04-08,"Pays de la Loire",e10,1.990
 2026-04-08,"Pays de la Loire",sp98,2.074
-2026-04-08,"Provence-Alpes-Côte d'Azur",gazole,2.415
+2026-04-08,"Provence-Alpes-Côte d'Azur",gazole,2.414
 2026-04-08,"Provence-Alpes-Côte d'Azur",sp95,2.099
 2026-04-08,"Provence-Alpes-Côte d'Azur",e85,0.843
 2026-04-08,"Provence-Alpes-Côte d'Azur",gpl,1.039
@@ -34709,7 +34709,7 @@ date,region,carburant,prix_median
 2026-04-12,"Pays de la Loire",gpl,0.999
 2026-04-12,"Pays de la Loire",e10,1.969
 2026-04-12,"Pays de la Loire",sp98,2.049
-2026-04-12,"Provence-Alpes-Côte d'Azur",gazole,2.312
+2026-04-12,"Provence-Alpes-Côte d'Azur",gazole,2.315
 2026-04-12,"Provence-Alpes-Côte d'Azur",sp95,2.057
 2026-04-12,"Provence-Alpes-Côte d'Azur",e85,0.849
 2026-04-12,"Provence-Alpes-Côte d'Azur",gpl,1.065
@@ -37619,11 +37619,11 @@ date,region,carburant,prix_median
 2026-05-21,"Pays de la Loire",gpl,1.029
 2026-05-21,"Pays de la Loire",e10,2.054
 2026-05-21,"Pays de la Loire",sp98,2.139
-2026-05-21,"Provence-Alpes-Côte d'Azur",gazole,2.139
+2026-05-21,"Provence-Alpes-Côte d'Azur",gazole,2.140
 2026-05-21,"Provence-Alpes-Côte d'Azur",sp95,2.129
 2026-05-21,"Provence-Alpes-Côte d'Azur",e85,0.849
 2026-05-21,"Provence-Alpes-Côte d'Azur",gpl,1.070
-2026-05-21,"Provence-Alpes-Côte d'Azur",e10,2.064
+2026-05-21,"Provence-Alpes-Côte d'Azur",e10,2.065
 2026-05-21,"Provence-Alpes-Côte d'Azur",sp98,2.166
 2026-05-22,Auvergne-Rhône-Alpes,gazole,2.139
 2026-05-22,Auvergne-Rhône-Alpes,sp95,2.129
@@ -37847,7 +37847,7 @@ date,region,carburant,prix_median
 2026-05-24,"Provence-Alpes-Côte d'Azur",sp95,2.129
 2026-05-24,"Provence-Alpes-Côte d'Azur",e85,0.853
 2026-05-24,"Provence-Alpes-Côte d'Azur",gpl,1.070
-2026-05-24,"Provence-Alpes-Côte d'Azur",e10,2.057
+2026-05-24,"Provence-Alpes-Côte d'Azur",e10,2.058
 2026-05-24,"Provence-Alpes-Côte d'Azur",sp98,2.163
 2026-05-25,Auvergne-Rhône-Alpes,gazole,2.109
 2026-05-25,Auvergne-Rhône-Alpes,sp95,2.129
@@ -38518,11 +38518,11 @@ date,region,carburant,prix_median
 2026-06-02,"Pays de la Loire",gpl,1.020
 2026-06-02,"Pays de la Loire",e10,1.969
 2026-06-02,"Pays de la Loire",sp98,2.046
-2026-06-02,"Provence-Alpes-Côte d'Azur",gazole,2.011
+2026-06-02,"Provence-Alpes-Côte d'Azur",gazole,2.019
 2026-06-02,"Provence-Alpes-Côte d'Azur",sp95,2.045
 2026-06-02,"Provence-Alpes-Côte d'Azur",e85,0.859
 2026-06-02,"Provence-Alpes-Côte d'Azur",gpl,1.050
-2026-06-02,"Provence-Alpes-Côte d'Azur",e10,1.989
+2026-06-02,"Provence-Alpes-Côte d'Azur",e10,1.990
 2026-06-02,"Provence-Alpes-Côte d'Azur",sp98,2.069
 2026-06-03,Auvergne-Rhône-Alpes,gazole,2.010
 2026-06-03,Auvergne-Rhône-Alpes,sp95,2.025
@@ -38596,7 +38596,7 @@ date,region,carburant,prix_median
 2026-06-03,"Provence-Alpes-Côte d'Azur",sp95,2.040
 2026-06-03,"Provence-Alpes-Côte d'Azur",e85,0.854
 2026-06-03,"Provence-Alpes-Côte d'Azur",gpl,1.050
-2026-06-03,"Provence-Alpes-Côte d'Azur",e10,1.980
+2026-06-03,"Provence-Alpes-Côte d'Azur",e10,1.981
 2026-06-03,"Provence-Alpes-Côte d'Azur",sp98,2.067
 2026-06-04,Auvergne-Rhône-Alpes,gazole,2.019
 2026-06-04,Auvergne-Rhône-Alpes,sp95,2.015
@@ -40382,7 +40382,7 @@ date,region,carburant,prix_median
 2026-06-27,"Pays de la Loire",gpl,0.999
 2026-06-27,"Pays de la Loire",e10,1.859
 2026-06-27,"Pays de la Loire",sp98,1.958
-2026-06-27,"Provence-Alpes-Côte d'Azur",gazole,1.865
+2026-06-27,"Provence-Alpes-Côte d'Azur",gazole,1.866
 2026-06-27,"Provence-Alpes-Côte d'Azur",sp95,1.929
 2026-06-27,"Provence-Alpes-Côte d'Azur",e85,0.839
 2026-06-27,"Provence-Alpes-Côte d'Azur",gpl,1.019
@@ -41501,7 +41501,7 @@ date,region,carburant,prix_median
 2026-07-12,"Provence-Alpes-Côte d'Azur",sp95,1.959
 2026-07-12,"Provence-Alpes-Côte d'Azur",e85,0.839
 2026-07-12,"Provence-Alpes-Côte d'Azur",gpl,0.999
-2026-07-12,"Provence-Alpes-Côte d'Azur",e10,1.904
+2026-07-12,"Provence-Alpes-Côte d'Azur",e10,1.905
 2026-07-12,"Provence-Alpes-Côte d'Azur",sp98,1.990
 2026-07-13,Auvergne-Rhône-Alpes,gazole,1.990
 2026-07-13,Auvergne-Rhône-Alpes,sp95,1.969
@@ -41801,7 +41801,7 @@ date,region,carburant,prix_median
 2026-07-16,"Provence-Alpes-Côte d'Azur",sp95,1.990
 2026-07-16,"Provence-Alpes-Côte d'Azur",e85,0.842
 2026-07-16,"Provence-Alpes-Côte d'Azur",gpl,0.999
-2026-07-16,"Provence-Alpes-Côte d'Azur",e10,1.940
+2026-07-16,"Provence-Alpes-Côte d'Azur",e10,1.941
 2026-07-16,"Provence-Alpes-Côte d'Azur",sp98,1.999
 2026-07-17,Auvergne-Rhône-Alpes,gazole,2.089
 2026-07-17,Auvergne-Rhône-Alpes,sp95,1.999
@@ -41947,7 +41947,7 @@ date,region,carburant,prix_median
 2026-07-18,"Pays de la Loire",gpl,0.991
 2026-07-18,"Pays de la Loire",e10,1.975
 2026-07-18,"Pays de la Loire",sp98,2.058
-2026-07-18,"Provence-Alpes-Côte d'Azur",gazole,2.100
+2026-07-18,"Provence-Alpes-Côte d'Azur",gazole,2.101
 2026-07-18,"Provence-Alpes-Côte d'Azur",sp95,2.009
 2026-07-18,"Provence-Alpes-Côte d'Azur",e85,0.843
 2026-07-18,"Provence-Alpes-Côte d'Azur",gpl,0.999
@@ -42547,7 +42547,7 @@ date,region,carburant,prix_median
 2026-07-26,"Pays de la Loire",gpl,0.999
 2026-07-26,"Pays de la Loire",e10,2.012
 2026-07-26,"Pays de la Loire",sp98,2.098
-2026-07-26,"Provence-Alpes-Côte d'Azur",gazole,2.186
+2026-07-26,"Provence-Alpes-Côte d'Azur",gazole,2.185
 2026-07-26,"Provence-Alpes-Côte d'Azur",sp95,2.069
 2026-07-26,"Provence-Alpes-Côte d'Azur",e85,0.843
 2026-07-26,"Provence-Alpes-Côte d'Azur",gpl,0.999
@@ -46411,7 +46411,7 @@ date,region,carburant,prix_median
 2026-09-16,"Provence-Alpes-Côte d'Azur",sp95,2.229
 2026-09-16,"Provence-Alpes-Côte d'Azur",e85,0.874
 2026-09-16,"Provence-Alpes-Côte d'Azur",gpl,1.010
-2026-09-16,"Provence-Alpes-Côte d'Azur",e10,2.165
+2026-09-16,"Provence-Alpes-Côte d'Azur",e10,2.166
 2026-09-16,"Provence-Alpes-Côte d'Azur",sp98,2.274
 2026-09-17,Auvergne-Rhône-Alpes,gazole,2.399
 2026-09-17,Auvergne-Rhône-Alpes,sp95,2.229
@@ -46855,7 +46855,7 @@ date,region,carburant,prix_median
 2026-09-22,"Pays de la Loire",gpl,0.989
 2026-09-22,"Pays de la Loire",e10,2.169
 2026-09-22,"Pays de la Loire",sp98,2.259
-2026-09-22,"Provence-Alpes-Côte d'Azur",gazole,2.433
+2026-09-22,"Provence-Alpes-Côte d'Azur",gazole,2.434
 2026-09-22,"Provence-Alpes-Côte d'Azur",sp95,2.233
 2026-09-22,"Provence-Alpes-Côte d'Azur",e85,0.874
 2026-09-22,"Provence-Alpes-Côte d'Azur",gpl,1.009
@@ -48051,7 +48051,7 @@ date,region,carburant,prix_median
 2026-10-08,"Provence-Alpes-Côte d'Azur",sp95,2.247
 2026-10-08,"Provence-Alpes-Côte d'Azur",e85,0.911
 2026-10-08,"Provence-Alpes-Côte d'Azur",gpl,1.009
-2026-10-08,"Provence-Alpes-Côte d'Azur",e10,2.168
+2026-10-08,"Provence-Alpes-Côte d'Azur",e10,2.169
 2026-10-08,"Provence-Alpes-Côte d'Azur",sp98,2.279
 2026-10-09,Auvergne-Rhône-Alpes,gazole,2.339
 2026-10-09,Auvergne-Rhône-Alpes,sp95,2.239
@@ -53728,7 +53728,7 @@ date,region,carburant,prix_median
 2026-12-24,Bourgogne-Franche-Comté,gpl,1.097
 2026-12-24,Bourgogne-Franche-Comté,e10,1.899
 2026-12-24,Bourgogne-Franche-Comté,sp98,2.011
-2026-12-24,Bretagne,gazole,1.860
+2026-12-24,Bretagne,gazole,1.862
 2026-12-24,Bretagne,sp95,1.908
 2026-12-24,Bretagne,e85,0.839
 2026-12-24,Bretagne,gpl,1.025
@@ -53791,3 +53791,78 @@ date,region,carburant,prix_median
 2026-12-24,"Provence-Alpes-Côte d'Azur",gpl,1.089
 2026-12-24,"Provence-Alpes-Côte d'Azur",e10,1.909
 2026-12-24,"Provence-Alpes-Côte d'Azur",sp98,1.999
+2026-12-25,Auvergne-Rhône-Alpes,gazole,1.929
+2026-12-25,Auvergne-Rhône-Alpes,sp95,1.989
+2026-12-25,Auvergne-Rhône-Alpes,e85,0.859
+2026-12-25,Auvergne-Rhône-Alpes,gpl,1.091
+2026-12-25,Auvergne-Rhône-Alpes,e10,1.926
+2026-12-25,Auvergne-Rhône-Alpes,sp98,2.009
+2026-12-25,Bourgogne-Franche-Comté,gazole,1.949
+2026-12-25,Bourgogne-Franche-Comté,sp95,1.995
+2026-12-25,Bourgogne-Franche-Comté,e85,0.858
+2026-12-25,Bourgogne-Franche-Comté,gpl,1.096
+2026-12-25,Bourgogne-Franche-Comté,e10,1.900
+2026-12-25,Bourgogne-Franche-Comté,sp98,2.010
+2026-12-25,Bretagne,gazole,1.865
+2026-12-25,Bretagne,sp95,1.908
+2026-12-25,Bretagne,e85,0.839
+2026-12-25,Bretagne,gpl,1.025
+2026-12-25,Bretagne,e10,1.835
+2026-12-25,Bretagne,sp98,1.939
+2026-12-25,"Centre-Val de Loire",gazole,1.905
+2026-12-25,"Centre-Val de Loire",sp95,1.948
+2026-12-25,"Centre-Val de Loire",e85,0.864
+2026-12-25,"Centre-Val de Loire",gpl,1.052
+2026-12-25,"Centre-Val de Loire",e10,1.864
+2026-12-25,"Centre-Val de Loire",sp98,1.969
+2026-12-25,Corse,gazole,1.990
+2026-12-25,Corse,sp95,1.980
+2026-12-25,Corse,gpl,1.380
+2026-12-25,"Grand Est",gazole,1.937
+2026-12-25,"Grand Est",sp95,1.949
+2026-12-25,"Grand Est",e85,0.875
+2026-12-25,"Grand Est",gpl,1.062
+2026-12-25,"Grand Est",e10,1.877
+2026-12-25,"Grand Est",sp98,1.988
+2026-12-25,Hauts-de-France,gazole,1.919
+2026-12-25,Hauts-de-France,sp95,1.929
+2026-12-25,Hauts-de-France,e85,0.849
+2026-12-25,Hauts-de-France,gpl,1.076
+2026-12-25,Hauts-de-France,e10,1.850
+2026-12-25,Hauts-de-France,sp98,1.956
+2026-12-25,Île-de-France,gazole,1.975
+2026-12-25,Île-de-France,sp95,1.934
+2026-12-25,Île-de-France,e85,0.912
+2026-12-25,Île-de-France,gpl,1.099
+2026-12-25,Île-de-France,e10,1.893
+2026-12-25,Île-de-France,sp98,1.990
+2026-12-25,Normandie,gazole,1.899
+2026-12-25,Normandie,sp95,1.939
+2026-12-25,Normandie,e85,0.849
+2026-12-25,Normandie,gpl,1.049
+2026-12-25,Normandie,e10,1.863
+2026-12-25,Normandie,sp98,1.966
+2026-12-25,Nouvelle-Aquitaine,gazole,1.899
+2026-12-25,Nouvelle-Aquitaine,sp95,1.929
+2026-12-25,Nouvelle-Aquitaine,e85,0.839
+2026-12-25,Nouvelle-Aquitaine,gpl,1.080
+2026-12-25,Nouvelle-Aquitaine,e10,1.849
+2026-12-25,Nouvelle-Aquitaine,sp98,1.969
+2026-12-25,Occitanie,gazole,1.919
+2026-12-25,Occitanie,sp95,1.979
+2026-12-25,Occitanie,e85,0.858
+2026-12-25,Occitanie,gpl,1.098
+2026-12-25,Occitanie,e10,1.909
+2026-12-25,Occitanie,sp98,1.999
+2026-12-25,"Pays de la Loire",gazole,1.870
+2026-12-25,"Pays de la Loire",sp95,1.929
+2026-12-25,"Pays de la Loire",e85,0.839
+2026-12-25,"Pays de la Loire",gpl,1.059
+2026-12-25,"Pays de la Loire",e10,1.835
+2026-12-25,"Pays de la Loire",sp98,1.949
+2026-12-25,"Provence-Alpes-Côte d'Azur",gazole,1.942
+2026-12-25,"Provence-Alpes-Côte d'Azur",sp95,1.979
+2026-12-25,"Provence-Alpes-Côte d'Azur",e85,0.889
+2026-12-25,"Provence-Alpes-Côte d'Azur",gpl,1.097
+2026-12-25,"Provence-Alpes-Côte d'Azur",e10,1.914
+2026-12-25,"Provence-Alpes-Côte d'Azur",sp98,1.999
