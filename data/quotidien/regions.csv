@@ -53916,7 +53916,7 @@ date,region,carburant,prix_median
 2026-12-26,Normandie,e85,0.849
 2026-12-26,Normandie,gpl,1.049
 2026-12-26,Normandie,e10,1.865
-2026-12-26,Normandie,sp98,1.965
+2026-12-26,Normandie,sp98,1.966
 2026-12-26,Nouvelle-Aquitaine,gazole,1.899
 2026-12-26,Nouvelle-Aquitaine,sp95,1.929
 2026-12-26,Nouvelle-Aquitaine,e85,0.839
@@ -53933,7 +53933,7 @@ date,region,carburant,prix_median
 2026-12-26,"Pays de la Loire",sp95,1.929
 2026-12-26,"Pays de la Loire",e85,0.839
 2026-12-26,"Pays de la Loire",gpl,1.059
-2026-12-26,"Pays de la Loire",e10,1.837
+2026-12-26,"Pays de la Loire",e10,1.839
 2026-12-26,"Pays de la Loire",sp98,1.949
 2026-12-26,"Provence-Alpes-Côte d'Azur",gazole,1.940
 2026-12-26,"Provence-Alpes-Côte d'Azur",sp95,1.979
@@ -53941,3 +53941,78 @@ date,region,carburant,prix_median
 2026-12-26,"Provence-Alpes-Côte d'Azur",gpl,1.097
 2026-12-26,"Provence-Alpes-Côte d'Azur",e10,1.917
 2026-12-26,"Provence-Alpes-Côte d'Azur",sp98,1.999
+2026-12-27,Auvergne-Rhône-Alpes,gazole,1.930
+2026-12-27,Auvergne-Rhône-Alpes,sp95,1.989
+2026-12-27,Auvergne-Rhône-Alpes,e85,0.859
+2026-12-27,Auvergne-Rhône-Alpes,gpl,1.098
+2026-12-27,Auvergne-Rhône-Alpes,e10,1.929
+2026-12-27,Auvergne-Rhône-Alpes,sp98,2.015
+2026-12-27,Bourgogne-Franche-Comté,gazole,1.949
+2026-12-27,Bourgogne-Franche-Comté,sp95,1.998
+2026-12-27,Bourgogne-Franche-Comté,e85,0.858
+2026-12-27,Bourgogne-Franche-Comté,gpl,1.096
+2026-12-27,Bourgogne-Franche-Comté,e10,1.909
+2026-12-27,Bourgogne-Franche-Comté,sp98,2.019
+2026-12-27,Bretagne,gazole,1.875
+2026-12-27,Bretagne,sp95,1.909
+2026-12-27,Bretagne,e85,0.839
+2026-12-27,Bretagne,gpl,1.029
+2026-12-27,Bretagne,e10,1.839
+2026-12-27,Bretagne,sp98,1.944
+2026-12-27,"Centre-Val de Loire",gazole,1.910
+2026-12-27,"Centre-Val de Loire",sp95,1.948
+2026-12-27,"Centre-Val de Loire",e85,0.864
+2026-12-27,"Centre-Val de Loire",gpl,1.052
+2026-12-27,"Centre-Val de Loire",e10,1.866
+2026-12-27,"Centre-Val de Loire",sp98,1.969
+2026-12-27,Corse,gazole,1.990
+2026-12-27,Corse,sp95,1.980
+2026-12-27,Corse,gpl,1.380
+2026-12-27,"Grand Est",gazole,1.939
+2026-12-27,"Grand Est",sp95,1.950
+2026-12-27,"Grand Est",e85,0.875
+2026-12-27,"Grand Est",gpl,1.062
+2026-12-27,"Grand Est",e10,1.879
+2026-12-27,"Grand Est",sp98,1.988
+2026-12-27,Hauts-de-France,gazole,1.920
+2026-12-27,Hauts-de-France,sp95,1.929
+2026-12-27,Hauts-de-France,e85,0.849
+2026-12-27,Hauts-de-France,gpl,1.077
+2026-12-27,Hauts-de-France,e10,1.851
+2026-12-27,Hauts-de-France,sp98,1.958
+2026-12-27,Île-de-France,gazole,1.977
+2026-12-27,Île-de-France,sp95,1.935
+2026-12-27,Île-de-France,e85,0.912
+2026-12-27,Île-de-France,gpl,1.099
+2026-12-27,Île-de-France,e10,1.893
+2026-12-27,Île-de-France,sp98,1.990
+2026-12-27,Normandie,gazole,1.903
+2026-12-27,Normandie,sp95,1.939
+2026-12-27,Normandie,e85,0.849
+2026-12-27,Normandie,gpl,1.049
+2026-12-27,Normandie,e10,1.865
+2026-12-27,Normandie,sp98,1.965
+2026-12-27,Nouvelle-Aquitaine,gazole,1.899
+2026-12-27,Nouvelle-Aquitaine,sp95,1.929
+2026-12-27,Nouvelle-Aquitaine,e85,0.839
+2026-12-27,Nouvelle-Aquitaine,gpl,1.080
+2026-12-27,Nouvelle-Aquitaine,e10,1.849
+2026-12-27,Nouvelle-Aquitaine,sp98,1.969
+2026-12-27,Occitanie,gazole,1.921
+2026-12-27,Occitanie,sp95,1.979
+2026-12-27,Occitanie,e85,0.858
+2026-12-27,Occitanie,gpl,1.098
+2026-12-27,Occitanie,e10,1.910
+2026-12-27,Occitanie,sp98,1.999
+2026-12-27,"Pays de la Loire",gazole,1.876
+2026-12-27,"Pays de la Loire",sp95,1.929
+2026-12-27,"Pays de la Loire",e85,0.839
+2026-12-27,"Pays de la Loire",gpl,1.059
+2026-12-27,"Pays de la Loire",e10,1.839
+2026-12-27,"Pays de la Loire",sp98,1.949
+2026-12-27,"Provence-Alpes-Côte d'Azur",gazole,1.940
+2026-12-27,"Provence-Alpes-Côte d'Azur",sp95,1.979
+2026-12-27,"Provence-Alpes-Côte d'Azur",e85,0.891
+2026-12-27,"Provence-Alpes-Côte d'Azur",gpl,1.097
+2026-12-27,"Provence-Alpes-Côte d'Azur",e10,1.919
+2026-12-27,"Provence-Alpes-Côte d'Azur",sp98,1.999
