@@ -3,8 +3,8 @@
     "title": "Prix des carburants en France : médianes quotidiennes et mensuelles",
     "description": "Prix médians des carburants (France, régions, départements) calculés par Quel Carbu à partir des données officielles prix-carburants.gouv.fr. Mis à jour chaque jour.",
     "homepage": "https://quelcarbu.fr/",
-    "version": "2026-12-29",
-    "created": "2026-12-30T06:15:04+01:00",
+    "version": "2026-12-30",
+    "created": "2026-12-31T06:15:04+01:00",
     "licenses": [
         {
             "name": "etalab-2.0",
@@ -37,7 +37,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 95395,
+            "bytes": 95526,
             "schema": {
                 "fields": [
                     {
@@ -75,7 +75,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 2107547,
+            "bytes": 2110458,
             "schema": {
                 "fields": [
                     {
@@ -161,7 +161,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 5029083,
+            "bytes": 5043169,
             "schema": {
                 "fields": [
                     {
@@ -285,7 +285,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 23277,
+            "bytes": 23305,
             "schema": {
                 "fields": [
                     {
@@ -348,7 +348,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 887270,
+            "bytes": 887419,
             "schema": {
                 "fields": [
                     {
@@ -1159,7 +1159,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 5022049,
+            "bytes": 5035896,
             "schema": {
                 "fields": [
                     {
