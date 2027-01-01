@@ -3,8 +3,8 @@
     "title": "Prix des carburants en France : médianes quotidiennes et mensuelles",
     "description": "Prix médians des carburants (France, régions, départements) calculés par Quel Carbu à partir des données officielles prix-carburants.gouv.fr. Mis à jour chaque jour.",
     "homepage": "https://quelcarbu.fr/",
-    "version": "2026-12-30",
-    "created": "2026-12-31T06:15:04+01:00",
+    "version": "2026-12-31",
+    "created": "2027-01-01T06:15:04+01:00",
     "licenses": [
         {
             "name": "etalab-2.0",
@@ -37,7 +37,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 95526,
+            "bytes": 47842,
             "schema": {
                 "fields": [
                     {
@@ -75,7 +75,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 2110458,
+            "bytes": 2113369,
             "schema": {
                 "fields": [
                     {
@@ -161,7 +161,50 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 5043169,
+            "bytes": 5057255,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "prix_median",
+                        "type": "number",
+                        "description": "Prix médian, euros par litre"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "quotidien-departements-2027",
+            "title": "Prix médian quotidien par département, 2027",
+            "path": "data/quotidien/departements-2027.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 39,
             "schema": {
                 "fields": [
                     {
@@ -204,7 +247,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 24833,
+            "bytes": 24946,
             "schema": {
                 "fields": [
                     {
@@ -242,7 +285,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 2484747,
+            "bytes": 2497490,
             "schema": {
                 "fields": [
                     {
@@ -285,7 +328,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 23305,
+            "bytes": 23291,
             "schema": {
                 "fields": [
                     {
@@ -348,7 +391,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 887419,
+            "bytes": 887566,
             "schema": {
                 "fields": [
                     {
@@ -1159,7 +1202,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 5035896,
+            "bytes": 5049740,
             "schema": {
                 "fields": [
                     {
