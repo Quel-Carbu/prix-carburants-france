@@ -3,8 +3,8 @@
     "title": "Prix des carburants en France : médianes quotidiennes et mensuelles",
     "description": "Prix médians des carburants (France, régions, départements) calculés par Quel Carbu à partir des données officielles prix-carburants.gouv.fr. Mis à jour chaque jour.",
     "homepage": "https://quelcarbu.fr/",
-    "version": "2026-12-31",
-    "created": "2027-01-01T06:15:04+01:00",
+    "version": "2027-01-01",
+    "created": "2027-01-02T06:15:05+01:00",
     "licenses": [
         {
             "name": "etalab-2.0",
@@ -37,7 +37,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 47842,
+            "bytes": 47973,
             "schema": {
                 "fields": [
                     {
@@ -75,7 +75,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 2113369,
+            "bytes": 2116280,
             "schema": {
                 "fields": [
                     {
@@ -204,7 +204,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 39,
+            "bytes": 14125,
             "schema": {
                 "fields": [
                     {
@@ -328,7 +328,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 23291,
+            "bytes": 23292,
             "schema": {
                 "fields": [
                     {
@@ -391,7 +391,7 @@
             "format": "csv",
             "mediatype": "text/csv",
             "encoding": "utf-8",
-            "bytes": 887566,
+            "bytes": 887713,
             "schema": {
                 "fields": [
                     {
@@ -1203,6 +1203,54 @@
             "mediatype": "text/csv",
             "encoding": "utf-8",
             "bytes": 5049740,
+            "schema": {
+                "fields": [
+                    {
+                        "name": "date",
+                        "type": "date",
+                        "description": "Jour (Europe/Paris)"
+                    },
+                    {
+                        "name": "departement",
+                        "type": "string",
+                        "description": "Code département (INSEE)"
+                    },
+                    {
+                        "name": "carburant",
+                        "type": "string",
+                        "description": "Code carburant, voir referentiel/carburants.csv",
+                        "constraints": {
+                            "enum": [
+                                "gazole",
+                                "sp95",
+                                "e85",
+                                "gpl",
+                                "e10",
+                                "sp98"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stations_en_rupture",
+                        "type": "integer",
+                        "description": "Stations en rupture temporaire (signalée depuis 30 jours au plus) à midi"
+                    },
+                    {
+                        "name": "stations_total",
+                        "type": "integer",
+                        "description": "Stations ayant affiché un prix de ce carburant dans l'année ou signalé une rupture"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "ruptures-departements-2027",
+            "title": "Ruptures de carburant par jour et par département, 2027",
+            "path": "data/ruptures/departements-2027.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "bytes": 13004,
             "schema": {
                 "fields": [
                     {
